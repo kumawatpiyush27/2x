@@ -96,7 +96,7 @@
       >
         {% assign skip_card_product_styles = false %}
         {%- for product in section.settings.collection.products limit: section.settings.products_to_show -%}
-          {%- if product.title == 'Fuel Pack (Creatine 100g + Shaker)' -%}
+          {%- if product.handle == 'fuel-pack-creatine-100g-shaker' -%}
             {%- continue -%}
           {%- endif -%}
           <li
