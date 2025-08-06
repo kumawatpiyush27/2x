@@ -28,7 +28,7 @@
   {{ 'quick-order-list.css' | asset_url | stylesheet_tag }}
   {{ 'quantity-popover.css' | asset_url | stylesheet_tag }}
 {%- endunless -%}
-{%- if card_product and card_product != empty and card_product.handle != 'fuel-pack-creatine-100g-shaker' -%}
+{%- if card_product and card_product != empty and card_product.handle != 'fuel-pack-creatine-100g-shaker' and card_product.id != 7962902659129 -%}
   {%- liquid
     assign ratio = 1
     if card_product.featured_media and media_aspect_ratio == 'portrait'
