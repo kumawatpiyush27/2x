@@ -1102,5 +1102,15 @@ div#spin-pointer {
 </html>
 
 
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('.card__heading a').forEach(a => {
+        if (a.textContent.trim().toLowerCase() === 'fuel pack (creatine 100g + shaker)'.toLowerCase()) {
+          const card = a.closest('.grid__item, .product-card-wrapper, li');
+          if (card) card.style.display = 'none';
+        }
+      });
+    });
+  </script>
   </body>
 </html>
