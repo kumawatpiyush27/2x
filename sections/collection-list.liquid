@@ -1,0 +1,105 @@
+{% schema %}
+{
+  "name": "Collection Section",
+  "settings": [
+    {
+      "type": "collection_list",
+      "id": "collections",
+      "label": "Select Collections"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection Section"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="custom-collection-section">
+  <div class="collections-container">
+    {% for collection in section.settings.collections %}
+      <div class="collection-item">
+        <a href="{{ collection.url }}">
+          <img src="{{ collection.image | img_url: 'large' }}" alt="{{ collection.title }}">
+          <p class="collection-title">{{ collection.title }}</p>
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+<style>
+ .custom-collection-section {
+
+  text-align: center;
+  background: #FFFDF5;
+  padding: 20px 20px;
+  width: 100%; /* Ensure it takes full width */
+}
+
+.collections-container {
+  display: flex;
+  justify-content: space-between; /* Distribute items evenly */
+  gap: 10px;
+  overflow-x: auto; /* Ensure it allows horizontal scrolling if needed */
+  width: 100%;
+  max-width: 100vw; /* Prevent unwanted shrinking */
+  padding: 0 20px; /* Add padding for better spacing */
+}
+
+.collection-item {
+  flex: 1; /* Allow items to take full width */
+  min-width: 150px; /* Prevent items from becoming too small */
+  max-width: 250px; /* Set a reasonable max width */
+  text-align: center;
+}
+
+.collection-item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.collection-title {
+  margin-top: 10px;
+   font-family: var(--font-heading-family);
+    font-style: var(--font-heading-style);
+text-transform: uppercase;
+  color: black;
+}
+.collection-title {
+  margin-top: 10px;
+  font-weight: bold;
+  color: black;
+  text-decoration: none; /* Remove underline */
+}
+
+.collection-item a {
+  text-decoration: none !important;
+}
+
+
+
+  /* Mobile Styles */
+  @media (max-width: 768px) {
+    .collections-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      width: 100%;
+      padding: 10px 20px;
+      gap: 10px;
+    }
+
+    .collection-item {
+      flex: 0 0 80%;
+      max-width: 250px;
+      scroll-snap-align: center;
+    }
+
+    .collection-item img {
+      border-radius: 8px;
+    }
+  }
+</style>

@@ -1,0 +1,173 @@
+{% schema %}
+{
+  "name": "Custom Banner Section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "banner_1",
+      "label": "Left Banner Image"
+    },
+    {
+      "type": "text",
+      "id": "banner_1_heading",
+      "label": "Left Banner Heading",
+      "default": "Muscle Building Combos"
+    },
+    {
+      "type": "text",
+      "id": "banner_1_subheading",
+      "label": "Left Banner Subheading",
+      "default": "Fuel Growth, Crush Goals"
+    },
+    {
+      "type": "url",
+      "id": "banner_1_link",
+      "label": "Left Banner Link"
+    },
+    {
+      "type": "image_picker",
+      "id": "banner_2",
+      "label": "Right Banner Image"
+    },
+    {
+      "type": "text",
+      "id": "banner_2_heading",
+      "label": "Right Banner Heading",
+      "default": "No Mid-workout Crashes, Just Explosive Energy"
+    },
+    {
+      "type": "url",
+      "id": "banner_2_link",
+      "label": "Right Banner Link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Banner Section"
+    }
+  ]
+}
+{% endschema %}
+<div class="custom-banner-section">
+  <a href="{{ section.settings.banner_1_link }}" class="banner left">
+    <img src="{{ section.settings.banner_1 | img_url: 'master' }}" alt="Banner 1">
+  </a>
+
+  <a href="{{ section.settings.banner_2_link }}" class="banner right">
+    <img src="{{ section.settings.banner_2 | img_url: 'master' }}" alt="Banner 2">
+  </a>
+</div>
+
+<!-- Mobile Slider -->
+<div class="custom-banner-slider swiper">
+  <div class="swiper-wrapper">
+    <div class="swiper-slide">
+      <a href="{{ section.settings.banner_1_link }}">
+        <img src="{{ section.settings.banner_1 | img_url: 'master' }}" alt="Banner 1">
+      </a>
+    </div>
+
+    <div class="swiper-slide">
+      <a href="{{ section.settings.banner_2_link }}">
+        <img src="{{ section.settings.banner_2 | img_url: 'master' }}" alt="Banner 2">
+      </a>
+    </div>
+  </div>
+
+  <!-- Pagination Dots -->
+  <div class="swiper-pagination"></div>
+</div>
+
+
+<style>
+.custom-banner-section {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.banner {
+  flex: 1;
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Slider Section - Hidden on Desktop */
+.custom-banner-slider {
+  display: none;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .custom-banner-section {
+    display: none;
+  }
+
+  .custom-banner-slider {
+    display: block;
+    position: relative;
+  }
+
+  .swiper-slide img {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  /* Navigation Arrows */
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 40px;
+    height: 40px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .swiper-button-next svg,
+  .swiper-button-prev svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  /* Pagination Dots */
+  .swiper-pagination {
+    bottom: 10px !important;
+  }
+
+  .swiper-pagination-bullet {
+    background: #ffc107;
+    opacity: 1;
+  }
+
+  .swiper-pagination-bullet-active {
+    background: #000;
+  }
+}
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    new Swiper('.custom-banner-slider', {
+      loop: true,
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev'
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true
+      },
+      autoplay: {
+        delay: 6000, // Auto-slide every 3 seconds
+        disableOnInteraction: false
+      }
+    });
+  });
+</script>

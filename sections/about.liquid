@@ -1,0 +1,105 @@
+{% schema %}
+{
+  "name": "About Vision Section",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "vision_image",
+      "label": "Upload Image"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Image Position",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left"
+        },
+        {
+          "value": "right",
+          "label": "Right"
+        }
+      ],
+      "default": "left"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Title",
+      "default": "THE VISION BEHIND"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>After being in the fitness industry for over two decades...</p>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "About Vision Section",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="vision-section">
+  <div class="vision-container {% if section.settings.image_position == 'right' %}reverse{% endif %}">
+    <div class="vision-image">
+      {% if section.settings.vision_image != blank %}
+        <img src="{{ section.settings.vision_image | img_url: 'master' }}" alt="Vision Image">
+      {% else %}
+        <img src="https://via.placeholder.com/600x400" alt="Placeholder Image">
+      {% endif %}
+    </div>
+    <div class="vision-text">
+      <h2>{{ section.settings.title }}</h2>
+      <div class="vision-description">
+        {{ section.settings.description }}
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .vision-section {
+    background-color: #f8f5eb;
+    padding: 60px 5%;
+  }
+  .vision-container {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  .vision-container.reverse {
+    flex-direction: row-reverse;
+  }
+  .vision-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+  }
+  .vision-text {
+    max-width: 600px;
+  }
+  .vision-text h2 {
+    font-size: 32px;
+    font-weight: bold;
+  }
+  .vision-description p {
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  /* Mobile Responsive */
+  @media (max-width: 768px) {
+    .vision-container {
+      flex-direction: column !important;
+      text-align: center;
+    }
+  }
+</style>

@@ -1,0 +1,197 @@
+{% comment %}
+  Slideshow with Navigation & Responsive Images (Dots at Bottom Center)
+{% endcomment %}
+
+<div class="custom-slideshow">
+  <div class="slideshow-container">
+    {% for slide in section.blocks %}
+      <div class="slide">
+        <a href="{{ slide.settings.link }}" target="_blank">
+          <picture>
+            <!-- Mobile image (Shown only on mobile) -->
+            <source srcset="{{ slide.settings.mobile_image | img_url: 'master' }}" media="(max-width: 768px)">
+            <!-- Desktop image (Shown only on desktop) -->
+            <img class="slide-image"
+                 src="{{ slide.settings.desktop_image | img_url: 'master' }}" 
+                 alt="Slide Image" loading="lazy">
+          </picture>
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+
+  <!-- Navigation Buttons -->
+  <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+  <button class="next" onclick="changeSlide(1)">&#10095;</button>
+
+  <!-- Dots Positioned at Bottom Center -->
+  <div class="dots-container">
+    {% for slide in section.blocks %}
+      <span class="dot" onclick="currentSlide({{ forloop.index0 }})"></span>
+    {% endfor %}
+  </div>
+</div>
+
+<style>
+  .custom-slideshow {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .slideshow-container {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+
+  .slide {
+    flex: 0 0 100%;
+    position: relative;
+  }
+
+  .slide img {
+    width: 100%;
+    display: block;
+  }
+
+  /* Navigation Buttons */
+  .prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 2;
+  }
+
+  .prev { left: 10px; }
+  .next { right: 10px; }
+
+  /* Dots Positioned at the Bottom Center */
+  .dots-container {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+  }
+
+  .dot {
+    height: 12px;
+    width: 12px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  .dot.active { background-color: #717171; }
+</style>
+
+<style>
+  /* Dots Positioned at the Bottom Center */
+  .dots-container {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+  }
+
+  .dot {
+    height: 12px;
+    width: 12px;
+    background-color: white; /* White color */
+    border: 2px solid black; /* Black border */
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s, border 0.3s;
+  }
+
+  .dot.active {
+    background-color: white; /* Active dot turns black */
+    border: 2px solid black; /* White border when active */
+  }
+</style>
+
+
+<script>
+  let slideIndex = 0;
+  const slides = document.querySelectorAll(".slide");
+  const dots = document.querySelectorAll(".dot");
+
+  function showSlides(n) {
+    if (n >= slides.length) { slideIndex = 0; }
+    if (n < 0) { slideIndex = slides.length - 1; }
+
+    document.querySelector(".slideshow-container").style.transform = `translateX(-${slideIndex * 100}%)`;
+
+    dots.forEach(dot => dot.classList.remove("active"));
+    dots[slideIndex].classList.add("active");
+  }
+
+  function changeSlide(n) {
+    slideIndex += n;
+    showSlides(slideIndex);
+  }
+
+  function currentSlide(n) {
+    slideIndex = n;
+    showSlides(slideIndex);
+  }
+
+  function autoSlide() {
+    slideIndex++;
+    showSlides(slideIndex);
+    setTimeout(autoSlide, 4000);
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    showSlides(slideIndex);
+    setTimeout(autoSlide, 10000);
+  });
+</script>
+
+{% schema %}
+{
+  "name": "Slideshow Section",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "slide",
+      "name": "Slide",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "desktop_image",
+          "label": "Desktop Image"
+        },
+        {
+          "type": "image_picker",
+          "id": "mobile_image",
+          "label": "Mobile Image"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Redirect Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Slideshow Section",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

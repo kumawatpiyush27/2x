@@ -1,0 +1,289 @@
+{% schema %}
+{
+  "name": "Collection with Slider",
+  "settings": [
+    {
+      "type": "collection_list",
+      "id": "collection_list",
+      "label": "Select Collections"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection Tabs with Slider"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="piyu-collection-tabs-section">
+  <div class="piyu-collection-header">
+    <h2 class="piyu-collection-headline">Your Favorites, Featured Here</h2>
+    <div class="piyu-collection-tabs">
+      {% for collection in section.settings.collection_list limit: 4 %}
+        <button class="piyu-tab-button" data-collection="piyu-tab-{{ collection.id }}">
+          {{ collection.title }}
+        </button>
+      {% endfor %}
+    </div>
+  </div>
+
+  {% for collection in section.settings.collection_list limit: 4 %}
+    <div class="piyu-collection-products" id="piyu-tab-{{ collection.id }}">
+      <div class="piyu-product-container">
+        <div class="piyu-product-grid">
+          {% for product in collection.products limit: 4 %}
+            {% if product.title == 'Fuel Pack (Creatine 100g + Shaker)' %}
+              {% continue %}
+            {% endif %}
+            <div class="piyu-product-card"> <a href="{{ product.url }}">
+              <img src="{{ product.featured_image | img_url: 'large' }}" alt="{{ product.title }}"></a>
+              <div class="piyu-product-details">
+                <h3>{{ product.title }}</h3>
+                <p class="piyu-price">
+                  <span class="piyu-original-price">{{ product.compare_at_price | money }}</span>
+                  <span class="piyu-discount-price">{{ product.price | money }}</span>
+                </p>
+                {% if product.compare_at_price > product.price %}
+                  <p class="piyu-sale-offer">
+                    Save {{ product.compare_at_price | minus: product.price | times: 100 | divided_by: product.compare_at_price }}%
+                  </p>
+                {% endif %}
+                <button class="piyu-add-to-cart" data-product-id="{{ product.variants.first.id }}">
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<style>
+.piyu-collection-tabs-section {
+  background: #ECE8DA;
+  padding: 40px 50px;
+}
+
+.piyu-collection-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.piyu-collection-headline {
+  font-family: var(--font-heading-family);
+  font-style: var(--font-heading-style);
+  font-weight: var(--font-heading-weight);
+  font-size: 50px;
+}
+
+.piyu-collection-tabs {
+  display: flex;
+  gap: 15px;
+}
+.piyu-tab-button {
+  background: transparent;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+.piyu-tab-button.active {
+  background: #ffc107;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.piyu-collection-products {
+  display: none;
+}
+
+.piyu-collection-products.active {
+  display: block;
+}
+
+.piyu-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.piyu-product-card {
+  position: relative;
+  text-align: center;
+  overflow: hidden;
+  padding: 10px;
+  width: 100%;
+  height: 500px;
+}
+
+.piyu-product-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.piyu-sale-offer {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+  z-index: 2;
+  font-size: 12px;
+  background: #ffc107;
+  color: #000;
+  padding: 4px 8px;
+}
+
+.piyu-product-details {
+  padding: 10px;
+  text-align: left;
+  font-size: 12px;
+}
+
+.piyu-price {
+  font-size: 12px;
+  font-weight: bold;
+  color: #ff5722;
+}
+
+.piyu-original-price {
+  text-decoration: line-through;
+  color: #aaa;
+  margin-right: 5px;
+  font-size: 12px;
+}
+
+.piyu-discount-price {
+  color: black;
+  font-size: 12px;
+}
+
+.piyu-add-to-cart {
+  position: absolute;
+  background-color: #253230;
+  color: #fcca44;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  width: 87%;
+  text-align: center;
+  top: 254px;
+  z-index: 2;
+}
+
+.piyu-add-to-cart:hover {
+  background-color: #253230;
+  color: #fcca44;
+}
+
+@media (max-width: 768px) {
+  .piyu-collection-header {
+    align-items: center;
+  }
+
+  .piyu-collection-tabs-section {
+    padding: 40px 20px;
+  }
+
+  .piyu-collection-tabs {
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .piyu-product-card img {
+    width: 100%;
+    height: 300px;
+  }
+
+  .piyu-product-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+  }
+
+  .piyu-product-card {
+    min-width: 80%;
+  }
+
+  .piyu-collection-headline {
+    display: none;
+  }
+}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  // Tab Switching Logic
+  const tabs = document.querySelectorAll('.piyu-tab-button');
+  const collections = document.querySelectorAll('.piyu-collection-products');
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      collections.forEach(c => c.classList.remove('active'));
+
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.collection).classList.add('active');
+    });
+  });
+
+  // Set first tab as active by default
+  if (tabs.length > 0) {
+    tabs[0].classList.add('active');
+    collections[0].classList.add('active');
+  }
+
+  // Add to Cart AJAX Logic with Redirect to Cart Page
+  document.querySelectorAll('.piyu-add-to-cart').forEach(button => {
+    button.addEventListener('click', function () {
+      const productId = this.getAttribute('data-product-id');
+
+      // Show loading text
+      button.textContent = 'Adding...';
+      button.disabled = true;
+
+      fetch('/cart/add.js', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ quantity: 1, id: productId })
+      })
+        .then(response => {
+          if (!response.ok) throw new Error('Failed to add product');
+          return response.json();
+        })
+        .then(() => {
+          // Restore button text after successful add
+          setTimeout(() => {
+            button.textContent = 'Added!';
+          }, 500);
+
+          setTimeout(() => {
+            button.textContent = 'Add to Cart';
+            button.disabled = false;
+          }, 2000);
+
+          // Redirect to the cart page
+          window.location.href = '/cart';
+        })
+        .catch(error => {
+          console.error('Error:', error);
+          button.textContent = 'Error!';
+          setTimeout(() => {
+            button.textContent = 'Add to Cart';
+            button.disabled = false;
+          }, 2000);
+        });
+    });
+  });
+});
+</script>
