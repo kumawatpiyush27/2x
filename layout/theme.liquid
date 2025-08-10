@@ -26,12 +26,12 @@
 
 {% endif %}
 
-{% if template contains 'product' %}
+
   {% assign redirect_handles = 'fuel-pack,free-creatine-t-shirt,free-creatine-t-shirt-powersip-tumbler' | split: ',' %}
   {% if redirect_handles contains product.handle %}
     <script>window.location.replace('/');</script>
   {% endif %}
-{% endif %}
+
 
     <!-- Gokwik theme code start -->
   <link rel="dns-prefetch" href="https://pdp.gokwik.co/">
