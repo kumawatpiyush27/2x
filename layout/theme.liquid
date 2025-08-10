@@ -12,6 +12,7 @@
 <meta name="google-site-verification" content="E4UwlUkozbPqvCx0pVdU7thtPiLYnhZsFcRYF3FKuUc" />
     {% comment %}‑‑ Redirect or 404 for the hidden Fuel Pack product ‑‑{% endcomment %}
 {% if request.path contains '/products/fuel-pack' %}
+
   {%- comment -%}
     Choose ONE of the two lines below:
       • JavaScript redirect (smooth UX)          ▶ uncomment <script> line
@@ -23,6 +24,13 @@
   {# — OR: throw Shopify’s built‑in 404 template — #}
   {%- comment %}{% render '404' %}{% endcomment -%}
 
+{% endif %}
+
+{% if template contains 'product' %}
+  {% assign redirect_handles = 'fuel-pack,free-creatine-t-shirt,free-creatine-t-shirt-powersip-tumbler' | split: ',' %}
+  {% if redirect_handles contains product.handle %}
+    <script>window.location.replace('/');</script>
+  {% endif %}
 {% endif %}
 
     <!-- Gokwik theme code start -->
