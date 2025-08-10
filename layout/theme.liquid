@@ -26,11 +26,21 @@
 
 {% endif %}
 
+{% if request.path contains '/products/free-creatine-t-shirt' %}
 
-  {% assign redirect_handles = 'fuel-pack,free-creatine-t-shirt,free-creatine-t-shirt-powersip-tumbler' | split: ',' %}
-  {% if redirect_handles contains product.handle %}
-    <script>window.location.replace('/');</script>
-  {% endif %}
+  {%- comment -%}
+    Choose ONE of the two lines below:
+      • JavaScript redirect (smooth UX)          ▶ uncomment <script> line
+      • Hard 404 page (SEO‑friendly “Not Found”) ▶ uncomment {% render '404' %}
+  {%- endcomment -%}
+
+  <script>window.location.replace('/');</script>
+
+  {# — OR: throw Shopify’s built‑in 404 template — #}
+  {%- comment %}{% render '404' %}{% endcomment -%}
+
+{% endif %}
+
 
 
     <!-- Gokwik theme code start -->
