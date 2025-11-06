@@ -343,6 +343,10 @@
                   <div id="QuickAddInfo-{{ card_product.id }}" class="quick-add-modal__content-info"></div>
                 </div>
               </quick-add-modal>
+              {%- comment -%} Image below Choose options button {%- endcomment -%}
+              <div class="card-product__below-button" style="text-align: center; margin-top: 10px;">
+                <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/chill_botton_-_05-11-2025_13-09-21.webp?v=1762408215" alt="Special offer" style="max-width: 100%; height: auto;">
+              </div>
             {%- else -%}
               <product-form data-section-id="{{ section.id }}">
                 {%- form 'product',
@@ -395,6 +399,10 @@
               </product-form>
             {%- endif -%}
           </div>
+          {%- comment -%} Image below Add to cart button {%- endcomment -%}
+          <div class="card-product__below-button" style="text-align: center; margin-top: 10px;">
+            <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/chill_botton_-_05-11-2025_13-09-21.webp?v=1762408215" alt="Special offer" style="max-width: 100%; height: auto;">
+          </div>
         {% elsif quick_add == 'bulk' %}
           {% if card_product.variants.size == 1 %}
             <quick-add-bulk
@@ -422,6 +430,10 @@
                 {% render 'quantity-input', variant: card_product.selected_or_first_available_variant, min: 0 %}
               {% endif %}
             </quick-add-bulk>
+            {%- comment -%} Image below bulk add button {%- endcomment -%}
+            <div class="card-product__below-button" style="text-align: center; margin-top: 10px;">
+              <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/chill_botton_-_05-11-2025_13-09-21.webp?v=1762408215" alt="Special offer" style="max-width: 100%; height: auto;">
+            </div>
           {% else %}
             <div class="quick-add no-js-hidden">
               {%- liquid
@@ -552,6 +564,10 @@
                   </div>
                 </div>
               </modal-dialog>
+              {%- comment -%} Image below bulk add choose options button {%- endcomment -%}
+              <div class="card-product__below-button" style="text-align: center; margin-top: 10px;">
+                <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/chill_botton_-_05-11-2025_13-09-21.webp?v=1762408215" alt="Special offer" style="max-width: 100%; height: auto;">
+              </div>
             </div>
           {% endif %}
         {% endif %}
