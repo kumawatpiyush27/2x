@@ -430,6 +430,10 @@
                 {% render 'quantity-input', variant: card_product.selected_or_first_available_variant, min: 0 %}
               {% endif %}
             </quick-add-bulk>
+            {%- comment -%} Image below bulk add button {%- endcomment -%}
+            <div class="card-product__below-button" style="text-align: center; margin-top: 10px;">
+              <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/chill_botton_-_05-11-2025_13-09-21.webp?v=1762408215" alt="Special offer" style="max-width: 100%; height: auto;">
+            </div>
           {% else %}
             <div class="quick-add no-js-hidden">
               {%- liquid
