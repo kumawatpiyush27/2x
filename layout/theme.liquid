@@ -11,38 +11,15 @@
 <meta name="google-site-verification" content="oG1ql8grtYd377QHLJ9A1vu2ad7Sy5bLdYPzaUdu-Ls" />
 <meta name="google-site-verification" content="E4UwlUkozbPqvCx0pVdU7thtPiLYnhZsFcRYF3FKuUc" />
     {% comment %}‑‑ Redirect or 404 for the hidden Fuel Pack product ‑‑{% endcomment %}
-{% if request.path contains '/products/free-creatine-t-shirt-powersip-tumbler' %}
-
-  {%- comment -%}
-    Choose ONE of the two lines below:
-      • JavaScript redirect (smooth UX)          ▶ uncomment <script> line
-      • Hard 404 page (SEO‑friendly “Not Found”) ▶ uncomment {% render '404' %}
-  {%- endcomment -%}
-
-  <script>window.location.replace('/');</script>
-
-  {# — OR: throw Shopify’s built‑in 404 template — #}
-  {%- comment %}{% render '404' %}{% endcomment -%}
-
-{% endif %}
-
 {% if request.path contains '/products/free-creatine-t-shirt' %}
-
-  {%- comment -%}
-    Choose ONE of the two lines below:
-      • JavaScript redirect (smooth UX)          ▶ uncomment <script> line
-      • Hard 404 page (SEO‑friendly “Not Found”) ▶ uncomment {% render '404' %}
-  {%- endcomment -%}
-
+ 
   <script>window.location.replace('/');</script>
 
-  {# — OR: throw Shopify’s built‑in 404 template — #}
-  {%- comment %}{% render '404' %}{% endcomment -%}
 
 {% endif %}
-
-
-
+{% if request.path == '/collections/all' %}
+  <meta http-equiv="refresh" content="0; url=/collections/all-shop">
+{% endif %}
     <!-- Gokwik theme code start -->
   <link rel="dns-prefetch" href="https://pdp.gokwik.co/">
   <link rel="dns-prefetch" href="https://api.gokwik.co">
@@ -347,12 +324,51 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "r4wnxjggzh");
 </script>
+
+{% if request.path contains '/products/free-creatine-t-shirt' %}
+  <script>
+    window.location.href = "/";
+  </script>
+{% endif %}
+
+{% if request.path contains '/products/free-creatine-t-shirt' %}
+  <script>
+    if (window.location.pathname.includes('/products/free-creatine-t-shirt')) {
+      window.location.href = "/";
+    }
+  </script>
+{% endif %}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var path = window.location.pathname;
+    if (path.startsWith("/products/free-creatine-t-shirt")) {
+      window.location.href = "/";
+    }
+  });
+</script>
+
   </head>
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}">
     <a class="skip-to-content-link button visually-hidden" href="#MainContent">
       {{ 'accessibility.skip_to_text' | t }}
     </a>
+    <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var path = window.location.pathname;
+    if (path.startsWith("/products/free-creatine-t-shirt")) {
+      window.location.href = "/";
+    }
+  });
+</script>
+
+{% if request.path contains '/products/free-creatine-t-shirt' %}
+  <script>
+    if (window.location.pathname.includes('/products/free-creatine-t-shirt')) {
+      window.location.href = "/";
+    }
+  </script>
+{% endif %}
 
     {%- if settings.cart_type == 'drawer' -%}
       {%- render 'cart-drawer' -%}
@@ -364,6 +380,7 @@
     or template.suffix == 'realgain-k' 
     or template.suffix == 'isomagic-p2kg' 
     or template.suffix == 'isomagic-2kg' 
+     or template.suffix == 'powermango-2' 
 -%}
   {% sections 'header-group' %}
 {%- endunless -%}
@@ -378,6 +395,7 @@
     or template.suffix == 'realgain-k' 
     or template.suffix == 'isomagic-p2kg' 
     or template.suffix == 'isomagic-2kg' 
+     or template.suffix == 'powermango-2' 
 -%}  {% sections 'footer-group' %}
 {%- endunless -%}
 
@@ -554,7 +572,6 @@ document.addEventListener("DOMContentLoaded", function() {
 </script>
 <script src="https://checkout-merchant.snapmint.com/js/v1/5809" defer></script>
 <!-- End Shopify-payment JavaScript -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -820,7 +837,7 @@ div#spin-pointer {
       { label: "EXTRA 8% OFF\non orders above\n ₹ 6999/-", color: "#fff7e0" },
       { label: "Better Luck\nNext Time!",                color: "#ffe197" }
     ];
-    const spinWeights = [55, 10, 1, 10,5, 10];
+    const spinWeights = [70, 5, 5,5,5, 10];
 
     // Generate a TBM- prefixed random code
     function generateTBMCode() {
@@ -923,8 +940,8 @@ div#spin-pointer {
         const timestamp = localStorage.getItem(STORAGE_KEY);
         if (!timestamp) return false;
         const handledAt = parseInt(timestamp, 10);
-        // 24 hours in milliseconds = 24 * 60 * 60 * 1000 = 86400000
-        return (Date.now() - handledAt) < 10800000  ;
+        // 24 hours in milliseconds = 24 * 60 * 60 * 1000 = 86400000 10800000
+        return (Date.now() - handledAt) <  10800000 ;
       }
       function markPopupHandled() {
         localStorage.setItem(STORAGE_KEY, Date.now().toString());
@@ -1118,17 +1135,6 @@ div#spin-pointer {
   </script>
 </body>
 </html>
-
-
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      document.querySelectorAll('.card__heading a').forEach(a => {
-        if (a.textContent.trim().toLowerCase() === 'fuel pack (creatine 100g + shaker)'.toLowerCase()) {
-          const card = a.closest('.grid__item, .product-card-wrapper, li');
-          if (card) card.style.display = 'none';
-        }
-      });
-    });
-  </script>
+ 
   </body>
 </html>

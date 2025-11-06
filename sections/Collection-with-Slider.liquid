@@ -33,7 +33,7 @@
       <div class="piyu-product-container">
         <div class="piyu-product-grid">
           {% for product in collection.products limit: 4 %}
-            {% if product.handle == 'fuel-pack-creatine-100g-shaker' or product.id == 7962902659129 %}
+                {% if product.title == 'Fuel Pack (Creatine 100g + Shaker)' %}
               {% continue %}
             {% endif %}
             <div class="piyu-product-card"> <a href="{{ product.url }}">
@@ -42,7 +42,7 @@
                 <h3>{{ product.title }}</h3>
                 <p class="piyu-price">
                   <span class="piyu-original-price">{{ product.compare_at_price | money }}</span>
-                  <span class="piyu-discount-price">{{ product.price | money }}</span>
+                  <span class="piyu-discount-price">{{ product.price  | divided_by: 100.0 | round}}</span>
                 </p>
                 {% if product.compare_at_price > product.price %}
                   <p class="piyu-sale-offer">
