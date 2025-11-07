@@ -12,6 +12,14 @@
     "slideshow_REbCLp": {
       "type": "slideshow",
       "blocks": {
+        "slide_9dLUP9": {
+          "type": "slide",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop_Webbanner.png",
+            "mobile_image": "shopify://shop_images/Mobile_Webbanner.png",
+            "link": "shopify://collections/all-shop"
+          }
+        },
         "slide_pxkxVX": {
           "type": "slide",
           "settings": {
@@ -66,6 +74,7 @@
         }
       },
       "block_order": [
+        "slide_9dLUP9",
         "slide_pxkxVX",
         "slide_CVRkRY",
         "slide_PyH4Dz",
