@@ -1,1 +1,127 @@
-{"sections":{"banner":{"type":"main-collection-banner","disabled":true,"settings":{"show_collection_description":false,"show_collection_image":false,"color_scheme":"scheme-1"}},"slideshow_NaaDrk":{"type":"slideshow","blocks":{"slide_Ai3qNT":{"type":"slide","settings":{"desktop_image":"shopify:\/\/shop_images\/Desktop_10.webp","mobile_image":"shopify:\/\/shop_images\/Mobile_6.webp","link":""}}},"block_order":["slide_Ai3qNT"],"custom_css":[".dot,button {display: none;}"],"settings":{}},"product-grid":{"type":"main-collection-product-grid","settings":{"products_per_page":16,"columns_desktop":4,"color_scheme":"scheme-1","image_ratio":"square","image_shape":"default","show_secondary_image":true,"show_vendor":false,"show_rating":false,"quick_add":"standard","enable_filtering":true,"filter_type":"drawer","enable_sorting":true,"columns_mobile":"2","padding_top":0,"padding_bottom":40}},"collapsible_content_hKfm7c":{"type":"collapsible-content","blocks":{"collapsible_row_6bqHya":{"type":"collapsible_row","settings":{"heading":"Description","icon":"check_mark","row_content":"<p>Level up your fitness game with the official <strong>2X Nutrition Merchandise<\/strong> – where performance meets style. Whether you’re hitting the gym or repping your favorite brand on the go, this collection is built for champions who live the 2X lifestyle.<\/p><p>Discover our premium range of <strong>2X Nutrition merchandise<\/strong>, featuring must-haves like our high-performance <strong>dry-fit t-shirts<\/strong> for breathable comfort and sleek style, and our durable <strong>protein shakers<\/strong> designed for smooth blends and on-the-go convenience.<\/p><p>Every piece in this collection is made for athletes, fitness enthusiasts, and fans who believe in pushing limits and staying true to their grind. Wear your motivation. Fuel your journey.<\/p><p><strong>Shop the official merchandise of 2X Nutrition today and rep the strength behind your goals.<\/strong><\/p>","page":""}}},"block_order":["collapsible_row_6bqHya"],"name":"t:sections.collapsible_content.presets.name","settings":{"caption":"","heading":"Merchandise of 2xNutrition","heading_size":"h1","heading_alignment":"center","layout":"none","color_scheme":"","container_color_scheme":"","open_first_collapsible_row":false,"image_ratio":"adapt","desktop_layout":"image_second","padding_top":36,"padding_bottom":36}}},"order":["banner","slideshow_NaaDrk","product-grid","collapsible_content_hKfm7c"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "slideshow_NaaDrk": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_Ai3qNT": {
+          "type": "slide",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop_10.webp",
+            "mobile_image": "shopify://shop_images/Mobile_6.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_Ai3qNT"
+      ],
+      "custom_css": [
+        ".dot,button {display: none;}"
+      ],
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "enable_filtering": true,
+        "filter_type": "drawer",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "blocks_q4zX3L": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_e1273b0_V6BfBT": {
+          "type": "ai_gen_block_e1273b0",
+          "settings": {
+            "heading": "{{ closest.collection.title }}",
+            "font_size": 48,
+            "font_weight": "400",
+            "text_transform": "none",
+            "letter_spacing": 0,
+            "line_height": 1.2,
+            "text_alignment": "center",
+            "padding_top": 0,
+            "padding_bottom": 20,
+            "text_color": "#2b2c2d"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_e1273b0_V6BfBT"
+      ],
+      "name": "H1 heading",
+      "settings": {}
+    },
+    "collapsible_content_hKfm7c": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_6bqHya": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Description",
+            "icon": "check_mark",
+            "row_content": "<p>Level up your fitness game with the official <strong>2X Nutrition Merchandise</strong> – where performance meets style. Whether you’re hitting the gym or repping your favorite brand on the go, this collection is built for champions who live the 2X lifestyle.</p><p>Discover our premium range of <strong>2X Nutrition merchandise</strong>, featuring must-haves like our high-performance <strong>dry-fit t-shirts</strong> for breathable comfort and sleek style, and our durable <strong>protein shakers</strong> designed for smooth blends and on-the-go convenience.</p><p>Every piece in this collection is made for athletes, fitness enthusiasts, and fans who believe in pushing limits and staying true to their grind. Wear your motivation. Fuel your journey.</p><p><strong>Shop the official merchandise of 2X Nutrition today and rep the strength behind your goals.</strong></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_6bqHya"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Merchandise of 2xNutrition",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "slideshow_NaaDrk",
+    "product-grid",
+    "blocks_q4zX3L",
+    "collapsible_content_hKfm7c"
+  ]
+}
