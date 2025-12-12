@@ -1,1 +1,251 @@
-{"name":"t:sections.footer.name","type":"footer","sections":{"custom_liquid_AYLDia":{"type":"custom-liquid","disabled":true,"settings":{"custom_liquid":"<style>\n  #custom-sale-popup-overlay {\n    display: none;\n    position: fixed;\n    top: 0; left: 0;\n    width: 100%; height: 100%;\n    background: rgba(0, 0, 0, 0.6);\n    z-index: 9999;\n    justify-content: center;\n    align-items: center;\n  }\n\n  #custom-sale-popup {\n    background: #fff;\n    width: 90%;\n    max-width: 400px;\n    padding: 20px;\n    border-radius: 12px;\n    text-align: center;\n    position: relative;\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);\n  }\n\n  #custom-sale-popup img {\n    width: 100%;\n    border-radius: 10px;\n    margin-bottom: 15px;\n  }\n\n  #custom-sale-popup .close-popup {\n    position: absolute;\n    top: 8px;\n    right: 12px;\n    font-size: 24px;\n    font-weight: bold;\n    color: #000;\n    cursor: pointer;\n  }\n\n  .sale-timer-heading {\n    font-size: 18px;\n    font-weight: 600;\n    margin: 10px 0;\n  }\n\n  #sale-timer {\n    display: flex;\n    justify-content: center;\n    gap: 10px;\n    font-size: 20px;\n    font-weight: bold;\n    margin: 10px 0;\n    flex-wrap: wrap;\n  }\n\n  .time-box {\n    background: #f5f5f5;\n    padding: 10px 12px;\n    border-radius: 6px;\n    min-width: 55px;\n    text-align: center;\n  }\n\n  .time-box span {\n    display: block;\n    font-size: 12px;\n    font-weight: 500;\n    color: #555;\n  }\n\n  .shop-now-btn {\n    display: inline-block;\n    margin-top: 15px;\n    padding: 12px 20px;\n    background: #000;\n    color: #fff;\n    border-radius: 6px;\n    font-weight: 600;\n    text-decoration: none;\n  }\n<\/style>\n\n<div id=\"custom-sale-popup-overlay\">\n  <div id=\"custom-sale-popup\">\n    <span class=\"close-popup\" onclick=\"closePopup()\">&times;<\/span>\n\n    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Timer.webp?v=1751376088\" alt=\"Sale Banner\">\n\n    <div class=\"sale-timer-heading\"> Sale Starts In:<\/div>\n\n    <div id=\"sale-timer\">\n      <div class=\"time-box\"><div id=\"days\">00<\/div><span>Days<\/span><\/div>\n      <div class=\"time-box\"><div id=\"hours\">00<\/div><span>Hours<\/span><\/div>\n      <div class=\"time-box\"><div id=\"minutes\">00<\/div><span>Mins<\/span><\/div>\n      <div class=\"time-box\"><div id=\"seconds\">00<\/div><span>Secs<\/span><\/div>\n    <\/div>\n\n    <a href=\"\/collections\/all-shop\" class=\"shop-now-btn\">Shop Now<\/a>\n  <\/div>\n<\/div>\n\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    const popupOverlay = document.getElementById('custom-sale-popup-overlay');\n    const popup = document.getElementById('custom-sale-popup');\n\n    \/\/ Show popup after 5s only if not shown in this session\n    if (!sessionStorage.getItem(\"popupShown\")) {\n      setTimeout(function () {\n        popupOverlay.style.display = 'flex';\n        sessionStorage.setItem(\"popupShown\", \"true\");\n      }, 5000);\n    }\n\n    \/\/ Close when clicking outside popup\n    popupOverlay.addEventListener(\"click\", function (event) {\n      if (!popup.contains(event.target)) {\n        closePopup();\n      }\n    });\n\n    \/\/ Close popup function\n    window.closePopup = function () {\n      popupOverlay.style.display = 'none';\n    };\n\n    \/\/ Countdown timer logic\n    const countdownDate = new Date(\"July 2, 2025 23:59:59\").getTime();\n\n    const updateTimer = () => {\n      const now = new Date().getTime();\n      const distance = countdownDate - now;\n\n      if (distance < 0) {\n        document.getElementById(\"days\").textContent = \"00\";\n        document.getElementById(\"hours\").textContent = \"00\";\n        document.getElementById(\"minutes\").textContent = \"00\";\n        document.getElementById(\"seconds\").textContent = \"00\";\n        return;\n      }\n\n      const days = String(Math.floor(distance \/ (1000 * 60 * 60 * 24))).padStart(2, '0');\n      const hours = String(Math.floor((distance % (1000 * 60 * 60 * 24)) \/ (1000 * 60 * 60))).padStart(2, '0');\n      const minutes = String(Math.floor((distance % (1000 * 60 * 60)) \/ (1000 * 60))).padStart(2, '0');\n      const seconds = String(Math.floor((distance % (1000 * 60)) \/ 1000)).padStart(2, '0');\n\n      document.getElementById(\"days\").textContent = days;\n      document.getElementById(\"hours\").textContent = hours;\n      document.getElementById(\"minutes\").textContent = minutes;\n      document.getElementById(\"seconds\").textContent = seconds;\n    };\n\n    updateTimer();\n    setInterval(updateTimer, 1000);\n  });\n<\/script>","color_scheme":"","padding_top":0,"padding_bottom":0}},"custom_liquid_VGmMtg":{"type":"custom-liquid","disabled":true,"settings":{"custom_liquid":"<style>\n  #custom-sale-popup-overlay {\n    display: none;\n    position: fixed;\n    top: 0; left: 0;\n    width: 100%; height: 100%;\n    background: rgba(0, 0, 0, 0.6);\n    z-index: 9999;\n    justify-content: center;\n    align-items: center;\n  }\n\n  #custom-sale-popup {\n    background: #fff;\n    width: 90%;\n    max-width: 400px;\n    padding: 20px;\n    border-radius: 12px;\n    text-align: center;\n    position: relative;\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);\n  }\n\n  #custom-sale-popup img {\n    width: 100%;\n    border-radius: 10px;\n    margin-bottom: 0;\n    cursor: pointer;\n  }\n\n  #custom-sale-popup .close-popup {\n    position: absolute;\n    top: 8px;\n    right: 12px;\n    font-size: 24px;\n    font-weight: bold;\n    color: #000;\n    cursor: pointer;\n  }\n<\/style>\n\n<div id=\"custom-sale-popup-overlay\">\n  <div id=\"custom-sale-popup\">\n    <span class=\"close-popup\" onclick=\"closePopup()\">&times;<\/span>\n\n    <a href=\"\/collections\/all-shop\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Pop_up_3f9c993a-9f6b-4851-83ea-5606b4d1a521.webp?v=1758688817\" alt=\"Sale Banner\">\n    <\/a>\n  <\/div>\n<\/div>\n\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    const popupOverlay = document.getElementById('custom-sale-popup-overlay');\n    const popup = document.getElementById('custom-sale-popup');\n\n    const currentUrl = window.location.pathname;\n\n    \/\/ Do not show popup on this specific collection page\n    if (currentUrl === \"\/collections\/special-collection\") {\n      return;\n    }\n\n    \/\/ Show popup after 5 seconds only if not shown in this session\n    if (!sessionStorage.getItem(\"popupShown\")) {\n      setTimeout(function () {\n        popupOverlay.style.display = 'flex';\n        sessionStorage.setItem(\"popupShown\", \"true\");\n      }, 5000);\n    }\n\n    \/\/ Close popup when clicking outside the popup box\n    popupOverlay.addEventListener(\"click\", function (event) {\n      if (!popup.contains(event.target)) {\n        closePopup();\n      }\n    });\n\n    \/\/ Close function\n    window.closePopup = function () {\n      popupOverlay.style.display = 'none';\n    };\n  });\n<\/script>","color_scheme":"","padding_top":0,"padding_bottom":0}},"1760506777f0a73cbf":{"type":"_blocks","blocks":{"ai_gen_block_5640033_XJy873":{"type":"ai_gen_block_5640033","name":"Floating Scroll to Top (Right)","settings":{"button_size":56,"icon_size":24,"button_background":"#ece8da","button_hover_background":"#253230","button_text_color":"#54483c","button_hover_text_color":"#ffffff","border_thickness":0,"border_color":"#ece8da","shadow_opacity":20,"desktop_bottom_position":72,"desktop_right_position":24,"mobile_bottom_position":136,"mobile_right_position":18,"scroll_threshold":300,"scroll_duration":1000},"blocks":{}}},"block_order":["ai_gen_block_5640033_XJy873"],"settings":{}},"custom_liquid_c9prmJ":{"type":"custom-liquid","settings":{"custom_liquid":"<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Minimal Mobile Footer Menu<\/title>\n    <link href=\"https:\/\/cdnjs.cloudflare.com\/ajax\/libs\/font-awesome\/5.15.4\/css\/all.min.css\" rel=\"stylesheet\">\n    <style>\n        body {\n            margin: 0;\n            font-family: Arial, sans-serif;\n        }\n\n        .mobile-footer-menu {\n            position: fixed;\n            bottom: 0;\n            left: 0;\n            width: 100%;\n            background: #ffffff;\n            padding: 10px 0;\n            display: flex;\n            justify-content: space-around;\n            align-items: center;\n            box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);\n            border-top-left-radius: 15px;\n            border-top-right-radius: 15px;\n            z-index: 100;\n            transition: background 0.3s ease;\n        }\n\n        .mobile-footer-menu a {\n            color: #333333;\n            text-align: center;\n            font-size: 20px;\n            text-decoration: none;\n            padding: 8px;\n            transition: transform 0.2s ease, color 0.3s ease;\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n        }\n\n        .mobile-footer-menu a:hover {\n            color: #f39c12;\n            transform: scale(1.1);\n        }\n\n        .mobile-footer-menu a span {\n            font-size: 12px;\n            margin-top: 5px;\n            color: #666666;\n        }\n\n        .wishlist-icon {\n            color: #e74c3c;\n        }\n\n        .wishlist-icon:hover {\n            color: #c0392b;\n        }\n\n        @media (min-width: 769px) {\n            .mobile-footer-menu {\n                display: none;\n            }\n        }\n\n        @media (max-width: 768px) {\n            .mobile-footer-menu a {\n                font-size: 18px;\n                padding: 6px;\n            }\n        }\n    <\/style>\n<\/head>\n<body>\n\n    <!-- Mobile Footer Menu Bar -->\n    <div class=\"mobile-footer-menu\">\n        <!-- Home Icon -->\n        <a href=\"https:\/\/2xnutrition.com\/\" title=\"Home\">\n            <i class=\"fas fa-home\"><\/i>\n            <span>Home<\/span>\n        <\/a>\n\n        <!-- Wishlist Icon -->\n        <a style=\"\n    margin-top: 0px;\n\"href=\"\/pages\/wishlist\" class=\"wishlist-icon\" title=\"Wishlist\">\n            <svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"24\" height=\"24\" fill=\"none\" viewBox=\"0 0 24 24\">\n                <path d=\"M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z\" fill=\"currentColor\"><\/path>\n            <\/svg>\n            <span style=\"\n    margin-top: 0px;\n\">Wishlist<\/span>\n        <\/a>\n\n        <!-- Shop All Icon -->\n        <a href=\"https:\/\/2xnutrition.com\/collections\/all-shop\" title=\"Shop All\">\n            <i class=\"fas fa-th\"><\/i>\n            <span>Shop All<\/span>\n        <\/a>\n\n        <!-- Tracking Icon (Replaces Cart) -->\n        <a href=\"https:\/\/2xnutrition.shipments.live\/track\" title=\"Track Order\">\n            <i class=\"fas fa-shipping-fast\"><\/i>\n            <span>Tracking<\/span>\n        <\/a>\n\n        <!-- Account Icon -->\n        <a href=\"\/account\" title=\"Profile\">\n            <i class=\"fas fa-user\"><\/i>\n            <span>Profile<\/span>\n        <\/a>\n    <\/div>\n\n<\/body>\n<\/html>","color_scheme":"","padding_top":0,"padding_bottom":0}},"newsletter":{"type":"newsletter","blocks":{"heading":{"type":"heading","settings":{"heading":"SUBSCRIBE TO OUR EMAILS","heading_size":"h1"}},"paragraph":{"type":"paragraph","settings":{"text":"<p>Be the first to know about new collections and exclusive offers.<\/p>"}},"email-form":{"type":"email_form","settings":{}}},"block_order":["heading","paragraph","email-form"],"disabled":true,"settings":{"color_scheme":"scheme-4","full_width":true,"padding_top":40,"padding_bottom":56}},"instant_l_hysz_bt4ot99_oo5_g_JBbTEF":{"type":"instant-lHyszBT4ot99OO5G","disabled":true,"custom_css":[".__instant.ilHyszBT4ot99OO5G .iYoMfYGBPeyXyqr4R,.__instant.ilHyszBT4ot99OO5G .iLRFpmpsRXfBvTOOc,.__instant.ilHyszBT4ot99OO5G .iu1y60DP3amgFq5fJ,.__instant.ilHyszBT4ot99OO5G .ikWxsD2IJgXafNBlM {font-weight: bold;}"],"settings":{"image_lhDOVkGZMOinTfD8":"shopify:\/\/shop_images\/logo-black.png","text_SimbloFEcGQitSHN":"<p>At 2X Nutrition, we provide science-backed supplements to help you achieve your fitness goals and live healthier. Transform your body, transform your life.<\/p>","url_SimbloFEcGQitSHN":"","text_GqDhtR5Eboqot65p":"","text_38kB6rcVHushCP2S":"<p>Home<\/p>","url_38kB6rcVHushCP2S":"","text_BpdrHP2QQitdD3IN":"<p>Shop<\/p>","url_BpdrHP2QQitdD3IN":"","text_KTIaK7l55J3FdumO":"<p>About<\/p>","url_KTIaK7l55J3FdumO":"","text_u1y60DP3amgFq5fJ":"<p>Quick Links<\/p>","text_M5cNTFx4tdgWxmI1":"<p>Home<\/p>","url_M5cNTFx4tdgWxmI1":"https:\/\/2xnutrition.com","text_LYNHnKEwK6afOEHX":"<p>About  Us<\/p>","url_LYNHnKEwK6afOEHX":"shopify:\/\/pages\/about-us","text_jhPvqUgZbqqeUANe":"<p>Shop <\/p>","url_jhPvqUgZbqqeUANe":"shopify:\/\/collections\/all","text_Q4TaFAfCaysOaEYN":"<p>Combos<\/p>","url_Q4TaFAfCaysOaEYN":"shopify:\/\/collections\/combos","text_bjX3ZEzOQz9AIpNm":"<p>Blogs<\/p>","url_bjX3ZEzOQz9AIpNm":"shopify:\/\/blogs\/articles","text_kWxsD2IJgXafNBlM":"<p>Shop By Category<\/p>","text_fVMKmceMtVGLFpmY":"<p>Proteins<\/p>","url_fVMKmceMtVGLFpmY":"shopify:\/\/collections\/muscle-building","text_FWB47g487s9esVl1":"<p>Pre & Post Work<\/p>","url_FWB47g487s9esVl1":"shopify:\/\/collections\/performance","text_UgPswA90HM8sUTwN":"<p>MetaBoost<\/p>","url_UgPswA90HM8sUTwN":"shopify:\/\/collections\/weight-loss","text_FCV7XsG0wOSBd9n7":"<p>Weight Gainers<\/p>","url_FCV7XsG0wOSBd9n7":"shopify:\/\/collections\/bulk-up","text_r9HUtrwNeDlXrdRN":"<p>Vitamins & Minerals<\/p>","url_r9HUtrwNeDlXrdRN":"shopify:\/\/products\/vitammune","text_YoMfYGBPeyXyqr4R":"<p>Quick Links<\/p>","text_qkjirW8UCVrrYyuC":"<p>Our Story<\/p>","url_qkjirW8UCVrrYyuC":"shopify:\/\/pages\/about-us","text_rcoMxSCeePgsnMTX":"<p>Articles<\/p>","url_rcoMxSCeePgsnMTX":"shopify:\/\/blogs\/articles","text_8wOdS70TP9y9socJ":"<p>VBlogs<\/p>","url_8wOdS70TP9y9socJ":"shopify:\/\/blogs\/video-blogs","text_Or3ffckxursxU2g0":"<p>Contact Us<\/p>","url_Or3ffckxursxU2g0":"shopify:\/\/pages\/contact-us","text_prUEUczfxHi4Vgay":"<p>Track My Order<\/p>","url_prUEUczfxHi4Vgay":"https:\/\/2xnutrition.shipments.live\/track","text_LRFpmpsRXfBvTOOc":"<p>Products<\/p>","text_E1wMASZ6dVR6u60K":"<p>Creatine Monohydrate<\/p>","url_E1wMASZ6dVR6u60K":"shopify:\/\/products\/creatine-monohydrate","text_vmwdGt1Z4vM56m1g":"<p>IsoMagic<\/p>","url_vmwdGt1Z4vM56m1g":"shopify:\/\/products\/isomagic","text_E6VDZRmMaQ7ffgEq":"<p>RealGainz<\/p>","url_E6VDZRmMaQ7ffgEq":"shopify:\/\/products\/realgainz-belgian-chocolate-1kg","text_WaZbUwuFeCuZCqgH":"<p>MetaBoost<\/p>","url_WaZbUwuFeCuZCqgH":"shopify:\/\/products\/metaboost","text_UxYQEXJETnfdCZ7Z":"<p>PowerHouse<\/p>","url_UxYQEXJETnfdCZ7Z":"shopify:\/\/products\/powerhouse","url_By61dsE3ZqKq54jK":"https:\/\/www.facebook.com\/people\/2X-Nutrition\/61559157772330\/?rdid=TTiqwxNzDXVq2kAW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F187U4yth5W%2F","url_gimuyhtkJcPRLx3s":"https:\/\/www.instagram.com\/2xnutrition\/?igsh=MTNmZzRyanZmdW5oYw%3D%3D#","url_StKi2meNhji1wqxy":"https:\/\/www.youtube.com\/@2xnutrition","text_wnHzztq314kO4M7O":"","text_SrgPugKpesoTJYVa":"<p>Privacy Policy<\/p>","url_SrgPugKpesoTJYVa":"shopify:\/\/policies\/privacy-policy","text_w0bJ7PHsvUAsnnSJ":"<p>Refund Policy<\/p>","url_w0bJ7PHsvUAsnnSJ":"shopify:\/\/policies\/refund-policy","text_QPoRf2cySHThh2NU":"<p>Shipping Policy<\/p>","url_QPoRf2cySHThh2NU":"shopify:\/\/policies\/shipping-policy","text_y9NJXoMxWWnI6cGc":"<p>Terms of Service<\/p>","url_y9NJXoMxWWnI6cGc":"shopify:\/\/policies\/terms-of-service","text_ccGlBHyWPjjHsUtA":"<p>Contact Information<\/p>","url_ccGlBHyWPjjHsUtA":"shopify:\/\/policies\/contact-information","text_MkNbCmlh9Q12swBu":"<p>© 2025 - 2X Nutrition.<\/p>","padding_top":0,"padding_bottom":0}},"footer":{"type":"footer","blocks":{"brand_information_QKbCgd":{"type":"brand_information","settings":{"show_social":true}},"link_list_ciDPK4":{"type":"link_list","settings":{"heading":"About Us","menu":"footer"}},"link_list_BLAqJV":{"type":"link_list","settings":{"heading":"Shop By Categroy","menu":"shop-by-category"}},"link_list_mtK8yJ":{"type":"link_list","settings":{"heading":"Quick Links","menu":"quick-links"}}},"block_order":["brand_information_QKbCgd","link_list_ciDPK4","link_list_BLAqJV","link_list_mtK8yJ"],"custom_css":[],"settings":{"color_scheme":"scheme-2","newsletter_enable":false,"newsletter_heading":"","enable_follow_on_shop":true,"show_social":false,"enable_country_selector":true,"enable_language_selector":true,"payment_enable":true,"show_policy":true,"margin_top":0,"padding_top":44,"padding_bottom":100}}},"order":["custom_liquid_AYLDia","custom_liquid_VGmMtg","1760506777f0a73cbf","custom_liquid_c9prmJ","newsletter","instant_l_hysz_bt4ot99_oo5_g_JBbTEF","footer"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "custom_liquid_AYLDia": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<style>\n  #custom-sale-popup-overlay {\n    display: none;\n    position: fixed;\n    top: 0; left: 0;\n    width: 100%; height: 100%;\n    background: rgba(0, 0, 0, 0.6);\n    z-index: 9999;\n    justify-content: center;\n    align-items: center;\n  }\n\n  #custom-sale-popup {\n    background: #fff;\n    width: 90%;\n    max-width: 400px;\n    padding: 20px;\n    border-radius: 12px;\n    text-align: center;\n    position: relative;\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);\n  }\n\n  #custom-sale-popup img {\n    width: 100%;\n    border-radius: 10px;\n    margin-bottom: 15px;\n  }\n\n  #custom-sale-popup .close-popup {\n    position: absolute;\n    top: 8px;\n    right: 12px;\n    font-size: 24px;\n    font-weight: bold;\n    color: #000;\n    cursor: pointer;\n  }\n\n  .sale-timer-heading {\n    font-size: 18px;\n    font-weight: 600;\n    margin: 10px 0;\n  }\n\n  #sale-timer {\n    display: flex;\n    justify-content: center;\n    gap: 10px;\n    font-size: 20px;\n    font-weight: bold;\n    margin: 10px 0;\n    flex-wrap: wrap;\n  }\n\n  .time-box {\n    background: #f5f5f5;\n    padding: 10px 12px;\n    border-radius: 6px;\n    min-width: 55px;\n    text-align: center;\n  }\n\n  .time-box span {\n    display: block;\n    font-size: 12px;\n    font-weight: 500;\n    color: #555;\n  }\n\n  .shop-now-btn {\n    display: inline-block;\n    margin-top: 15px;\n    padding: 12px 20px;\n    background: #000;\n    color: #fff;\n    border-radius: 6px;\n    font-weight: 600;\n    text-decoration: none;\n  }\n</style>\n\n<div id=\"custom-sale-popup-overlay\">\n  <div id=\"custom-sale-popup\">\n    <span class=\"close-popup\" onclick=\"closePopup()\">&times;</span>\n\n    <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Timer.webp?v=1751376088\" alt=\"Sale Banner\">\n\n    <div class=\"sale-timer-heading\"> Sale Starts In:</div>\n\n    <div id=\"sale-timer\">\n      <div class=\"time-box\"><div id=\"days\">00</div><span>Days</span></div>\n      <div class=\"time-box\"><div id=\"hours\">00</div><span>Hours</span></div>\n      <div class=\"time-box\"><div id=\"minutes\">00</div><span>Mins</span></div>\n      <div class=\"time-box\"><div id=\"seconds\">00</div><span>Secs</span></div>\n    </div>\n\n    <a href=\"/collections/all-shop\" class=\"shop-now-btn\">Shop Now</a>\n  </div>\n</div>\n\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    const popupOverlay = document.getElementById('custom-sale-popup-overlay');\n    const popup = document.getElementById('custom-sale-popup');\n\n    // Show popup after 5s only if not shown in this session\n    if (!sessionStorage.getItem(\"popupShown\")) {\n      setTimeout(function () {\n        popupOverlay.style.display = 'flex';\n        sessionStorage.setItem(\"popupShown\", \"true\");\n      }, 5000);\n    }\n\n    // Close when clicking outside popup\n    popupOverlay.addEventListener(\"click\", function (event) {\n      if (!popup.contains(event.target)) {\n        closePopup();\n      }\n    });\n\n    // Close popup function\n    window.closePopup = function () {\n      popupOverlay.style.display = 'none';\n    };\n\n    // Countdown timer logic\n    const countdownDate = new Date(\"July 2, 2025 23:59:59\").getTime();\n\n    const updateTimer = () => {\n      const now = new Date().getTime();\n      const distance = countdownDate - now;\n\n      if (distance < 0) {\n        document.getElementById(\"days\").textContent = \"00\";\n        document.getElementById(\"hours\").textContent = \"00\";\n        document.getElementById(\"minutes\").textContent = \"00\";\n        document.getElementById(\"seconds\").textContent = \"00\";\n        return;\n      }\n\n      const days = String(Math.floor(distance / (1000 * 60 * 60 * 24))).padStart(2, '0');\n      const hours = String(Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60))).padStart(2, '0');\n      const minutes = String(Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');\n      const seconds = String(Math.floor((distance % (1000 * 60)) / 1000)).padStart(2, '0');\n\n      document.getElementById(\"days\").textContent = days;\n      document.getElementById(\"hours\").textContent = hours;\n      document.getElementById(\"minutes\").textContent = minutes;\n      document.getElementById(\"seconds\").textContent = seconds;\n    };\n\n    updateTimer();\n    setInterval(updateTimer, 1000);\n  });\n</script>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_VGmMtg": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<style>\n  #custom-sale-popup-overlay {\n    display: none;\n    position: fixed;\n    top: 0; left: 0;\n    width: 100%; height: 100%;\n    background: rgba(0, 0, 0, 0.6);\n    z-index: 9999;\n    justify-content: center;\n    align-items: center;\n  }\n\n  #custom-sale-popup {\n    background: #fff;\n    width: 90%;\n    max-width: 400px;\n    padding: 20px;\n    border-radius: 12px;\n    text-align: center;\n    position: relative;\n    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);\n  }\n\n  #custom-sale-popup img {\n    width: 100%;\n    border-radius: 10px;\n    margin-bottom: 0;\n    cursor: pointer;\n  }\n\n  #custom-sale-popup .close-popup {\n    position: absolute;\n    top: 8px;\n    right: 12px;\n    font-size: 24px;\n    font-weight: bold;\n    color: #000;\n    cursor: pointer;\n  }\n</style>\n\n<div id=\"custom-sale-popup-overlay\">\n  <div id=\"custom-sale-popup\">\n    <span class=\"close-popup\" onclick=\"closePopup()\">&times;</span>\n\n    <a href=\"/collections/all-shop\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Pop_up_3f9c993a-9f6b-4851-83ea-5606b4d1a521.webp?v=1758688817\" alt=\"Sale Banner\">\n    </a>\n  </div>\n</div>\n\n<script>\n  document.addEventListener(\"DOMContentLoaded\", function () {\n    const popupOverlay = document.getElementById('custom-sale-popup-overlay');\n    const popup = document.getElementById('custom-sale-popup');\n\n    const currentUrl = window.location.pathname;\n\n    // Do not show popup on this specific collection page\n    if (currentUrl === \"/collections/special-collection\") {\n      return;\n    }\n\n    // Show popup after 5 seconds only if not shown in this session\n    if (!sessionStorage.getItem(\"popupShown\")) {\n      setTimeout(function () {\n        popupOverlay.style.display = 'flex';\n        sessionStorage.setItem(\"popupShown\", \"true\");\n      }, 5000);\n    }\n\n    // Close popup when clicking outside the popup box\n    popupOverlay.addEventListener(\"click\", function (event) {\n      if (!popup.contains(event.target)) {\n        closePopup();\n      }\n    });\n\n    // Close function\n    window.closePopup = function () {\n      popupOverlay.style.display = 'none';\n    };\n  });\n</script>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "1760506777f0a73cbf": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_5640033_XJy873": {
+          "type": "ai_gen_block_5640033",
+          "name": "Floating Scroll to Top (Right)",
+          "settings": {
+            "button_size": 56,
+            "icon_size": 24,
+            "button_background": "#ece8da",
+            "button_hover_background": "#253230",
+            "button_text_color": "#54483c",
+            "button_hover_text_color": "#ffffff",
+            "border_thickness": 0,
+            "border_color": "#ece8da",
+            "shadow_opacity": 20,
+            "desktop_bottom_position": 72,
+            "desktop_right_position": 24,
+            "mobile_bottom_position": 136,
+            "mobile_right_position": 18,
+            "scroll_threshold": 300,
+            "scroll_duration": 1000
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_5640033_XJy873"
+      ],
+      "settings": {}
+    },
+    "custom_liquid_c9prmJ": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Minimal Mobile Footer Menu</title>\n    <link href=\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css\" rel=\"stylesheet\">\n    <style>\n        body {\n            margin: 0;\n            font-family: Arial, sans-serif;\n        }\n\n        .mobile-footer-menu {\n            position: fixed;\n            bottom: 0;\n            left: 0;\n            width: 100%;\n            background: #ffffff;\n            padding: 10px 0;\n            display: flex;\n            justify-content: space-around;\n            align-items: center;\n            box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);\n            border-top-left-radius: 15px;\n            border-top-right-radius: 15px;\n            z-index: 100;\n            transition: background 0.3s ease;\n        }\n\n        .mobile-footer-menu a {\n            color: #333333;\n            text-align: center;\n            font-size: 20px;\n            text-decoration: none;\n            padding: 8px;\n            transition: transform 0.2s ease, color 0.3s ease;\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n        }\n\n        .mobile-footer-menu a:hover {\n            color: #f39c12;\n            transform: scale(1.1);\n        }\n\n        .mobile-footer-menu a span {\n            font-size: 12px;\n            margin-top: 5px;\n            color: #666666;\n        }\n\n        .wishlist-icon {\n            color: #e74c3c;\n        }\n\n        .wishlist-icon:hover {\n            color: #c0392b;\n        }\n\n        @media (min-width: 769px) {\n            .mobile-footer-menu {\n                display: none;\n            }\n        }\n\n        @media (max-width: 768px) {\n            .mobile-footer-menu a {\n                font-size: 18px;\n                padding: 6px;\n            }\n        }\n    </style>\n</head>\n<body>\n\n    <!-- Mobile Footer Menu Bar -->\n    <div class=\"mobile-footer-menu\">\n        <!-- Home Icon -->\n        <a href=\"https://2xnutrition.com/\" title=\"Home\">\n            <i class=\"fas fa-home\"></i>\n            <span>Home</span>\n        </a>\n\n        <!-- Wishlist Icon -->\n        <a style=\"\n    margin-top: 0px;\n\"href=\"/pages/wishlist\" class=\"wishlist-icon\" title=\"Wishlist\">\n            <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"none\" viewBox=\"0 0 24 24\">\n                <path d=\"M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z\" fill=\"currentColor\"></path>\n            </svg>\n            <span style=\"\n    margin-top: 0px;\n\">Wishlist</span>\n        </a>\n\n        <!-- Shop All Icon -->\n        <a href=\"https://2xnutrition.com/collections/all-shop\" title=\"Shop All\">\n            <i class=\"fas fa-th\"></i>\n            <span>Shop All</span>\n        </a>\n\n        <!-- Tracking Icon (Replaces Cart) -->\n        <a href=\"https://2xnutrition.shipments.live/track\" title=\"Track Order\">\n            <i class=\"fas fa-shipping-fast\"></i>\n            <span>Tracking</span>\n        </a>\n\n        <!-- Account Icon -->\n        <a href=\"/account\" title=\"Profile\">\n            <i class=\"fas fa-user\"></i>\n            <span>Profile</span>\n        </a>\n    </div>\n\n</body>\n</html>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "SUBSCRIBE TO OUR EMAILS",
+            "heading_size": "h1"
+          }
+        },
+        "paragraph": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know about new collections and exclusive offers.</p>"
+          }
+        },
+        "email-form": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "heading",
+        "paragraph",
+        "email-form"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 56
+      }
+    },
+    "instant_l_hysz_bt4ot99_oo5_g_JBbTEF": {
+      "type": "instant-lHyszBT4ot99OO5G",
+      "disabled": true,
+      "custom_css": [
+        ".__instant.ilHyszBT4ot99OO5G .iYoMfYGBPeyXyqr4R,.__instant.ilHyszBT4ot99OO5G .iLRFpmpsRXfBvTOOc,.__instant.ilHyszBT4ot99OO5G .iu1y60DP3amgFq5fJ,.__instant.ilHyszBT4ot99OO5G .ikWxsD2IJgXafNBlM {font-weight: bold;}"
+      ],
+      "settings": {
+        "image_lhDOVkGZMOinTfD8": "shopify://shop_images/logo-black.png",
+        "text_SimbloFEcGQitSHN": "<p>At 2X Nutrition, we provide science-backed supplements to help you achieve your fitness goals and live healthier. Transform your body, transform your life.</p>",
+        "url_SimbloFEcGQitSHN": "",
+        "text_GqDhtR5Eboqot65p": "",
+        "text_38kB6rcVHushCP2S": "<p>Home</p>",
+        "url_38kB6rcVHushCP2S": "",
+        "text_BpdrHP2QQitdD3IN": "<p>Shop</p>",
+        "url_BpdrHP2QQitdD3IN": "",
+        "text_KTIaK7l55J3FdumO": "<p>About</p>",
+        "url_KTIaK7l55J3FdumO": "",
+        "text_u1y60DP3amgFq5fJ": "<p>Quick Links</p>",
+        "text_M5cNTFx4tdgWxmI1": "<p>Home</p>",
+        "url_M5cNTFx4tdgWxmI1": "https://2xnutrition.com",
+        "text_LYNHnKEwK6afOEHX": "<p>About  Us</p>",
+        "url_LYNHnKEwK6afOEHX": "shopify://pages/about-us",
+        "text_jhPvqUgZbqqeUANe": "<p>Shop </p>",
+        "url_jhPvqUgZbqqeUANe": "shopify://collections/all",
+        "text_Q4TaFAfCaysOaEYN": "<p>Combos</p>",
+        "url_Q4TaFAfCaysOaEYN": "shopify://collections/combos",
+        "text_bjX3ZEzOQz9AIpNm": "<p>Blogs</p>",
+        "url_bjX3ZEzOQz9AIpNm": "shopify://blogs/articles",
+        "text_kWxsD2IJgXafNBlM": "<p>Shop By Category</p>",
+        "text_fVMKmceMtVGLFpmY": "<p>Proteins</p>",
+        "url_fVMKmceMtVGLFpmY": "shopify://collections/muscle-building",
+        "text_FWB47g487s9esVl1": "<p>Pre & Post Work</p>",
+        "url_FWB47g487s9esVl1": "shopify://collections/performance",
+        "text_UgPswA90HM8sUTwN": "<p>MetaBoost</p>",
+        "url_UgPswA90HM8sUTwN": "shopify://collections/weight-loss",
+        "text_FCV7XsG0wOSBd9n7": "<p>Weight Gainers</p>",
+        "url_FCV7XsG0wOSBd9n7": "shopify://collections/bulk-up-supplements",
+        "text_r9HUtrwNeDlXrdRN": "<p>Vitamins & Minerals</p>",
+        "url_r9HUtrwNeDlXrdRN": "shopify://products/vitammune",
+        "text_YoMfYGBPeyXyqr4R": "<p>Quick Links</p>",
+        "text_qkjirW8UCVrrYyuC": "<p>Our Story</p>",
+        "url_qkjirW8UCVrrYyuC": "shopify://pages/about-us",
+        "text_rcoMxSCeePgsnMTX": "<p>Articles</p>",
+        "url_rcoMxSCeePgsnMTX": "shopify://blogs/articles",
+        "text_8wOdS70TP9y9socJ": "<p>VBlogs</p>",
+        "url_8wOdS70TP9y9socJ": "shopify://blogs/video-blogs",
+        "text_Or3ffckxursxU2g0": "<p>Contact Us</p>",
+        "url_Or3ffckxursxU2g0": "shopify://pages/contact-us",
+        "text_prUEUczfxHi4Vgay": "<p>Track My Order</p>",
+        "url_prUEUczfxHi4Vgay": "https://2xnutrition.shipments.live/track",
+        "text_LRFpmpsRXfBvTOOc": "<p>Products</p>",
+        "text_E1wMASZ6dVR6u60K": "<p>Creatine Monohydrate</p>",
+        "url_E1wMASZ6dVR6u60K": "shopify://products/creatine-monohydrate",
+        "text_vmwdGt1Z4vM56m1g": "<p>IsoMagic</p>",
+        "url_vmwdGt1Z4vM56m1g": "shopify://products/isomagic",
+        "text_E6VDZRmMaQ7ffgEq": "<p>RealGainz</p>",
+        "url_E6VDZRmMaQ7ffgEq": "shopify://products/realgainz-belgian-chocolate-1kg",
+        "text_WaZbUwuFeCuZCqgH": "<p>MetaBoost</p>",
+        "url_WaZbUwuFeCuZCqgH": "shopify://products/metaboost",
+        "text_UxYQEXJETnfdCZ7Z": "<p>PowerHouse</p>",
+        "url_UxYQEXJETnfdCZ7Z": "shopify://products/powerhouse",
+        "url_By61dsE3ZqKq54jK": "https://www.facebook.com/people/2X-Nutrition/61559157772330/?rdid=TTiqwxNzDXVq2kAW&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F187U4yth5W%2F",
+        "url_gimuyhtkJcPRLx3s": "https://www.instagram.com/2xnutrition/?igsh=MTNmZzRyanZmdW5oYw%3D%3D#",
+        "url_StKi2meNhji1wqxy": "https://www.youtube.com/@2xnutrition",
+        "text_wnHzztq314kO4M7O": "",
+        "text_SrgPugKpesoTJYVa": "<p>Privacy Policy</p>",
+        "url_SrgPugKpesoTJYVa": "shopify://policies/privacy-policy",
+        "text_w0bJ7PHsvUAsnnSJ": "<p>Refund Policy</p>",
+        "url_w0bJ7PHsvUAsnnSJ": "shopify://policies/refund-policy",
+        "text_QPoRf2cySHThh2NU": "<p>Shipping Policy</p>",
+        "url_QPoRf2cySHThh2NU": "shopify://policies/shipping-policy",
+        "text_y9NJXoMxWWnI6cGc": "<p>Terms of Service</p>",
+        "url_y9NJXoMxWWnI6cGc": "shopify://policies/terms-of-service",
+        "text_ccGlBHyWPjjHsUtA": "<p>Contact Information</p>",
+        "url_ccGlBHyWPjjHsUtA": "shopify://policies/contact-information",
+        "text_MkNbCmlh9Q12swBu": "<p>© 2025 - 2X Nutrition.</p>",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "brand_information_QKbCgd": {
+          "type": "brand_information",
+          "settings": {
+            "show_social": true
+          }
+        },
+        "link_list_ciDPK4": {
+          "type": "link_list",
+          "settings": {
+            "heading": "About Us",
+            "menu": "footer"
+          }
+        },
+        "link_list_BLAqJV": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Shop By Categroy",
+            "menu": "shop-by-category"
+          }
+        },
+        "link_list_mtK8yJ": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Quick Links",
+            "menu": "quick-links"
+          }
+        }
+      },
+      "block_order": [
+        "brand_information_QKbCgd",
+        "link_list_ciDPK4",
+        "link_list_BLAqJV",
+        "link_list_mtK8yJ"
+      ],
+      "custom_css": [],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "newsletter_enable": false,
+        "newsletter_heading": "",
+        "enable_follow_on_shop": true,
+        "show_social": false,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "payment_enable": true,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 44,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_AYLDia",
+    "custom_liquid_VGmMtg",
+    "1760506777f0a73cbf",
+    "custom_liquid_c9prmJ",
+    "newsletter",
+    "instant_l_hysz_bt4ot99_oo5_g_JBbTEF",
+    "footer"
+  ]
+}
