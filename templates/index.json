@@ -69,7 +69,7 @@
           "settings": {
             "desktop_image": "shopify://shop_images/Desktop_9_f0d8bb22-e76f-46c2-bf48-8467ef80b0e1.webp",
             "mobile_image": "shopify://shop_images/Mobile_7_f5a80a7b-9c13-41d4-893f-1594a9fb338a.webp",
-            "link": "shopify://collections/muscle-building"
+            "link": "shopify://collections/muscle-building-supplements"
           }
         }
       },
@@ -124,7 +124,7 @@
       "custom_css": [],
       "settings": {
         "collections": [
-          "muscle-building",
+          "muscle-building-supplements",
           "performance",
           "weight-loss",
           "bulk-up-supplements",
