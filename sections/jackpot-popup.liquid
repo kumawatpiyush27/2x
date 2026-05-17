@@ -1,0 +1,1249 @@
+{%- if section.settings.enable_popup -%}
+<div id="jackpot-popup-modal" class="jackpot-modal" style="display: none;">
+  <div class="jackpot-modal-overlay"></div>
+  <div class="jackpot-container">
+    <button id="jackpot-close-btn" class="jackpot-close">&times;</button>
+    
+    <div class="jackpot-card-inner">
+      <!-- Glow & Confetti Effects -->
+      <canvas id="jackpot-confetti-canvas"></canvas>
+      <div class="jackpot-glow-effect"></div>
+      
+      <!-- Header Area -->
+      <div class="jackpot-header">
+        <div class="jackpot-badge">🎰 TRY YOUR LUCK</div>
+        <h2 class="jackpot-title">{{ section.settings.headline }}</h2>
+        <p class="jackpot-subtitle">{{ section.settings.subheadline }}</p>
+      </div>
+
+      <!-- Slot Machine Section -->
+      <div class="slot-machine-panel">
+        <div class="slot-machine-frame">
+          <div class="slot-winning-line"></div>
+          
+          <!-- Reel 1 -->
+          <div class="slot-reel-wrapper">
+            <div class="slot-reel-strip" id="reel-strip-1">
+              <!-- JS will inject repeated items -->
+            </div>
+            <div class="slot-reel-overlay"></div>
+          </div>
+
+          <!-- Reel 2 -->
+          <div class="slot-reel-wrapper">
+            <div class="slot-reel-strip" id="reel-strip-2">
+              <!-- JS will inject repeated items -->
+            </div>
+            <div class="slot-reel-overlay"></div>
+          </div>
+
+          <!-- Reel 3 -->
+          <div class="slot-reel-wrapper">
+            <div class="slot-reel-strip" id="reel-strip-3">
+              <!-- JS will inject repeated items -->
+            </div>
+            <div class="slot-reel-overlay"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lead Capture Form / Spin Action -->
+      <div class="jackpot-interaction-zone">
+        <form id="jackpot-lead-form">
+          <div class="jackpot-input-group">
+            <div class="jackpot-input-icon">🇮🇳</div>
+            <input 
+              type="tel" 
+              id="jackpot-phone" 
+              placeholder="{{ section.settings.phone_placeholder }}" 
+              maxlength="10" 
+              required
+            />
+          </div>
+          <button type="submit" id="jackpot-spin-trigger" class="jackpot-btn-primary">
+            <span class="btn-shine"></span>
+            <span class="btn-text">{{ section.settings.button_text }}</span>
+          </button>
+        </form>
+
+        <!-- Result / Reward Reveal Panel (Hidden initially) -->
+        <div id="jackpot-result-panel" class="jackpot-result" style="display: none;">
+          <div class="jackpot-result-emoji">🎉</div>
+          <h3 class="jackpot-result-title">Congratulations!</h3>
+          <p class="jackpot-result-desc">You unlocked an exclusive reward!</p>
+          <div class="coupon-box">
+            <span id="coupon-code-text">------</span>
+            <button id="coupon-copy-btn" class="coupon-copy-badge">Copy</button>
+          </div>
+          <p class="coupon-validity">⚡ Valid for 24 Hours Only!</p>
+          <button id="jackpot-continue-btn" class="jackpot-btn-secondary">Shop Now</button>
+        </div>
+
+        <!-- Try Again Panel (For losing/retry) -->
+        <div id="jackpot-retry-panel" class="jackpot-result" style="display: none;">
+          <div class="jackpot-result-emoji">😔</div>
+          <h3 class="jackpot-result-title">Better Luck Next Time!</h3>
+          <p class="jackpot-result-desc">No match this time. Give it another shot?</p>
+          <button id="jackpot-retry-btn" class="jackpot-btn-primary">
+             <span class="btn-text">Try Again</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Footer Brand -->
+      <div class="jackpot-footer-brand">
+        <a href="https://thebotmode.com" target="_blank">
+          ⚡ Powered by 
+          <img src="https://thebotmode.com/wp-content/uploads/2025/04/Screenshot_1.png" alt="TheBotMode" />
+          TheBotMode
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+/* CSS VARIABLES FROM THEME CUSTOMIZER */
+:root {
+  --jk-brand-gold: {{ section.settings.brand_color }};
+  --jk-bg-main: {{ section.settings.bg_color }};
+  --jk-text-main: {{ section.settings.text_color }};
+  --jk-accent: {{ section.settings.accent_color }};
+  --jk-glass-border: rgba(255, 255, 255, 0.08);
+  --jk-glass-bg: rgba(255, 255, 255, 0.03);
+}
+
+/* Modal Overlay Styling */
+.jackpot-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 100000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--jk-text-main);
+}
+
+.jackpot-modal-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(4, 4, 6, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  animation: jkFadeIn 0.3s ease forwards;
+}
+
+/* Main Container */
+.jackpot-container {
+  position: relative;
+  width: 92%;
+  max-width: 440px;
+  background: radial-gradient(circle at top, rgba(243, 198, 35, 0.12) 0%, rgba(13, 13, 15, 1) 100%);
+  border: 1.5px solid var(--jk-brand-gold);
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(243, 198, 35, 0.25);
+  overflow: hidden;
+  animation: jkSlideUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.15) forwards;
+  z-index: 2;
+}
+
+/* Card inner details */
+.jackpot-card-inner {
+  padding: 30px 24px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+#jackpot-confetti-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* Glow Effect */
+.jackpot-glow-effect {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  background: var(--jk-brand-gold);
+  filter: blur(100px);
+  opacity: 0.15;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+/* Close Button */
+.jackpot-close {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--jk-glass-border);
+  color: var(--jk-text-main);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.2s ease;
+}
+
+.jackpot-close:hover {
+  background: var(--jk-brand-gold);
+  color: #000;
+  border-color: var(--jk-brand-gold);
+  transform: rotate(90deg);
+}
+
+/* Header styling */
+.jackpot-header {
+  text-align: center;
+  margin-bottom: 22px;
+  width: 100%;
+}
+
+.jackpot-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--jk-brand-gold);
+  background: rgba(243, 198, 35, 0.1);
+  border: 1px solid rgba(243, 198, 35, 0.25);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.jackpot-title {
+  font-size: 24px;
+  font-weight: 800;
+  margin: 0 0 6px 0;
+  color: #fff;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.jackpot-subtitle {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* --- SLOT MACHINE PANEL --- */
+.slot-machine-panel {
+  width: 100%;
+  background: #111114;
+  border: 1.5px solid var(--jk-glass-border);
+  box-shadow: inset 0 4px 20px rgba(0, 0, 0, 0.8);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.slot-machine-frame {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  position: relative;
+}
+
+/* Target Winning Line */
+.slot-winning-line {
+  position: absolute;
+  left: -20px;
+  right: -20px;
+  top: 50%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, var(--jk-brand-gold) 15%, var(--jk-brand-gold) 85%, transparent 100%);
+  transform: translateY(-50%);
+  z-index: 4;
+  pointer-events: none;
+  box-shadow: 0 0 10px var(--jk-brand-gold), 0 0 2px var(--jk-brand-gold);
+  opacity: 0.7;
+  animation: pulseLine 2s infinite ease-in-out;
+}
+
+/* Reel Layout */
+.slot-reel-wrapper {
+  height: 96px; /* height of exactly one item */
+  background: linear-gradient(180deg, #070708 0%, #151518 50%, #070708 100%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.9);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Cylindrical reflection glass overlay */
+.slot-reel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, 
+    rgba(0, 0, 0, 0.6) 0%, 
+    rgba(255, 255, 255, 0.08) 25%, 
+    rgba(255, 255, 255, 0) 50%, 
+    rgba(255, 255, 255, 0.08) 75%, 
+    rgba(0, 0, 0, 0.6) 100%
+  );
+  z-index: 3;
+  pointer-events: none;
+}
+
+.slot-reel-strip {
+  display: flex;
+  flex-direction: column;
+  transform: translate3d(0, 0, 0);
+  transition: transform 0s cubic-bezier(0.15, 0.85, 0.3, 1.05);
+  will-change: transform;
+}
+
+.slot-reel-item {
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  line-height: 96px;
+  user-select: none;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
+  transition: filter 0.15s ease-out;
+}
+
+/* Dynamic Reel Motion Blur class loaded via JS */
+.reel-blur {
+  filter: blur(4px);
+}
+
+.reel-shake {
+  animation: reelShake 0.1s infinite alternate;
+}
+
+/* --- LEAD INPUTS AND BUTTONS --- */
+.jackpot-interaction-zone {
+  width: 100%;
+  min-height: 100px;
+}
+
+.jackpot-input-group {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1.5px solid var(--jk-glass-border);
+  border-radius: 12px;
+  padding: 4px 14px;
+  margin-bottom: 14px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.jackpot-input-group:focus-within {
+  border-color: var(--jk-brand-gold);
+  background: rgba(243, 198, 35, 0.04);
+  box-shadow: 0 0 15px rgba(243, 198, 35, 0.12);
+}
+
+.jackpot-input-icon {
+  font-size: 15px;
+  margin-right: 10px;
+  user-select: none;
+}
+
+.jackpot-input-group input {
+  flex: 1;
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  color: #fff !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  padding: 10px 0 !important;
+  font-family: inherit;
+  width: 100%;
+}
+
+.jackpot-input-group input::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+/* Primary Action button with gold gradient and slide reflection */
+.jackpot-btn-primary {
+  width: 100%;
+  background: linear-gradient(135deg, var(--jk-brand-gold) 0%, #c49909 100%);
+  border: none;
+  outline: none;
+  padding: 14px 20px;
+  border-radius: 12px;
+  color: #000;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(243, 198, 35, 0.35);
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jackpot-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(243, 198, 35, 0.5);
+  background: linear-gradient(135deg, #ffd338 0%, var(--jk-brand-gold) 100%);
+}
+
+.jackpot-btn-primary:active {
+  transform: translateY(1px);
+}
+
+.jackpot-btn-primary:disabled {
+  background: #333 !important;
+  color: rgba(255, 255, 255, 0.3) !important;
+  cursor: not-allowed;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.btn-shine {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transform: skewX(-20deg);
+  animation: shineTrigger 4s infinite linear;
+}
+
+.btn-text {
+  position: relative;
+  z-index: 2;
+}
+
+/* Secondary Button style */
+.jackpot-btn-secondary {
+  width: 100%;
+  background: transparent;
+  border: 1.5px solid var(--jk-glass-border);
+  padding: 12px 20px;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 10px;
+}
+
+.jackpot-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: #fff;
+}
+
+/* --- REVEAL RESULTS CARD --- */
+.jackpot-result {
+  text-align: center;
+  animation: jkFadeIn 0.4s ease forwards;
+  width: 100%;
+}
+
+.jackpot-result-emoji {
+  font-size: 42px;
+  margin-bottom: 8px;
+  animation: jkBounce 1s infinite alternate;
+}
+
+.jackpot-result-title {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--jk-brand-gold);
+  margin: 0 0 4px 0;
+}
+
+.jackpot-result-desc {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0 0 16px 0;
+}
+
+/* Code Display Box */
+.coupon-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1.5px dashed var(--jk-brand-gold);
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+#coupon-code-text {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #fff;
+}
+
+.coupon-copy-badge {
+  background: var(--jk-brand-gold);
+  color: #000;
+  border: none;
+  outline: none;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.coupon-copy-badge:hover {
+  transform: scale(1.05);
+  background: #ffd338;
+}
+
+.coupon-validity {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  margin: 0 0 16px 0;
+}
+
+/* Try Again / Loss Styles */
+#jackpot-retry-panel .jackpot-btn-primary {
+  background: #ff5e5e;
+  box-shadow: 0 4px 15px rgba(255, 94, 94, 0.3);
+  color: white;
+}
+#jackpot-retry-panel .jackpot-btn-primary:hover {
+  background: #ff7878;
+  box-shadow: 0 6px 20px rgba(255, 94, 94, 0.5);
+}
+
+/* --- FOOTER / BRANDING --- */
+.jackpot-footer-brand {
+  margin-top: 20px;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.jackpot-footer-brand a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.4);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.jackpot-footer-brand a:hover {
+  color: var(--jk-brand-gold);
+}
+
+.jackpot-footer-brand img {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+/* --- ANIMATION KEYFRAMES --- */
+@keyframes jkFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes jkSlideUp {
+  from { transform: translateY(30px) scale(0.95); opacity: 0; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes shineTrigger {
+  0% { left: -100%; }
+  25% { left: 150%; }
+  100% { left: 150%; }
+}
+
+@keyframes pulseLine {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 0.9; }
+}
+
+@keyframes reelShake {
+  0% { transform: translateY(-1px); }
+  100% { transform: translateY(1px); }
+}
+
+@keyframes jkBounce {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-8px); }
+}
+
+.shake-element {
+  animation: shakeBox 0.3s ease infinite alternate;
+}
+
+@keyframes shakeBox {
+  0% { transform: translate(1px, 1px) rotate(0deg); }
+  10% { transform: translate(-1px, -2px) rotate(-1deg); }
+  20% { transform: translate(-3px, 0px) rotate(1deg); }
+  30% { transform: translate(0px, 2px) rotate(0deg); }
+  40% { transform: translate(1px, -1px) rotate(1deg); }
+  50% { transform: translate(-1px, 2px) rotate(-1deg); }
+  60% { transform: translate(-3px, 1px) rotate(0deg); }
+  70% { transform: translate(2px, 1px) rotate(-1deg); }
+  80% { transform: translate(-1px, -1px) rotate(1deg); }
+  90% { transform: translate(2px, 2px) rotate(0deg); }
+  100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
+</style>
+
+<script>
+(function() {
+  // --- CONFIG & CONSTANTS ---
+  const API_ENDPOINT = "{{ section.settings.api_endpoint }}";
+  const SENDER_ID = "{{ section.settings.sender_id }}";
+  const STORAGE_KEY = "jackpotPopupHandledAt";
+  const COOKIE_EXPIRY_HOURS = parseInt("{{ section.settings.cookie_expiry }}", 10) || 24;
+  const DELAY_MS = (parseInt("{{ section.settings.popup_delay }}", 10) || 5) * 1000;
+
+  // List of possible symbols/emojis
+  const symbols = ['🎁', '💎', '⚡', '🔥', '⭐', '🍒'];
+  
+  // Rewards configuration mapping
+  const rewards = [
+    { 
+      index: 0, 
+      label: "₹ 50 OFF", 
+      weight: parseInt("{{ section.settings.reward_1_weight }}", 10) || 50, 
+      icon: "🎁",
+      discountType: "amount",
+      value: "50",
+      minPurchase: "100"
+    },
+    { 
+      index: 1, 
+      label: "₹ 150 OFF", 
+      weight: parseInt("{{ section.settings.reward_2_weight }}", 10) || 10, 
+      icon: "💎",
+      discountType: "amount",
+      value: "150",
+      minPurchase: "100"
+    },
+    { 
+      index: 2, 
+      label: "EXTRA 5% OFF", 
+      weight: parseInt("{{ section.settings.reward_3_weight }}", 10) || 15, 
+      icon: "⚡",
+      discountType: "percentage",
+      value: "5",
+      minPurchase: "100"
+    },
+    { 
+      index: 3, 
+      label: "EXTRA 6% OFF", 
+      weight: parseInt("{{ section.settings.reward_4_weight }}", 10) || 5, 
+      icon: "🔥",
+      discountType: "percentage",
+      value: "6",
+      minPurchase: "100"
+    },
+    { 
+      index: 4, 
+      label: "EXTRA 8% OFF (Orders above ₹6999)", 
+      weight: parseInt("{{ section.settings.reward_5_weight }}", 10) || 5, 
+      icon: "⭐",
+      discountType: "percentage",
+      value: "8",
+      minPurchase: "6999"
+    },
+    { 
+      index: 5, 
+      label: "Better Luck Next Time!", 
+      weight: parseInt("{{ section.settings.losing_weight }}", 10) || 15, 
+      icon: "🍒",
+      discountType: "none"
+    }
+  ];
+
+  // DOM Elements
+  const modal = document.getElementById("jackpot-popup-modal");
+  const closeBtn = document.getElementById("jackpot-close-btn");
+  const leadForm = document.getElementById("jackpot-lead-form");
+  const phoneInput = document.getElementById("jackpot-phone");
+  const spinTrigger = document.getElementById("jackpot-spin-trigger");
+  
+  const resultPanel = document.getElementById("jackpot-result-panel");
+  const couponCodeText = document.getElementById("coupon-code-text");
+  const couponCopyBtn = document.getElementById("coupon-copy-btn");
+  const continueBtn = document.getElementById("jackpot-continue-btn");
+  
+  const retryPanel = document.getElementById("jackpot-retry-panel");
+  const retryBtn = document.getElementById("jackpot-retry-btn");
+  const container = document.querySelector(".jackpot-container");
+  
+  const reelStrips = [
+    document.getElementById("reel-strip-1"),
+    document.getElementById("reel-strip-2"),
+    document.getElementById("reel-strip-3")
+  ];
+
+  let spinning = false;
+  const REEL_ITEM_HEIGHT = 96; 
+  const TOTAL_REPEATS = 5; // how many times we repeat symbols in DOM
+
+  // --- LOCALSTORAGE COOKIE LOGIC ---
+  function isPopupHandled() {
+    const timestamp = localStorage.getItem(STORAGE_KEY);
+    if (!timestamp) return false;
+    const handledAt = parseInt(timestamp, 10);
+    const expiryMs = COOKIE_EXPIRY_HOURS * 60 * 60 * 1000;
+    return (Date.now() - handledAt) < expiryMs;
+  }
+
+  function markPopupHandled() {
+    localStorage.setItem(STORAGE_KEY, Date.now().toString());
+  }
+
+  // --- REEL DOM GENERATION ---
+  // Create large vertical strips of repeated emojis to animate spinning
+  function populateReels() {
+    reelStrips.forEach((strip, reelIndex) => {
+      strip.innerHTML = "";
+      
+      // We repeat the icons array so it can spin and land correctly
+      let finalHTML = "";
+      for (let r = 0; r < TOTAL_REPEATS; r++) {
+        symbols.forEach((sym) => {
+          finalHTML += `<div class="slot-reel-item">${sym}</div>`;
+        });
+      }
+      
+      // Append some extra padding items to look natural
+      symbols.slice(0, 3).forEach((sym) => {
+        finalHTML += `<div class="slot-reel-item">${sym}</div>`;
+      });
+
+      strip.innerHTML = finalHTML;
+      
+      // Set initial stop position to show a beautiful random start
+      const randomStartSymbolIndex = Math.floor(Math.random() * symbols.length);
+      strip.style.transform = `translate3d(0, -${randomStartSymbolIndex * REEL_ITEM_HEIGHT}px, 0)`;
+    });
+  }
+
+  // --- CONFETTI CANVAS ANIMATION ---
+  let confettiActive = false;
+  const canvas = document.getElementById("jackpot-confetti-canvas");
+  const ctx = canvas.getContext("2d");
+  let confettiParticles = [];
+
+  function resizeCanvas() {
+    canvas.width = container.offsetWidth;
+    canvas.height = container.offsetHeight;
+  }
+
+  class ConfettiParticle {
+    constructor() {
+      this.x = Math.random() * canvas.width;
+      this.y = Math.random() * canvas.height - canvas.height;
+      this.size = Math.random() * 8 + 4;
+      this.color = ["#F3C623", "#ff5e5e", "#25D366", "#3498db", "#9b59b6"][Math.floor(Math.random() * 5)];
+      this.speedY = Math.random() * 4 + 2;
+      this.speedX = Math.random() * 2 - 1;
+      this.rotation = Math.random() * 360;
+      this.rotationSpeed = Math.random() * 4 - 2;
+    }
+    update() {
+      this.y += this.speedY;
+      this.x += this.speedX;
+      this.rotation += this.rotationSpeed;
+      if (this.y > canvas.height) {
+        this.y = -20;
+        this.x = Math.random() * canvas.width;
+      }
+    }
+    draw() {
+      ctx.save();
+      ctx.translate(this.x, this.y);
+      ctx.rotate((this.rotation * Math.PI) / 180);
+      ctx.fillStyle = this.color;
+      ctx.fillRect(-this.size / 2, -this.size / 2, this.size, this.size);
+      ctx.restore();
+    }
+  }
+
+  function startConfetti() {
+    resizeCanvas();
+    confettiParticles = [];
+    for (let i = 0; i < 80; i++) {
+      confettiParticles.push(new ConfettiParticle());
+    }
+    confettiActive = true;
+    animateConfetti();
+  }
+
+  function stopConfetti() {
+    confettiActive = false;
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+  }
+
+  function animateConfetti() {
+    if (!confettiActive) return;
+    requestAnimationFrame(animateConfetti);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    confettiParticles.forEach((p) => {
+      p.update();
+      p.draw();
+    });
+  }
+
+  // --- WEIGHED RANDOM LOGIC ---
+  function pickWeightedReward() {
+    const totalWeight = rewards.reduce((sum, r) => sum + r.weight, 0);
+    let rand = Math.random() * totalWeight;
+    for (let i = 0; i < rewards.length; i++) {
+      if (rand < rewards[i].weight) {
+        return rewards[i];
+      }
+      rand -= rewards[i].weight;
+    }
+    return rewards[rewards.length - 1]; // fallback
+  }
+
+  // --- SLOT SPIN MACHINE LOGIC ---
+  function spinSlotMachine(phoneNum) {
+    if (spinning) return;
+    spinning = true;
+    
+    // UI state updates
+    phoneInput.disabled = true;
+    spinTrigger.disabled = true;
+    container.classList.add("shake-element");
+
+    // Clear any active screen elements
+    resultPanel.style.display = "none";
+    retryPanel.style.display = "none";
+    stopConfetti();
+
+    // 1. Pick the outcome
+    const chosenReward = pickWeightedReward();
+    console.log("[Jackpot] Logical outcome chosen:", chosenReward.label);
+
+    // 2. Prepare the end landing values for symbols
+    let stopSymbols = [];
+    if (chosenReward.discountType === "none") {
+      // LOSE: 3 different icons (e.g. cherry, diamond, energy)
+      // Make sure they are not identical
+      const available = [...symbols];
+      // Pick 3 random mismatching symbols
+      const r1 = available.splice(Math.floor(Math.random() * available.length), 1)[0];
+      const r2 = available.splice(Math.floor(Math.random() * available.length), 1)[0];
+      const r3 = available.splice(Math.floor(Math.random() * available.length), 1)[0];
+      stopSymbols = [r1, r2, r3];
+    } else {
+      // WIN: All 3 reels must land on the same reward emoji
+      stopSymbols = [chosenReward.icon, chosenReward.icon, chosenReward.icon];
+    }
+
+    // 3. Stagger spinning calculations
+    reelStrips.forEach((strip, index) => {
+      // Find the landing index in the base symbols array
+      const targetSymbol = stopSymbols[index];
+      const symbolIndexInArr = symbols.indexOf(targetSymbol);
+
+      // The stop position will be in the last repeated block of symbols (to allow long spins)
+      const stopTargetIdx = (TOTAL_REPEATS - 2 + index) * symbols.length + symbolIndexInArr;
+      const targetY = stopTargetIdx * REEL_ITEM_HEIGHT;
+
+      // Reset transitions for instant spin loop feel
+      strip.style.transition = "none";
+      strip.style.transform = `translate3d(0, 0, 0)`;
+
+      // Apply blur & vibration for rotation effect
+      strip.classList.add("reel-blur");
+      
+      // Trigger browser frame update before animation starts
+      setTimeout(() => {
+        // Set staggered duration and ease out back (creating physical mechanical overshoot bounce!)
+        const spinTime = 2.0 + (index * 0.8); // Reel 1: 2.0s, Reel 2: 2.8s, Reel 3: 3.6s
+        strip.style.transition = `transform ${spinTime}s cubic-bezier(0.12, 0.88, 0.28, 1.12)`;
+        strip.style.transform = `translate3d(0, -${targetY}px, 0)`;
+        
+        // Remove blur dynamic timing
+        setTimeout(() => {
+          strip.classList.remove("reel-blur");
+        }, (spinTime - 0.3) * 1000);
+      }, 50);
+    });
+
+    // 4. Reveal outcome staggered after all reels finish
+    setTimeout(() => {
+      spinning = false;
+      container.classList.remove("shake-element");
+
+      if (chosenReward.discountType === "none") {
+        // LOSE
+        revealLosingOutcome();
+      } else {
+        // WIN
+        revealWinningOutcome(chosenReward, phoneNum);
+      }
+    }, 3800); // match maximum spinning time (3.6s) + minor threshold buffer
+  }
+
+  // Handle Win reveal
+  function revealWinningOutcome(reward, phone) {
+    startConfetti();
+    
+    // Generate code
+    const generatedCode = '2X' + Math.random().toString(36).substr(2, 4).toUpperCase();
+    couponCodeText.textContent = generatedCode;
+
+    // Display Reward Details
+    const revealDesc = resultPanel.querySelector(".jackpot-result-desc");
+    revealDesc.innerHTML = `You won: <strong>${reward.label}</strong>!`;
+
+    // Toggle forms
+    leadForm.style.display = "none";
+    resultPanel.style.display = "block";
+
+    // Setup Copy coupon action
+    couponCopyBtn.textContent = "Copy";
+    couponCopyBtn.onclick = function() {
+      navigator.clipboard.writeText(generatedCode).then(() => {
+        couponCopyBtn.textContent = "Copied!";
+        setTimeout(() => { couponCopyBtn.textContent = "Copy"; }, 2500);
+      });
+    };
+
+    // Trigger CRM Webhook to backend (keeps Snapmint / WhatsApp marketing in sync)
+    const payload = {
+      senderId: SENDER_ID,
+      number: phone,
+      name: "Shopify Jackpot Winner",
+      tags: "Jackpot Slot Game",
+      source: "Shopify",
+      discountCode: generatedCode
+    };
+
+    // Construct specific discounts for lead capture API
+    if (reward.discountType === "amount") {
+      payload.minAmount = reward.minPurchase;
+      payload.discountAmount = reward.value;
+    } else if (reward.discountType === "percentage") {
+      payload.minAmount = reward.minPurchase;
+      payload.percentage = reward.value;
+    }
+
+    console.log("[Jackpot] Pushing lead webhook:", payload);
+
+    fetch(API_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    })
+    .then(res => {
+      if (!res.ok) throw new Error("API failure");
+      return res.json();
+    })
+    .then(data => {
+      console.log("[Jackpot] API synchronised successfully:", data);
+    })
+    .catch(err => {
+      console.warn("[Jackpot] API error sync background:", err);
+    });
+
+    markPopupHandled();
+  }
+
+  // Handle Lose reveal
+  function revealLosingOutcome() {
+    leadForm.style.display = "none";
+    retryPanel.style.display = "block";
+  }
+
+  // Reset reels and inputs for next retry/spin
+  function resetJackpotUI() {
+    phoneInput.disabled = false;
+    spinTrigger.disabled = false;
+    phoneInput.value = "";
+    
+    leadForm.style.display = "block";
+    resultPanel.style.display = "none";
+    retryPanel.style.display = "none";
+    
+    stopConfetti();
+    populateReels();
+  }
+
+  // --- EVENT LISTENERS ---
+  
+  // Submit phone form -> Spin
+  leadForm.onsubmit = function(e) {
+    e.preventDefault();
+    if (spinning) return;
+    
+    const phoneVal = phoneInput.value.trim();
+    if (!/^\d{10}$/.test(phoneVal)) {
+      phoneInput.style.borderColor = "#ff5e5e";
+      phoneInput.placeholder = "Please enter valid 10-digit number";
+      setTimeout(() => { phoneInput.style.borderColor = ""; }, 2500);
+      phoneInput.focus();
+      return;
+    }
+    
+    spinSlotMachine(phoneVal);
+  };
+
+  // Close popup modal
+  closeBtn.onclick = function() {
+    modal.style.display = "none";
+    markPopupHandled();
+    stopConfetti();
+  };
+
+  // Click overlay closes it too
+  modal.querySelector(".jackpot-modal-overlay").onclick = function() {
+    closeBtn.click();
+  };
+
+  // Continue Button closes
+  continueBtn.onclick = function() {
+    closeBtn.click();
+  };
+
+  // Retry Button closes/resets
+  retryBtn.onclick = function() {
+    resetJackpotUI();
+  };
+
+  // Auto trigger popup delay
+  window.addEventListener("DOMContentLoaded", () => {
+    populateReels();
+    
+    // Check if the user has already handled the popup in this session
+    if (!isPopupHandled()) {
+      setTimeout(() => {
+        modal.style.display = "flex";
+        resizeCanvas();
+      }, DELAY_MS);
+    }
+  });
+
+  // Track window resizes to match confetti canvas
+  window.addEventListener("resize", () => {
+    if (confettiActive) resizeCanvas();
+  });
+
+  // Allow global opening if needed by merchant trigger
+  window.openJackpotPopup = function() {
+    modal.style.display = "flex";
+    resetJackpotUI();
+    resizeCanvas();
+  };
+
+})();
+</script>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "🎰 Jackpot Slot Popup",
+  "settings": [
+    {
+      "type": "checkbox",
+      "id": "enable_popup",
+      "label": "Enable Popup",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "popup_delay",
+      "label": "Trigger Delay (seconds)",
+      "min": 1,
+      "max": 30,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "type": "range",
+      "id": "cookie_expiry",
+      "label": "Do not show again for (Hours)",
+      "min": 1,
+      "max": 168,
+      "step": 1,
+      "default": 24
+    },
+    {
+      "type": "header",
+      "content": "Aesthetics & Colors"
+    },
+    {
+      "type": "color",
+      "id": "brand_color",
+      "label": "Primary Golden Color",
+      "default": "#F3C623"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Dark Background",
+      "default": "#0d0d0f"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "color",
+      "id": "accent_color",
+      "label": "Accent Color",
+      "default": "#25D366"
+    },
+    {
+      "type": "header",
+      "content": "Labels & Text Content"
+    },
+    {
+      "type": "text",
+      "id": "headline",
+      "label": "Headline Text",
+      "default": "Spin the Jackpot!"
+    },
+    {
+      "type": "text",
+      "id": "subheadline",
+      "label": "Subheadline Text",
+      "default": "Match 3 items to unlock luxury discounts & free supplements."
+    },
+    {
+      "type": "text",
+      "id": "phone_placeholder",
+      "label": "Phone Input Placeholder",
+      "default": "Enter 10-digit mobile number"
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Trigger Button Text",
+      "default": "TRY YOUR LUCK"
+    },
+    {
+      "type": "header",
+      "content": "Marketing API Webhook Settings"
+    },
+    {
+      "type": "text",
+      "id": "sender_id",
+      "label": "TBM App Sender ID",
+      "default": "678f94999ae41a0d7d5e773e"
+    },
+    {
+      "type": "text",
+      "id": "api_endpoint",
+      "label": "Webhook API Endpoint",
+      "default": "https://app.thebotmode.com/api/shopify/spinDiscount"
+    },
+    {
+      "type": "header",
+      "content": "Game Weights & Chance Configuration"
+    },
+    {
+      "type": "paragraph",
+      "content": "Adjust the probability values of each reward. Higher values = higher chances."
+    },
+    {
+      "type": "range",
+      "id": "reward_1_weight",
+      "label": "₹50 OFF (🎁) Probability Weight",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 55
+    },
+    {
+      "type": "range",
+      "id": "reward_2_weight",
+      "label": "₹150 OFF (💎) Probability Weight",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 10
+    },
+    {
+      "type": "range",
+      "id": "reward_3_weight",
+      "label": "EXTRA 5% OFF (⚡) Probability Weight",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "reward_4_weight",
+      "label": "EXTRA 6% OFF (🔥) Probability Weight",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 5
+    },
+    {
+      "type": "range",
+      "id": "reward_5_weight",
+      "label": "EXTRA 8% OFF (⭐) Probability Weight",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 5
+    },
+    {
+      "type": "range",
+      "id": "losing_weight",
+      "label": "Better Luck Next Time (🍒) Weight",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 10
+    }
+  ],
+  "presets": [
+    {
+      "name": "🎰 Jackpot Slot Popup",
+      "category": "Marketing"
+    }
+  ]
+}
+{% endschema %}
