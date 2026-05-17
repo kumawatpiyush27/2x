@@ -753,8 +753,15 @@
   ];
 
   let spinning = false;
-  const REEL_ITEM_HEIGHT = 100; 
+  let reelItemHeight = 100; 
   const TOTAL_REPEATS = 5; // how many times we repeat symbols in DOM
+
+  function updateReelDimensions() {
+    const firstWrapper = document.querySelector('.slot-reel-wrapper');
+    if (firstWrapper) {
+      reelItemHeight = firstWrapper.offsetHeight || 100;
+    }
+  }
 
   // --- LOCALSTORAGE COOKIE LOGIC ---
   function isPopupHandled() {
@@ -772,6 +779,7 @@
   // --- REEL DOM GENERATION ---
   // Create large vertical strips of repeated emojis to animate spinning
   function populateReels() {
+    updateReelDimensions();
     reelStrips.forEach((strip, reelIndex) => {
       strip.innerHTML = "";
       
@@ -792,7 +800,7 @@
       
       // Set initial stop position to show a beautiful random start
       const randomStartSymbolIndex = Math.floor(Math.random() * symbols.length);
-      strip.style.transform = `translate3d(0, -${randomStartSymbolIndex * REEL_ITEM_HEIGHT}px, 0)`;
+      strip.style.transform = `translate3d(0, -${randomStartSymbolIndex * reelItemHeight}px, 0)`;
     });
   }
 
@@ -880,6 +888,8 @@
     if (spinning) return;
     spinning = true;
     
+    updateReelDimensions();
+    
     // UI state updates
     phoneInput.disabled = true;
     spinTrigger.disabled = true;
@@ -918,7 +928,7 @@
 
       // The stop position will be in the last repeated block of symbols (to allow long spins)
       const stopTargetIdx = (TOTAL_REPEATS - 2 + index) * symbols.length + symbolIndexInArr;
-      const targetY = stopTargetIdx * REEL_ITEM_HEIGHT;
+      const targetY = stopTargetIdx * reelItemHeight;
 
       // Reset transitions for instant spin loop feel
       strip.style.transition = "none";
