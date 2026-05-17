@@ -660,6 +660,121 @@
   90% { transform: translate(1px, 1px) rotate(0deg); }
   100% { transform: translate(1px, -1px) rotate(-1deg); }
 }
+
+/* --- MOBILE RESPONSIVE MEDIA QUERIES --- */
+@media screen and (max-width: 480px) {
+  .jackpot-container {
+    width: 90% !important;
+    border-radius: 20px !important;
+  }
+  .jackpot-card-inner {
+    padding: 24px 18px 16px 18px !important;
+  }
+  .jackpot-title {
+    font-size: 22px !important;
+    margin-bottom: 4px !important;
+  }
+  .jackpot-subtitle {
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+  }
+  .slot-machine-panel {
+    padding: 12px 10px !important;
+    margin-bottom: 14px !important;
+    border-radius: 14px !important;
+  }
+  .slot-machine-frame {
+    gap: 6px !important;
+    padding: 4px !important;
+    border-radius: 12px !important;
+  }
+  .slot-reel-wrapper {
+    height: 80px !important; /* Dynamically managed in JS! */
+    border-radius: 8px !important;
+  }
+  .slot-reel-item {
+    height: 80px !important;
+    line-height: 80px !important;
+    font-size: 32px !important;
+  }
+  .jackpot-input-group {
+    padding: 3px 12px !important;
+    border-radius: 10px !important;
+    margin-bottom: 10px !important;
+  }
+  .jackpot-input-group input {
+    font-size: 14px !important;
+    padding: 8px 0 !important;
+  }
+  .jackpot-btn-primary {
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+    border-radius: 10px !important;
+    border-bottom-width: 2.5px !important;
+  }
+  .jackpot-btn-secondary {
+    padding: 10px 16px !important;
+    font-size: 13px !important;
+    border-radius: 10px !important;
+    margin-top: 6px !important;
+  }
+  .jackpot-privacy-text {
+    font-size: 10px !important;
+    margin-top: 6px !important;
+  }
+  .jackpot-footer-brand {
+    margin-top: 14px !important;
+  }
+  .jackpot-result-emoji {
+    font-size: 36px !important;
+    margin-bottom: 6px !important;
+  }
+  .jackpot-result-title {
+    font-size: 18px !important;
+  }
+  .jackpot-result-desc {
+    font-size: 12px !important;
+    margin-bottom: 12px !important;
+  }
+  .coupon-box {
+    padding: 10px 12px !important;
+    border-radius: 8px !important;
+    margin-bottom: 8px !important;
+  }
+  #coupon-code-text {
+    font-size: 16px !important;
+  }
+  .coupon-copy-badge {
+    padding: 5px 10px !important;
+    font-size: 11px !important;
+    border-radius: 6px !important;
+  }
+  .coupon-validity {
+    font-size: 10px !important;
+    margin-bottom: 12px !important;
+  }
+}
+
+/* Also support very short screen height devices */
+@media screen and (max-height: 720px) {
+  .jackpot-container {
+    margin-top: 10px !important;
+    margin-bottom: 10px !important;
+  }
+  .jackpot-card-inner {
+    padding-top: 20px !important;
+    padding-bottom: 12px !important;
+  }
+  .jackpot-header {
+    margin-bottom: 12px !important;
+  }
+  .jackpot-badge {
+    margin-bottom: 6px !important;
+  }
+  .slot-machine-panel {
+    margin-bottom: 12px !important;
+  }
+}
 </style>
 
 <script>
