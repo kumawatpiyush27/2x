@@ -135,9 +135,9 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(4, 4, 6, 0.85);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: rgba(3, 3, 4, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   animation: jkFadeIn 0.3s ease forwards;
 }
 
@@ -146,10 +146,10 @@
   position: relative;
   width: 92%;
   max-width: 440px;
-  background: radial-gradient(circle at top, rgba(243, 198, 35, 0.12) 0%, rgba(13, 13, 15, 1) 100%);
-  border: 1.5px solid var(--jk-brand-gold);
-  border-radius: 24px;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8), 0 0 30px rgba(243, 198, 35, 0.25);
+  background: radial-gradient(circle at top, rgba(20, 20, 24, 0.99) 0%, rgba(10, 10, 12, 1) 100%);
+  border: 2px solid var(--jk-brand-gold);
+  border-radius: 28px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.95), 0 0 35px rgba(243, 198, 35, 0.25), inset 0 0 15px rgba(243, 198, 35, 0.08);
   overflow: hidden;
   animation: jkSlideUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.15) forwards;
   z-index: 2;
@@ -157,7 +157,7 @@
 
 /* Card inner details */
 .jackpot-card-inner {
-  padding: 30px 24px 20px 24px;
+  padding: 34px 28px 24px 28px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -218,7 +218,7 @@
 /* Header styling */
 .jackpot-header {
   text-align: center;
-  margin-bottom: 22px;
+  margin-bottom: 24px;
   width: 100%;
 }
 
@@ -237,29 +237,34 @@
 }
 
 .jackpot-title {
-  font-size: 24px;
-  font-weight: 800;
+  font-size: 28px;
+  font-weight: 900;
   margin: 0 0 6px 0;
-  color: #fff;
+  background: linear-gradient(135deg, #ffffff 40%, var(--jk-brand-gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
   letter-spacing: -0.5px;
-  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
 }
 
 .jackpot-subtitle {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
   margin: 0;
-  line-height: 1.4;
+  line-height: 1.5;
+  max-width: 320px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* --- SLOT MACHINE PANEL --- */
 .slot-machine-panel {
   width: 100%;
-  background: #111114;
-  border: 1.5px solid var(--jk-glass-border);
-  box-shadow: inset 0 4px 20px rgba(0, 0, 0, 0.8);
-  border-radius: 16px;
-  padding: 16px;
+  background: linear-gradient(145deg, #09090b 0%, #151518 100%);
+  border: 2px solid rgba(243, 198, 35, 0.35);
+  box-shadow: inset 0 8px 24px rgba(0, 0, 0, 0.95), 0 4px 15px rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+  padding: 18px 14px;
   margin-bottom: 24px;
   position: relative;
   overflow: hidden;
@@ -268,33 +273,43 @@
 .slot-machine-frame {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
+  gap: 10px;
   position: relative;
+  background: #000;
+  padding: 8px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
 /* Target Winning Line */
 .slot-winning-line {
   position: absolute;
-  left: -20px;
-  right: -20px;
+  left: 0px;
+  right: 0px;
   top: 50%;
   height: 2px;
-  background: linear-gradient(90deg, transparent 0%, var(--jk-brand-gold) 15%, var(--jk-brand-gold) 85%, transparent 100%);
+  background: linear-gradient(90deg, 
+    rgba(243, 198, 35, 0) 0%, 
+    var(--jk-brand-gold) 20%, 
+    #fff 50%, 
+    var(--jk-brand-gold) 80%, 
+    rgba(243, 198, 35, 0) 100%
+  );
   transform: translateY(-50%);
   z-index: 4;
   pointer-events: none;
-  box-shadow: 0 0 10px var(--jk-brand-gold), 0 0 2px var(--jk-brand-gold);
-  opacity: 0.7;
-  animation: pulseLine 2s infinite ease-in-out;
+  box-shadow: 0 0 15px var(--jk-brand-gold), 0 0 4px #fff;
+  opacity: 0.85;
+  animation: pulseLine 1.5s infinite ease-in-out;
 }
 
 /* Reel Layout */
 .slot-reel-wrapper {
-  height: 96px; /* height of exactly one item */
-  background: linear-gradient(180deg, #070708 0%, #151518 50%, #070708 100%);
-  border: 1px solid rgba(255, 255, 255, 0.05);
-  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.9);
-  border-radius: 12px;
+  height: 100px; /* height of exactly one item */
+  background: linear-gradient(180deg, #020202 0%, #151518 50%, #020202 100%);
+  border: 1.5px solid rgba(243, 198, 35, 0.15);
+  box-shadow: inset 0 8px 16px rgba(0, 0, 0, 0.95);
+  border-radius: 10px;
   overflow: hidden;
   position: relative;
 }
@@ -307,11 +322,11 @@
   width: 100%;
   height: 100%;
   background: linear-gradient(180deg, 
-    rgba(0, 0, 0, 0.6) 0%, 
-    rgba(255, 255, 255, 0.08) 25%, 
+    rgba(0, 0, 0, 0.85) 0%, 
+    rgba(255, 255, 255, 0.05) 20%, 
     rgba(255, 255, 255, 0) 50%, 
-    rgba(255, 255, 255, 0.08) 75%, 
-    rgba(0, 0, 0, 0.6) 100%
+    rgba(255, 255, 255, 0.05) 80%, 
+    rgba(0, 0, 0, 0.85) 100%
   );
   z-index: 3;
   pointer-events: none;
@@ -326,14 +341,14 @@
 }
 
 .slot-reel-item {
-  height: 96px;
+  height: 100px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 40px;
-  line-height: 96px;
+  font-size: 42px;
+  line-height: 100px;
   user-select: none;
-  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.7));
   transition: filter 0.15s ease-out;
 }
 
@@ -355,10 +370,10 @@
 .jackpot-input-group {
   display: flex;
   align-items: center;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1.5px solid var(--jk-glass-border);
-  border-radius: 12px;
-  padding: 4px 14px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1.5px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 5px 16px;
   margin-bottom: 14px;
   transition: all 0.3s ease;
   position: relative;
@@ -366,8 +381,8 @@
 
 .jackpot-input-group:focus-within {
   border-color: var(--jk-brand-gold);
-  background: rgba(243, 198, 35, 0.04);
-  box-shadow: 0 0 15px rgba(243, 198, 35, 0.12);
+  background: rgba(0, 0, 0, 0.6);
+  box-shadow: 0 0 15px rgba(243, 198, 35, 0.15);
 }
 
 .jackpot-input-icon {
@@ -393,44 +408,47 @@
   color: rgba(255, 255, 255, 0.35);
 }
 
-/* Primary Action button with gold gradient and slide reflection */
+/* Primary Action button with gold gradient and tactile 3D frame */
 .jackpot-btn-primary {
   width: 100%;
-  background: linear-gradient(135deg, var(--jk-brand-gold) 0%, #c49909 100%);
+  background: linear-gradient(135deg, #ffd93d 0%, #e67e22 100%);
   border: none;
   outline: none;
-  padding: 14px 20px;
-  border-radius: 12px;
+  padding: 15px 20px;
+  border-radius: 14px;
   color: #000;
-  font-size: 15px;
-  font-weight: 700;
-  letter-spacing: 0.5px;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 1px;
   cursor: pointer;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 4px 15px rgba(243, 198, 35, 0.35);
+  box-shadow: 0 6px 20px rgba(243, 198, 35, 0.4), 0 2px 4px rgba(0, 0, 0, 0.3);
   transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
   display: flex;
   align-items: center;
   justify-content: center;
+  border-bottom: 3.5px solid #b76e04;
 }
 
 .jackpot-btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(243, 198, 35, 0.5);
-  background: linear-gradient(135deg, #ffd338 0%, var(--jk-brand-gold) 100%);
+  box-shadow: 0 8px 25px rgba(243, 198, 35, 0.55);
+  background: linear-gradient(135deg, #ffea75 0%, #f39c12 100%);
 }
 
 .jackpot-btn-primary:active {
   transform: translateY(1px);
+  border-bottom-width: 1px;
 }
 
 .jackpot-btn-primary:disabled {
-  background: #333 !important;
-  color: rgba(255, 255, 255, 0.3) !important;
+  background: #252528 !important;
+  color: rgba(255, 255, 255, 0.25) !important;
   cursor: not-allowed;
   box-shadow: none !important;
   transform: none !important;
+  border-bottom: none !important;
 }
 
 .btn-shine {
@@ -453,20 +471,22 @@
 .jackpot-btn-secondary {
   width: 100%;
   background: transparent;
-  border: 1.5px solid var(--jk-glass-border);
-  padding: 12px 20px;
-  border-radius: 12px;
+  border: 1.5px solid rgba(255, 255, 255, 0.12);
+  padding: 13px 20px;
+  border-radius: 14px;
   color: #fff;
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
   margin-top: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 
 .jackpot-btn-secondary:hover {
   background: rgba(255, 255, 255, 0.05);
   border-color: #fff;
+  transform: translateY(-1px);
 }
 
 /* --- REVEAL RESULTS CARD --- */
@@ -477,22 +497,24 @@
 }
 
 .jackpot-result-emoji {
-  font-size: 42px;
-  margin-bottom: 8px;
+  font-size: 46px;
+  margin-bottom: 10px;
   animation: jkBounce 1s infinite alternate;
 }
 
 .jackpot-result-title {
-  font-size: 20px;
-  font-weight: 800;
+  font-size: 22px;
+  font-weight: 900;
   color: var(--jk-brand-gold);
-  margin: 0 0 4px 0;
+  margin: 0 0 6px 0;
+  text-shadow: 0 0 10px rgba(243, 198, 35, 0.15);
 }
 
 .jackpot-result-desc {
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.7);
-  margin: 0 0 16px 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 18px 0;
+  line-height: 1.4;
 }
 
 /* Code Display Box */
@@ -500,19 +522,21 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1.5px dashed var(--jk-brand-gold);
-  padding: 12px 16px;
-  border-radius: 10px;
-  margin-bottom: 8px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1.5px dashed rgba(243, 198, 35, 0.4);
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 10px;
   position: relative;
+  box-shadow: inset 0 2px 10px rgba(0,0,0,0.5);
 }
 
 #coupon-code-text {
-  font-size: 18px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: 2px;
   color: #fff;
+  text-shadow: 0 0 8px rgba(255,255,255,0.2);
 }
 
 .coupon-copy-badge {
@@ -520,39 +544,50 @@
   color: #000;
   border: none;
   outline: none;
-  font-weight: 700;
-  font-size: 12px;
-  padding: 6px 12px;
-  border-radius: 6px;
+  font-weight: 800;
+  font-size: 13px;
+  padding: 7px 14px;
+  border-radius: 8px;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 2px 6px rgba(243, 198, 35, 0.3);
 }
 
 .coupon-copy-badge:hover {
-  transform: scale(1.05);
+  transform: scale(1.08);
   background: #ffd338;
+  box-shadow: 0 4px 10px rgba(243, 198, 35, 0.5);
 }
 
 .coupon-validity {
   font-size: 11px;
-  color: rgba(255, 255, 255, 0.4);
-  margin: 0 0 16px 0;
+  color: rgba(255, 255, 255, 0.45);
+  margin: 0 0 18px 0;
+}
+
+.jackpot-privacy-text {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.45);
+  margin-top: 10px;
+  text-align: center;
+  display: block;
 }
 
 /* Try Again / Loss Styles */
 #jackpot-retry-panel .jackpot-btn-primary {
-  background: #ff5e5e;
-  box-shadow: 0 4px 15px rgba(255, 94, 94, 0.3);
+  background: linear-gradient(135deg, #ff5e5e 0%, #c0392b 100%);
+  box-shadow: 0 4px 15px rgba(255, 94, 94, 0.35);
   color: white;
+  border-bottom-color: #7d1c12;
 }
 #jackpot-retry-panel .jackpot-btn-primary:hover {
-  background: #ff7878;
-  box-shadow: 0 6px 20px rgba(255, 94, 94, 0.5);
+  background: linear-gradient(135deg, #ff7878 0%, #d35400 100%);
+  box-shadow: 0 6px 20px rgba(255, 94, 94, 0.55);
 }
 
 /* --- FOOTER / BRANDING --- */
 .jackpot-footer-brand {
-  margin-top: 20px;
+  margin-top: 24px;
   font-size: 11px;
   color: rgba(255, 255, 255, 0.3);
 }
@@ -583,7 +618,7 @@
 }
 
 @keyframes jkSlideUp {
-  from { transform: translateY(30px) scale(0.95); opacity: 0; }
+  from { transform: translateY(40px) scale(0.95); opacity: 0; }
   to { transform: translateY(0) scale(1); opacity: 1; }
 }
 
@@ -594,18 +629,18 @@
 }
 
 @keyframes pulseLine {
-  0%, 100% { opacity: 0.5; }
-  50% { opacity: 0.9; }
+  0%, 100% { opacity: 0.65; transform: translateY(-50%) scaleY(1); }
+  50% { opacity: 0.95; transform: translateY(-50%) scaleY(1.3); }
 }
 
 @keyframes reelShake {
-  0% { transform: translateY(-1px); }
-  100% { transform: translateY(1px); }
+  0% { transform: translateY(-1.5px); }
+  100% { transform: translateY(1.5px); }
 }
 
 @keyframes jkBounce {
   0% { transform: translateY(0); }
-  100% { transform: translateY(-8px); }
+  100% { transform: translateY(-10px); }
 }
 
 .shake-element {
@@ -615,15 +650,15 @@
 @keyframes shakeBox {
   0% { transform: translate(1px, 1px) rotate(0deg); }
   10% { transform: translate(-1px, -2px) rotate(-1deg); }
-  20% { transform: translate(-3px, 0px) rotate(1deg); }
-  30% { transform: translate(0px, 2px) rotate(0deg); }
+  20% { transform: translate(-2px, 0px) rotate(1deg); }
+  30% { transform: translate(0px, 1px) rotate(0deg); }
   40% { transform: translate(1px, -1px) rotate(1deg); }
-  50% { transform: translate(-1px, 2px) rotate(-1deg); }
-  60% { transform: translate(-3px, 1px) rotate(0deg); }
-  70% { transform: translate(2px, 1px) rotate(-1deg); }
+  50% { transform: translate(-1px, 1px) rotate(-1deg); }
+  60% { transform: translate(-2px, 1px) rotate(0deg); }
+  70% { transform: translate(1px, 1px) rotate(-1deg); }
   80% { transform: translate(-1px, -1px) rotate(1deg); }
-  90% { transform: translate(2px, 2px) rotate(0deg); }
-  100% { transform: translate(1px, -2px) rotate(-1deg); }
+  90% { transform: translate(1px, 1px) rotate(0deg); }
+  100% { transform: translate(1px, -1px) rotate(-1deg); }
 }
 </style>
 
