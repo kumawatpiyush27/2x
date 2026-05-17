@@ -411,6 +411,31 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "jackpot_popup_G3qz8h": {
+      "type": "jackpot-popup",
+      "name": "🎰 Jackpot Slot Popup",
+      "settings": {
+        "enable_popup": true,
+        "popup_delay": 5,
+        "cookie_expiry": 24,
+        "brand_color": "#F3C623",
+        "bg_color": "#0d0d0f",
+        "text_color": "#ffffff",
+        "accent_color": "#25D366",
+        "headline": "Spin the Jackpot!",
+        "subheadline": "Match 3 items to unlock luxury discounts & free supplements.",
+        "phone_placeholder": "Enter 10-digit mobile number",
+        "button_text": "TRY YOUR LUCK",
+        "sender_id": "678f94999ae41a0d7d5e773e",
+        "api_endpoint": "https://app.thebotmode.com/api/shopify/spinDiscount",
+        "reward_1_weight": 55,
+        "reward_2_weight": 10,
+        "reward_3_weight": 15,
+        "reward_4_weight": 5,
+        "reward_5_weight": 5,
+        "losing_weight": 10
+      }
     }
   },
   "order": [
@@ -431,6 +456,7 @@
     "rich_text_4KByBx",
     "1740477107f5b4988c",
     "custom_liquid_3pJM8c",
-    "custom_liquid_Rtqrwe"
+    "custom_liquid_Rtqrwe",
+    "jackpot_popup_G3qz8h"
   ]
 }
