@@ -162,13 +162,8 @@
           "popup_delay": 1,
           "cookie_expiry": 4,
           "brand_color": "#f3c623",
-<<<<<<< HEAD
           "bg_color": "#fffdf5",
-          "text_color": "#2b2c2d",
-=======
-          "bg_color": "#b7aca2",
           "text_color": "#ffffff",
->>>>>>> a13dfb39c4715ec1228d1985bfc4830891f05a04
           "accent_color": "#25d366",
           "headline": "Spin the Jackpot!",
           "subheadline": "Match 3 items to unlock luxury discounts & free supplements.",
