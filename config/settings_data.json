@@ -171,12 +171,11 @@
           "button_text": "TRY YOUR LUCK",
           "sender_id": "678f94999ae41a0d7d5e773e",
           "api_endpoint": "https://app.thebotmode.com/api/shopify/spinDiscount",
-          "reward_1_weight": 55,
-          "reward_2_weight": 10,
-          "reward_3_weight": 15,
+          "reward_1_weight": 70,
+          "reward_2_weight": 5,
+          "reward_3_weight": 5,
           "reward_4_weight": 5,
-          "reward_5_weight": 5,
-          "losing_weight": 10
+          "losing_weight": 15
         }
       }
     },

@@ -345,8 +345,12 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 42px;
+  font-size: 32px;
+  font-weight: 900;
+  font-family: 'Oswald', 'Jost', 'Arial Black', sans-serif;
   line-height: 100px;
+  color: var(--jk-brand-gold);
+  text-shadow: 0 0 8px rgba(243, 198, 35, 0.6), 0 2px 4px #000;
   user-select: none;
   filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.7));
   transition: filter 0.15s ease-out;
@@ -695,7 +699,7 @@
   .slot-reel-item {
     height: 80px !important;
     line-height: 80px !important;
-    font-size: 32px !important;
+    font-size: 26px !important;
   }
   .jackpot-input-group {
     padding: 3px 12px !important;
@@ -786,61 +790,52 @@
   const COOKIE_EXPIRY_HOURS = parseInt("{{ section.settings.cookie_expiry }}", 10) || 24;
   const DELAY_MS = (parseInt("{{ section.settings.popup_delay }}", 10) || 5) * 1000;
 
-  // List of possible symbols/emojis
-  const symbols = ['🎁', '💎', '⚡', '🔥', '⭐', '🍒'];
+  // List of possible symbols/numbers (Text/Numbers instead of emojis)
+  const symbols = ['₹49', '₹149', '₹199', '₹249', 'TRY'];
   
   // Rewards configuration mapping
   const rewards = [
     { 
       index: 0, 
-      label: "₹ 50 OFF", 
-      weight: parseInt("{{ section.settings.reward_1_weight }}", 10) || 50, 
-      icon: "🎁",
+      label: "Rs. 49 off", 
+      weight: parseInt("{{ section.settings.reward_1_weight }}", 10) || 70, 
+      icon: "₹49",
       discountType: "amount",
-      value: "50",
-      minPurchase: "100"
+      value: "49",
+      minPurchase: "0"
     },
     { 
       index: 1, 
-      label: "₹ 150 OFF", 
-      weight: parseInt("{{ section.settings.reward_2_weight }}", 10) || 10, 
-      icon: "💎",
+      label: "Rs. 149 off", 
+      weight: parseInt("{{ section.settings.reward_2_weight }}", 10) || 5, 
+      icon: "₹149",
       discountType: "amount",
-      value: "150",
-      minPurchase: "100"
+      value: "149",
+      minPurchase: "0"
     },
     { 
       index: 2, 
-      label: "EXTRA 5% OFF", 
-      weight: parseInt("{{ section.settings.reward_3_weight }}", 10) || 15, 
-      icon: "⚡",
-      discountType: "percentage",
-      value: "5",
-      minPurchase: "100"
+      label: "Rs. 199 off", 
+      weight: parseInt("{{ section.settings.reward_3_weight }}", 10) || 5, 
+      icon: "₹199",
+      discountType: "amount",
+      value: "199",
+      minPurchase: "0"
     },
     { 
       index: 3, 
-      label: "EXTRA 6% OFF", 
+      label: "Rs. 249 off", 
       weight: parseInt("{{ section.settings.reward_4_weight }}", 10) || 5, 
-      icon: "🔥",
-      discountType: "percentage",
-      value: "6",
-      minPurchase: "100"
+      icon: "₹249",
+      discountType: "amount",
+      value: "249",
+      minPurchase: "0"
     },
     { 
       index: 4, 
-      label: "EXTRA 8% OFF (Orders above ₹6999)", 
-      weight: parseInt("{{ section.settings.reward_5_weight }}", 10) || 5, 
-      icon: "⭐",
-      discountType: "percentage",
-      value: "8",
-      minPurchase: "6999"
-    },
-    { 
-      index: 5, 
-      label: "Better Luck Next Time!", 
+      label: "Better luck next time", 
       weight: parseInt("{{ section.settings.losing_weight }}", 10) || 15, 
-      icon: "🍒",
+      icon: "TRY",
       discountType: "none"
     }
   ];
@@ -1351,34 +1346,16 @@
     {
       "type": "range",
       "id": "reward_1_weight",
-      "label": "₹50 OFF (🎁) Probability Weight",
+      "label": "Rs. 49 off (₹49) Probability Weight",
       "min": 0,
       "max": 100,
       "step": 5,
-      "default": 55
+      "default": 70
     },
     {
       "type": "range",
       "id": "reward_2_weight",
-      "label": "₹150 OFF (💎) Probability Weight",
-      "min": 0,
-      "max": 100,
-      "step": 5,
-      "default": 10
-    },
-    {
-      "type": "range",
-      "id": "reward_3_weight",
-      "label": "EXTRA 5% OFF (⚡) Probability Weight",
-      "min": 0,
-      "max": 100,
-      "step": 5,
-      "default": 15
-    },
-    {
-      "type": "range",
-      "id": "reward_4_weight",
-      "label": "EXTRA 6% OFF (🔥) Probability Weight",
+      "label": "Rs. 149 off (₹149) Probability Weight",
       "min": 0,
       "max": 100,
       "step": 5,
@@ -1386,8 +1363,17 @@
     },
     {
       "type": "range",
-      "id": "reward_5_weight",
-      "label": "EXTRA 8% OFF (⭐) Probability Weight",
+      "id": "reward_3_weight",
+      "label": "Rs. 199 off (₹199) Probability Weight",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 5
+    },
+    {
+      "type": "range",
+      "id": "reward_4_weight",
+      "label": "Rs. 249 off (₹249) Probability Weight",
       "min": 0,
       "max": 100,
       "step": 5,
@@ -1396,11 +1382,11 @@
     {
       "type": "range",
       "id": "losing_weight",
-      "label": "Better Luck Next Time (🍒) Weight",
+      "label": "Better Luck Next Time (TRY) Weight",
       "min": 0,
       "max": 100,
       "step": 5,
-      "default": 10
+      "default": 15
     }
   ],
   "presets": [
