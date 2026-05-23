@@ -163,7 +163,11 @@
           "cookie_expiry": 4,
           "brand_color": "#f3c623",
           "bg_color": "#fffdf5",
+<<<<<<< HEAD
           "text_color": "#2b2c2d",
+=======
+          "text_color": "#001128",
+>>>>>>> 7132d3125d3aec155455fd7af9110538cf90adcd
           "accent_color": "#25d366",
           "headline": "Spin the Jackpot!",
           "subheadline": "Match all the 3 boxes to unlock EXTRA Discount!",
