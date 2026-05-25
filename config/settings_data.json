@@ -170,7 +170,7 @@
           "phone_placeholder": "Enter 10-digit mobile number",
           "button_text": "TRY YOUR LUCK",
           "sender_id": "678f94999ae41a0d7d5e773e",
-          "api_endpoint": "https://app.thebotmode.com/api/shopify/spinDiscount",
+          "api_endpoint": "https://app.retner.com/api/shopify/spinDiscount",
           "reward_1_weight": 70,
           "reward_2_weight": 5,
           "reward_3_weight": 5,
