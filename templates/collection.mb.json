@@ -1,1 +1,165 @@
-{"sections":{"banner":{"type":"main-collection-banner","disabled":true,"settings":{"show_collection_description":false,"show_collection_image":false,"color_scheme":"scheme-1"}},"slideshow_NaaDrk":{"type":"slideshow","blocks":{"slide_Ai3qNT":{"type":"slide","settings":{"desktop_image":"shopify:\/\/shop_images\/Desktop_iso.webp","mobile_image":"shopify:\/\/shop_images\/Mobile_iso.webp","link":""}}},"block_order":["slide_Ai3qNT"],"custom_css":[".dot,button {display: none;}"],"settings":{}},"product-grid":{"type":"main-collection-product-grid","settings":{"products_per_page":16,"columns_desktop":4,"color_scheme":"scheme-1","image_ratio":"adapt","image_shape":"default","show_secondary_image":true,"show_vendor":false,"show_rating":false,"quick_add":"standard","enable_filtering":true,"filter_type":"drawer","enable_sorting":true,"columns_mobile":"2","padding_top":0,"padding_bottom":40}},"1763121791ab0b9a54":{"type":"_blocks","blocks":{"ai_gen_block_e1273b0_BmiTqm":{"type":"ai_gen_block_e1273b0","settings":{"heading":"{{ closest.collection.title }}","font_size":48,"font_weight":"400","text_transform":"none","letter_spacing":0,"line_height":1.2,"text_alignment":"center","padding_top":0,"padding_bottom":20,"text_color":"#2b2c2d"},"blocks":{}}},"block_order":["ai_gen_block_e1273b0_BmiTqm"],"settings":{}},"collapsible_content_R3FnNJ":{"type":"collapsible-content","blocks":{"collapsible_row_RapF3w":{"type":"collapsible_row","settings":{"heading":"Introduction","icon":"check_mark","row_content":"<p>Looking to build muscle, improve workout recovery, or fuel your fitness journey with clean nutrition? 2X Nutrition offers a premium whey protein collection crafted for athletes, gym-goers, and fitness enthusiasts who demand quality, performance, and results.<\/p><p>Our range includes high-quality isolate protein formulas designed to support lean muscle growth, strength development, and faster post-workout recovery. If you’re searching for the best whey protein in India that balances purity, taste, and effectiveness, 2X Nutrition delivers protein you can trust.<\/p>","page":""}},"collapsible_row_pHGjyf":{"type":"collapsible_row","settings":{"heading":"Why Choose 2X Nutrition Whey Protein?","icon":"check_mark","row_content":"<h3>Complete, High-Quality Protein<\/h3><p>Each serving delivers all <strong>9 essential amino acids<\/strong>, helping support muscle protein synthesis, strength gains, and workout performance.<\/p><h3>Fast Absorption for Faster Recovery<\/h3><p>Our quick-digesting isolate protein powder is ideal for post-workout use, helping muscles recover efficiently and reducing soreness after intense training sessions.<\/p><h3>Supports Muscle Gain & Strength<\/h3><p>Designed for those focused on building lean muscle and improving endurance, our whey protein helps power strength training and high-performance workouts.<\/p><h3>Weight Management & Lean Muscle Support<\/h3><p>Whey protein benefits go beyond muscle gain. It supports appetite control, helps preserve lean muscle mass, and assists in maintaining a healthy metabolism.<\/p><h3>Smooth Taste & Delicious Flavors<\/h3><p>Enjoy a rich, creamy texture in popular options like <strong>Belgian chocolate<\/strong>, pineapple, and other satisfying flavors—making your daily protein intake enjoyable and consistent.<br\/><br\/><\/p>","page":""}},"collapsible_row_fMX9jd":{"type":"collapsible_row","settings":{"heading":"Is Whey Protein Good for Health?","icon":"check_mark","row_content":"<p>Yes. Whey protein is a complete and highly bioavailable protein source, making it one of the most effective dietary supplements for active individuals. Regular intake can:<\/p><ul><li>Promote lean muscle growth<br\/><br\/><\/li><li>Support immune health<br\/><br\/><\/li><li>Improve muscle recovery after workouts<br\/><br\/><\/li><li>Help meet daily protein requirements efficiently<br\/><br\/><\/li><\/ul><p>At 2X Nutrition, our whey protein is made with clean ingredients and without unnecessary additives, so you get high-quality nutrition with every scoop.<\/p>","page":""}},"collapsible_row_3p66M3":{"type":"collapsible_row","settings":{"heading":"Choose the Right Whey Protein for Your Fitness Goals","icon":"check_mark","row_content":"<p>Whether you need:<\/p><ul><li>A 1kg whey protein pack to get started<br\/><br\/><\/li><li>A 2kg whey protein option for daily training routines<br\/><br\/><\/li><li>A high-purity isolate protein formula for lean muscle focus<br\/><br\/><\/li><\/ul><p>2X Nutrition has a protein solution tailored to your goals.<\/p>","page":""}},"collapsible_row_AYNty8":{"type":"collapsible_row","settings":{"heading":"Fuel Your Fitness with 2X Nutrition","icon":"check_mark","row_content":"<p>Explore our top-rated whey protein powders and experience the difference quality nutrition makes. Support muscle growth, improve recovery, and stay consistent with your training using whey protein built for performance.<\/p><p><strong>Shop now and power your fitness journey with 2X Nutrition whey protein.<\/strong><\/p>","page":""}}},"block_order":["collapsible_row_RapF3w","collapsible_row_pHGjyf","collapsible_row_fMX9jd","collapsible_row_3p66M3","collapsible_row_AYNty8"],"settings":{"caption":"","heading":"","heading_size":"h0","heading_alignment":"center","layout":"none","color_scheme":"","container_color_scheme":"","open_first_collapsible_row":false,"image_ratio":"adapt","desktop_layout":"image_second","padding_top":36,"padding_bottom":36}}},"order":["banner","slideshow_NaaDrk","product-grid","1763121791ab0b9a54","collapsible_content_R3FnNJ"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "slideshow_NaaDrk": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_Ai3qNT": {
+          "type": "slide",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop_iso.webp",
+            "mobile_image": "shopify://shop_images/Mobile_iso.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_Ai3qNT"
+      ],
+      "custom_css": [
+        ".dot,button {display: none;}"
+      ],
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 16,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "enable_filtering": true,
+        "filter_type": "drawer",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 0,
+        "padding_bottom": 40
+      }
+    },
+    "1763121791ab0b9a54": {
+      "type": "_blocks",
+      "blocks": {
+        "ai_gen_block_e1273b0_BmiTqm": {
+          "type": "ai_gen_block_e1273b0",
+          "settings": {
+            "heading": "{{ closest.collection.title }}",
+            "font_size": 48,
+            "font_weight": "400",
+            "text_transform": "none",
+            "letter_spacing": 0,
+            "line_height": 1.2,
+            "text_alignment": "center",
+            "padding_top": 0,
+            "padding_bottom": 20,
+            "text_color": "#2b2c2d"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "ai_gen_block_e1273b0_BmiTqm"
+      ],
+      "settings": {}
+    },
+    "collapsible_content_R3FnNJ": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_RapF3w": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Introduction",
+            "icon": "check_mark",
+            "row_content": "<p>Looking to build muscle, improve workout recovery, or fuel your fitness journey with clean nutrition? 2X Nutrition offers a premium whey protein collection crafted for athletes, gym-goers, and fitness enthusiasts who demand quality, performance, and results.</p><p>Our range includes high-quality isolate protein formulas designed to support lean muscle growth, strength development, and faster post-workout recovery. If you’re searching for the best whey protein in India that balances purity, taste, and effectiveness, 2X Nutrition delivers protein you can trust.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_pHGjyf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Why Choose 2X Nutrition Whey Protein?",
+            "icon": "check_mark",
+            "row_content": "<h3>Complete, High-Quality Protein</h3><p>Each serving delivers all <strong>9 essential amino acids</strong>, helping support muscle protein synthesis, strength gains, and workout performance.</p><h3>Fast Absorption for Faster Recovery</h3><p>Our quick-digesting isolate protein powder is ideal for post-workout use, helping muscles recover efficiently and reducing soreness after intense training sessions.</p><h3>Supports Muscle Gain & Strength</h3><p>Designed for those focused on building lean muscle and improving endurance, our whey protein helps power strength training and high-performance workouts.</p><h3>Weight Management & Lean Muscle Support</h3><p>Whey protein benefits go beyond muscle gain. It supports appetite control, helps preserve lean muscle mass, and assists in maintaining a healthy metabolism.</p><h3>Smooth Taste & Delicious Flavors</h3><p>Enjoy a rich, creamy texture in popular options like <strong>Belgian chocolate</strong>, pineapple, and other satisfying flavors—making your daily protein intake enjoyable and consistent.<br/><br/></p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_fMX9jd": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is Whey Protein Good for Health?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes. Whey protein is a complete and highly bioavailable protein source, making it one of the most effective dietary supplements for active individuals. Regular intake can:</p><ul><li>Promote lean muscle growth<br/><br/></li><li>Support immune health<br/><br/></li><li>Improve muscle recovery after workouts<br/><br/></li><li>Help meet daily protein requirements efficiently<br/><br/></li></ul><p>At 2X Nutrition, our whey protein is made with clean ingredients and without unnecessary additives, so you get high-quality nutrition with every scoop.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_3p66M3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Choose the Right Whey Protein for Your Fitness Goals",
+            "icon": "check_mark",
+            "row_content": "<p>Whether you need:</p><ul><li>A 1kg whey protein pack to get started<br/><br/></li><li>A 2kg whey protein option for daily training routines<br/><br/></li><li>A high-purity isolate protein formula for lean muscle focus<br/><br/></li></ul><p>2X Nutrition has a protein solution tailored to your goals.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_AYNty8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Fuel Your Fitness with 2X Nutrition",
+            "icon": "check_mark",
+            "row_content": "<p>Explore our top-rated whey protein powders and experience the difference quality nutrition makes. Support muscle growth, improve recovery, and stay consistent with your training using whey protein built for performance.</p><p><strong>Shop now and power your fitness journey with 2X Nutrition whey protein.</strong></p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_RapF3w",
+        "collapsible_row_pHGjyf",
+        "collapsible_row_fMX9jd",
+        "collapsible_row_3p66M3",
+        "collapsible_row_AYNty8"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h0",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "slideshow_NaaDrk",
+    "product-grid",
+    "1763121791ab0b9a54",
+    "collapsible_content_R3FnNJ"
+  ]
+}
