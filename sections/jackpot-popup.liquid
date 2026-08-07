@@ -82,9 +82,9 @@
         <div id="jackpot-retry-panel" class="jackpot-result" style="display: none;">
           <div class="jackpot-result-emoji">😔</div>
           <h3 class="jackpot-result-title">Better Luck Next Time!</h3>
-          <p class="jackpot-result-desc">No match this time. Give it another shot?</p>
+          <p class="jackpot-result-desc">You've used your chance for today. Please try again after 24 hours.</p>
           <button id="jackpot-retry-btn" class="jackpot-btn-primary">
-             <span class="btn-text">Try Again</span>
+             <span class="btn-text">Close</span>
           </button>
         </div>
       </div>
@@ -1152,6 +1152,7 @@
   function revealLosingOutcome() {
     leadForm.style.display = "none";
     retryPanel.style.display = "block";
+    markPopupHandled();
   }
 
   // Reset reels and inputs for next retry/spin
@@ -1206,7 +1207,8 @@
 
   // Retry Button closes/resets
   retryBtn.onclick = function() {
-    resetJackpotUI();
+    modal.style.display = "none";
+    stopConfetti();
   };
 
   // Auto trigger popup delay
@@ -1354,7 +1356,7 @@
       "type": "range",
       "id": "reward_1_weight",
       "label": "Rs. 49 off (₹49) Probability Weight",
-      "min": 0,
+      "min": 10,
       "max": 100,
       "step": 5,
       "default": 70
@@ -1363,34 +1365,34 @@
       "type": "range",
       "id": "reward_2_weight",
       "label": "Rs. 149 off (₹149) Probability Weight",
-      "min": 0,
+      "min": 10,
       "max": 100,
       "step": 5,
-      "default": 5
+      "default": 10
     },
     {
       "type": "range",
       "id": "reward_3_weight",
       "label": "Rs. 199 off (₹199) Probability Weight",
-      "min": 0,
+      "min": 10,
       "max": 100,
       "step": 5,
-      "default": 5
+      "default": 10
     },
     {
       "type": "range",
       "id": "reward_4_weight",
       "label": "Rs. 249 off (₹249) Probability Weight",
-      "min": 0,
+      "min": 10,
       "max": 100,
       "step": 5,
-      "default": 5
+      "default": 10
     },
     {
       "type": "range",
       "id": "losing_weight",
       "label": "Better Luck Next Time (TRY) Weight",
-      "min": 0,
+      "min": 10,
       "max": 100,
       "step": 5,
       "default": 15

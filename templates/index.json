@@ -432,7 +432,7 @@
         "reward_1_weight": 55,
         "reward_2_weight": 10,
         "reward_3_weight": 15,
-        "reward_4_weight": 5,
+        "reward_4_weight": 10,
         "reward_5_weight": 5,
         "losing_weight": 10
       }
