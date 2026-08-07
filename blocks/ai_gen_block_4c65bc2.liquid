@@ -1,0 +1,327 @@
+{% doc %}
+  @prompt
+    <div id="shopify-section-template--17138240979127__autoscrolling_text_9DGHnt" class="shopify-section autoscroll-text">
+      <style>
+        #sc-template--17138240979127__autoscrolling_text_9DGHnt {
+          padding: 12px 0;
+        }
+        #sc-template--17138240979127__autoscrolling_text_9DGHnt .text-wrapper {
+          align-items: center;
+          display: flex;
+          font-family: 'Oswald', sans-serif;
+          font-size: 16px;
+          letter-spacing: 1.5px;
+          font-weight: 500;
+          color: white;
+          width: fit-content;
+          position: relative;
+          animation: auto-scroll 60s linear infinite;
+        }
+        #sc-template--17138240979127__autoscrolling_text_9DGHnt .section_wrapper {
+          overflow: hidden;
+        }
+        #sc-template--17138240979127__autoscrolling_text_9DGHnt .block-text {
+          white-space: nowrap;
+          margin: 0 30px;
+        }
+        @keyframes auto-scroll {
+          0% { transform: translateX(0); }
+          100% { transform: translateX(-50%); }
+        }
+        @media screen and (max-width: 900px) {
+          #sc-template--17138240979127__autoscrolling_text_9DGHnt .text-wrapper {
+            font-size: 13px;
+            letter-spacing: 1px;
+          }
+        }
+      </style>
+    
+      <div autoscrolling-text id="sc-template--17138240979127__autoscrolling_text_9DGHnt">
+        <div class="section_wrapper">
+          <div class="text-wrapper">
+    
+            <div class="block-text"> ⏱ Working Hours (Mon-Sat | 10:00 AM - 6:00 PM)</div>
+            <div class="block-text"> 🎁 FREE Multivitamin + Shaker worth ₹1600</div>
+            
+            <div class="block-text"> 🚚 Free Shipping on all prepaid orders </div>
+    
+            <div class="block-text"> ⏱ Working Hours (Mon-Sat | 10:00 AM - 6:00 PM)</div>
+            <div class="block-text"> 🎁 FREE Multivitamin + Shaker worth ₹1600</div>
+            
+            <div class="block-text"> 🚚 Free Shipping on all prepaid orders </div>
+    
+            <div class="block-text"> ⏱ Working Hours (Mon-Sat | 10:00 AM - 6:00 PM)</div>
+            <div class="block-text"> 🎁 FREE Multivitamin + Shaker worth ₹1600 </div>
+            
+            <div class="block-text"> 🚚 Free Shipping on all prepaid orders </div>
+    
+          </div>
+        </div>
+      </div>
+    </div>, 🎁 FREE CRYSTAL SHAKER @2499/- 
+    
+    🎁 FREE POWERHOUSE 105g @3499/-
+    
+    🎁 FREE DRY FIT T-SHIRT @4499/-
+    
+    add thi option alsoo
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-autoscroll-container-{{ ai_gen_id }} {
+    display: block;
+    width: 100%;
+    padding: {{ block.settings.padding_vertical }}px 0;
+    background-color: {{ block.settings.background_color }};
+    overflow: hidden;
+  }
+
+  .ai-autoscroll-wrapper-{{ ai_gen_id }} {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    position: relative;
+    animation: ai-autoscroll-{{ ai_gen_id }} {{ block.settings.scroll_speed }}s linear infinite;
+  }
+
+  .ai-autoscroll-text-{{ ai_gen_id }} {
+    white-space: nowrap;
+    margin: 0 {{ block.settings.text_spacing }}px;
+    font-size: {{ block.settings.font_size }}px;
+    font-weight: {{ block.settings.font_weight }};
+    letter-spacing: {{ block.settings.letter_spacing }}px;
+    color: {{ block.settings.text_color }};
+  }
+
+  @keyframes ai-autoscroll-{{ ai_gen_id }} {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .ai-autoscroll-text-{{ ai_gen_id }} {
+      font-size: {{ block.settings.font_size_mobile }}px;
+      letter-spacing: {{ block.settings.letter_spacing_mobile }}px;
+    }
+  }
+{% endstyle %}
+
+<autoscroll-text-{{ ai_gen_id }}
+  class="ai-autoscroll-container-{{ ai_gen_id }}"
+  {{ block.shopify_attributes }}
+>
+  <div class="ai-autoscroll-wrapper-{{ ai_gen_id }}">
+    {% for i in (1..6) %}
+      {% assign text_key = 'text_' | append: i %}
+      {% if block.settings[text_key] != blank %}
+        <div class="ai-autoscroll-text-{{ ai_gen_id }}">{{ block.settings[text_key] }}</div>
+      {% endif %}
+    {% endfor %}
+
+    {% for i in (1..6) %}
+      {% assign text_key = 'text_' | append: i %}
+      {% if block.settings[text_key] != blank %}
+        <div class="ai-autoscroll-text-{{ ai_gen_id }}">{{ block.settings[text_key] }}</div>
+      {% endif %}
+    {% endfor %}
+
+    {% for i in (1..6) %}
+      {% assign text_key = 'text_' | append: i %}
+      {% if block.settings[text_key] != blank %}
+        <div class="ai-autoscroll-text-{{ ai_gen_id }}">{{ block.settings[text_key] }}</div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</autoscroll-text-{{ ai_gen_id }}>
+
+<script>
+  (function() {
+    class AutoscrollText{{ ai_gen_id }} extends HTMLElement {
+      constructor() {
+        super();
+      }
+
+      connectedCallback() {
+        this.wrapper = this.querySelector('.ai-autoscroll-wrapper-{{ ai_gen_id }}');
+      }
+    }
+
+    customElements.define('autoscroll-text-{{ ai_gen_id }}', AutoscrollText{{ ai_gen_id }});
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Autoscrolling text",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Text content"
+    },
+    {
+      "type": "text",
+      "id": "text_1",
+      "label": "Text 1",
+      "default": "⏱ Working Hours (Mon-Sat | 10:00 AM - 6:00 PM)"
+    },
+    {
+      "type": "text",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "🎁 FREE Multivitamin + Shaker worth ₹1600"
+    },
+    {
+      "type": "text",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "🚚 Free Shipping on all prepaid orders"
+    },
+    {
+      "type": "text",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "🎁 FREE CRYSTAL SHAKER @2499/-"
+    },
+    {
+      "type": "text",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "🎁 FREE POWERHOUSE 105g @3499/-"
+    },
+    {
+      "type": "text",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "🎁 FREE DRY FIT T-SHIRT @4499/-"
+    },
+    {
+      "type": "header",
+      "content": "Animation"
+    },
+    {
+      "type": "range",
+      "id": "scroll_speed",
+      "label": "Scroll speed",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "unit": "s",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "Style"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#262626"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "padding_vertical",
+      "label": "Vertical padding",
+      "min": 0,
+      "max": 40,
+      "step": 2,
+      "unit": "px",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "text_spacing",
+      "label": "Text spacing",
+      "min": 10,
+      "max": 100,
+      "step": 5,
+      "unit": "px",
+      "default": 30
+    },
+    {
+      "type": "header",
+      "content": "Typography"
+    },
+    {
+      "type": "range",
+      "id": "font_size",
+      "label": "Font size",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "font_size_mobile",
+      "label": "Font size (mobile)",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "default": 13
+    },
+    {
+      "type": "select",
+      "id": "font_weight",
+      "label": "Font weight",
+      "options": [
+        {
+          "value": "400",
+          "label": "Normal"
+        },
+        {
+          "value": "500",
+          "label": "Medium"
+        },
+        {
+          "value": "600",
+          "label": "Semi-bold"
+        },
+        {
+          "value": "700",
+          "label": "Bold"
+        }
+      ],
+      "default": "500"
+    },
+    {
+      "type": "range",
+      "id": "letter_spacing",
+      "label": "Letter spacing",
+      "min": 0,
+      "max": 5,
+      "step": 0.5,
+      "unit": "px",
+      "default": 1.5
+    },
+    {
+      "type": "range",
+      "id": "letter_spacing_mobile",
+      "label": "Letter spacing (mobile)",
+      "min": 0,
+      "max": 3,
+      "step": 0.5,
+      "unit": "px",
+      "default": 1
+    }
+  ],
+  "presets": [
+    {
+      "name": "Autoscrolling text"
+    }
+  ]
+}
+{% endschema %}

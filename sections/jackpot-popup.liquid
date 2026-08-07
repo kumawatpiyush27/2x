@@ -91,10 +91,10 @@
 
       <!-- Footer Brand -->
       <div class="jackpot-footer-brand">
-        <a href="https://thebotmode.com" target="_blank">
+        <a href="https://retner.ai" target="_blank">
           ⚡ Powered by 
-          <img src="https://thebotmode.com/wp-content/uploads/2025/04/Screenshot_1.png" alt="TheBotMode" />
-          TheBotMode
+          <img src="https://retner.ai/wp-content/uploads/2025/04/Screenshot_1.png" alt="Retner" />
+          Retner.ai
         </a>
       </div>
     </div>
@@ -809,7 +809,8 @@
       icon: "₹49",
       discountType: "amount",
       value: "49",
-      minPurchase: "10"
+      minPurchase: "2",
+      discount_endtime: "21600"
     },
     { 
       index: 1, 
@@ -818,7 +819,8 @@
       icon: "₹149",
       discountType: "amount",
       value: "149",
-      minPurchase: "10"
+      minPurchase: "20",
+      discount_endtime: "21600"
     },
     { 
       index: 2, 
@@ -827,7 +829,9 @@
       icon: "₹199",
       discountType: "amount",
       value: "199",
-      minPurchase: "10"
+      minPurchase: "10",
+      discount_endtime: "21600"
+
     },
     { 
       index: 3, 
@@ -836,7 +840,8 @@
       icon: "₹249",
       discountType: "amount",
       value: "249",
-      minPurchase: "10"
+      minPurchase: "10",
+      discount_endtime: "21600"
     },
     { 
       index: 4, 
@@ -1342,7 +1347,7 @@
       "type": "text",
       "id": "api_endpoint",
       "label": "Webhook API Endpoint",
-      "default": "https://app.thebotmode.com/api/shopify/spinDiscount"
+      "default": "https://app.retner.ai/api/shopify/spinDiscount"
     },
     {
       "type": "header",
@@ -1365,34 +1370,34 @@
       "type": "range",
       "id": "reward_2_weight",
       "label": "Rs. 149 off (₹149) Probability Weight",
-      "min": 10,
+      "min": 5,
       "max": 100,
       "step": 5,
-      "default": 10
+      "default": 5
     },
     {
       "type": "range",
       "id": "reward_3_weight",
       "label": "Rs. 199 off (₹199) Probability Weight",
-      "min": 10,
+      "min": 5,
       "max": 100,
       "step": 5,
-      "default": 10
+      "default": 5
     },
     {
       "type": "range",
       "id": "reward_4_weight",
       "label": "Rs. 249 off (₹249) Probability Weight",
-      "min": 10,
+      "min": 5,
       "max": 100,
       "step": 5,
-      "default": 10
+      "default": 5
     },
     {
       "type": "range",
       "id": "losing_weight",
       "label": "Better Luck Next Time (TRY) Weight",
-      "min": 10,
+      "min": 5,
       "max": 100,
       "step": 5,
       "default": 15

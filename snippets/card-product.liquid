@@ -171,10 +171,10 @@
             <span class="caption-large light">{{ block.settings.description | escape }}</span>
 
             {%- assign prod = card_product | default: product -%}
-<div class="product-card__rating jdgm-widget jdgm-preview-badge" data-id="{{ prod.id }}">
-  {{ prod.metafields.judgeme.badge }}
-</div>
-{% comment %} 
+            <div class="product-card__rating jdgm-widget jdgm-preview-badge" data-id="{{ prod.id }}">
+              {{ prod.metafields.judgeme.badge }}
+            </div>
+            {% comment %} 
             {%- if show_rating and card_product.metafields.reviews.rating.value != blank -%}
               {% liquid
                 assign rating_decimal = 0
@@ -294,6 +294,7 @@
               {% endif %}
             {%- endif -%}
           </div>
+          <div class="pop-club-listing" price="{{ card_product.selected_or_first_available_variant.price | money_without_currency | replace:',','' }}" prodId="{{ card_product.id }}"></div>
         </div>
         {% assign product_form_id = 'quick-add-' | append: section_id | append: card_product.id %}
         {% if quick_add == 'standard' %}
@@ -324,10 +325,7 @@
                   {%- render 'loading-spinner' -%}
                 </button>
               </modal-opener>
-              {%- comment -%} Image below Choose options button {%- endcomment -%}
-              <div class="card-product__below-button" style="text-align: center; margin-top: 1px;">
-                <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/chill_botton.webp?v=1762411430" alt="Special offer" style="max-width: 100%; height: auto; cursor: pointer;" onclick="navigator.clipboard.writeText('2XCHILL').then(() => { const msg = document.createElement('div'); msg.textContent = 'Code copied: 2XCHILL'; msg.style.cssText = 'position:fixed;top:20px;left:50%;transform:translateX(-50%);background:#000;color:#fff;padding:12px 24px;border-radius:4px;z-index:10000;font-size:14px;'; document.body.appendChild(msg); setTimeout(() => msg.remove(), 2000); });" title="Click to copy code: 2XCHILL">
-              </div>
+            
               <quick-add-modal id="QuickAdd-{{ card_product.id }}" class="quick-add-modal">
                 <div
                   role="dialog"
@@ -398,9 +396,7 @@
                 {%- endform -%}
               </product-form>
               {%- comment -%} Image below Add to cart button {%- endcomment -%}
-              <div class="card-product__below-button" style="text-align: center; margin-top: 1px;">
-                <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/chill_botton.webp?v=1762411430" alt="Special offer" style="max-width: 100%; height: auto; cursor: pointer;" onclick="navigator.clipboard.writeText('2XCHILL').then(() => { const msg = document.createElement('div'); msg.textContent = 'Code copied: 2XCHILL'; msg.style.cssText = 'position:fixed;top:20px;left:50%;transform:translateX(-50%);background:#000;color:#fff;padding:12px 24px;border-radius:4px;z-index:10000;font-size:14px;'; document.body.appendChild(msg); setTimeout(() => msg.remove(), 2000); });" title="Click to copy code: 2XCHILL">
-              </div>
+             
             {%- endif -%}
           </div>
         {% elsif quick_add == 'bulk' %}
@@ -461,9 +457,7 @@
                 </button>
               </modal-opener>
               {%- comment -%} Image below bulk add choose options button {%- endcomment -%}
-              <div class="card-product__below-button" style="text-align: center; margin-top: 1px;">
-                <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/chill_botton.webp?v=1762411430" alt="Special offer" style="max-width: 100%; height: auto; cursor: pointer;" onclick="navigator.clipboard.writeText('2XCHILL').then(() => { const msg = document.createElement('div'); msg.textContent = 'Code copied: 2XCHILL'; msg.style.cssText = 'position:fixed;top:20px;left:50%;transform:translateX(-50%);background:#000;color:#fff;padding:12px 24px;border-radius:4px;z-index:10000;font-size:14px;'; document.body.appendChild(msg); setTimeout(() => msg.remove(), 2000); });" title="Click to copy code: 2XCHILL">
-              </div>
+         
               <modal-dialog
                 id="QuickAddBulk-{{ card_product.id }}-{{ section_id }}"
                 class="quick-add-modal color-{{ section.settings.color_scheme }}"
@@ -639,6 +633,7 @@
               <div class="caption-with-letter-spacing light">{{ 'products.product.vendor' | t }}</div>
             {%- endif -%}
             {% render 'price', placeholder: placeholder, show_compare_at_price: true %}
+            <div class="pop-club-listing" price="{{ card_product.selected_or_first_available_variant.price | money_without_currency | replace:',','' }}" prodId="{{ card_product.id }}"></div>
           </div>
         </div>
       </div>

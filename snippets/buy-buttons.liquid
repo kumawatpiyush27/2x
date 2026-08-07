@@ -99,11 +99,27 @@
           {%- endif -%}
         </div>
       {%- endform -%}
+{% if settings.gkOfferWidgetEnabled %}        
+    <gokwik-offer-widget
+      merchant-id="{{ settings.mid }}"
+      amount="{{ product.selected_or_first_available_variant.price | divided_by: 100 }}"
+      product-id="{{ product.selected_or_first_available_variant.id }}"
+      {% comment %} {% if settings.gkOfferWidgetCustomStyleEnabled %}
+        shadow-mode="open"
+      {% endif %} {% endcomment %}
+       type="affordability"
+   header='{"text":"Special Offers","textColor":"#f79009","bgColor":"#fffaeb","stripBgColor":"#fbe6c8","stripTextColor":"#000000","stripBtnTextColor":"#ffffff"}'
+   general='{"showCheckoutBtns":true,"showEMI":true,"showPaymentOffers":true,"showStoreOffers":true,"showUnavailableStoreOffers":false,"showAffordabilityOptions":true,"showTieredDiscounts":false}'
+   selectors='{"addToCartSelector":".product-form__submit ","buyNowSelector":""}'
+   affordability='[{"key":"bnpl-gk","enabled":true},{"key":"emi","enabled":true},{"key":"snapmint","enabled":true}]'
+    ></gokwik-offer-widget>
+    {% render 'gokwik-offer-widget' %}
+{% endif %}
     </product-form>
-    {%- comment -%} Image below Add to cart button on product page {%- endcomment -%}
+    {% comment %} {%- comment -%} Image below Add to cart button on product page {%- endcomment -%}
     <div class="product-page__below-button" style="text-align: center; margin-top: 5px;">
       <img src="https://cdn.shopify.com/s/files/1/0697/0408/9657/files/New_chill_botton.webp?v=1762581362" alt="Special offer" style="max-width: 100%; height: auto; cursor: pointer;" onclick="navigator.clipboard.writeText('2XCHILL').then(() => { const msg = document.createElement('div'); msg.textContent = 'Code copied: 2XCHILL'; msg.style.cssText = 'position:fixed;top:20px;left:50%;transform:translateX(-50%);background:#000;color:#fff;padding:12px 24px;border-radius:4px;z-index:10000;font-size:14px;'; document.body.appendChild(msg); setTimeout(() => msg.remove(), 2000); });" title="Click to copy code: 2XCHILL">
-    </div>
+    </div> {% endcomment %}
   {%- else -%}
     <div class="product-form">
       <div class="product-form__buttons form">

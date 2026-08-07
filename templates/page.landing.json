@@ -1,1 +1,482 @@
-{"sections":{"main":{"type":"main-page","disabled":true,"settings":{"padding_top":28,"padding_bottom":28}},"slideshow_yJDD7R":{"type":"slideshow","blocks":{"slide_83dRB9":{"type":"slide","settings":{"desktop_image":"shopify:\/\/shop_images\/Desktop_11_a784b8a8-958f-442a-8d2e-b8f0e43bfa3e.webp","mobile_image":"shopify:\/\/shop_images\/Mobile_9_7397ded6-b717-4afc-9576-d9819b3de4c3.webp","link":""}}},"block_order":["slide_83dRB9"],"custom_css":[".next,.prev {display: none;}"],"name":"Slideshow Section","settings":{}},"image_banner_nTrWen":{"type":"image-banner","blocks":{"heading_Pw9fPq":{"type":"heading","settings":{"heading":"Image banner","heading_size":"h1"}},"text_PwfGU3":{"type":"text","settings":{"text":"Give customers details about the banner image(s) or content on the template.","text_style":"body"}},"buttons_4QpC9k":{"type":"buttons","settings":{"button_label_1":"Button label","button_link_1":"","button_style_secondary_1":false,"button_label_2":"Button label","button_link_2":"","button_style_secondary_2":false}}},"block_order":["heading_Pw9fPq","text_PwfGU3","buttons_4QpC9k"],"disabled":true,"name":"t:sections.image-banner.presets.name","settings":{"image_overlay_opacity":0,"image_height":"medium","desktop_content_position":"middle-center","show_text_box":true,"desktop_content_alignment":"center","color_scheme":"","image_behavior":"none","mobile_content_alignment":"center","stack_images_on_mobile":true,"show_text_below":true}},"rich_text_qKHCAU":{"type":"rich-text","blocks":{"heading_3M4cwk":{"type":"heading","settings":{"heading":"Talk about your brand","heading_size":"h1"}},"text_iqYAGE":{"type":"text","settings":{"text":"<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"}},"button_chjzaz":{"type":"button","settings":{"button_label":"Button label","button_link":"","button_style_secondary":false,"button_label_2":"","button_link_2":"","button_style_secondary_2":false}}},"block_order":["heading_3M4cwk","text_iqYAGE","button_chjzaz"],"disabled":true,"name":"t:sections.rich-text.presets.name","settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"","full_width":true,"padding_top":40,"padding_bottom":52}},"featured_product_pUryNi":{"type":"featured-product","blocks":{"text_VE9W9U":{"type":"text","settings":{"text":"{{ section.settings.product.vendor }}","text_style":"uppercase"}},"title_cjgzzG":{"type":"title","settings":{"heading_size":"h1"}},"price_KDYbyx":{"type":"price","settings":{}},"variant_picker_93cRxi":{"type":"variant_picker","settings":{"picker_type":"button","swatch_shape":"circle"}},"quantity_selector_d7L7Y7":{"type":"quantity_selector","settings":{}},"buy_buttons_FJBJhV":{"type":"buy_buttons","settings":{"show_dynamic_checkout":true,"show_gift_card_recipient":true}},"share_B8B6fr":{"type":"share","settings":{"share_label":"Share"}}},"block_order":["text_VE9W9U","title_cjgzzG","price_KDYbyx","variant_picker_93cRxi","quantity_selector_d7L7Y7","buy_buttons_FJBJhV","share_B8B6fr"],"custom_css":["button#ProductSubmitButton-template--19230578311225__featured_product_pUryNi {display: none;}"],"name":"t:sections.featured-product.presets.name","settings":{"product":"isomagic","color_scheme":"","secondary_background":false,"media_size":"small","constrain_to_viewport":false,"media_fit":"contain","media_position":"left","image_zoom":"none","hide_variants":true,"enable_video_looping":false,"padding_top":36,"padding_bottom":36}},"multirow_zjfgX7":{"type":"multirow","blocks":{"row_9B8mJw":{"type":"row","settings":{"caption":"Caption","heading":"Row","text":"<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>","button_label":"Button label","button_link":""}},"row_NJi3zy":{"type":"row","settings":{"caption":"Caption","heading":"Row","text":"<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>","button_label":"Button label","button_link":""}},"row_UEKhfV":{"type":"row","settings":{"caption":"Caption","heading":"Row","text":"<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.<\/p>","button_label":"Button label","button_link":""}}},"block_order":["row_9B8mJw","row_NJi3zy","row_UEKhfV"],"disabled":true,"name":"t:sections.multirow.presets.name","settings":{"image_height":"medium","desktop_image_width":"medium","heading_size":"h1","text_style":"body","button_style":"secondary","desktop_content_position":"middle","desktop_content_alignment":"left","image_layout":"alternate-left","section_color_scheme":"","row_color_scheme":"","mobile_content_alignment":"left","padding_top":36,"padding_bottom":36}},"collapsible_content_ecYULX":{"type":"collapsible-content","blocks":{"collapsible_row_mBcMtj":{"type":"collapsible_row","settings":{"heading":"Collapsible row","icon":"check_mark","row_content":"","page":""}},"collapsible_row_aNFgai":{"type":"collapsible_row","settings":{"heading":"Collapsible row","icon":"check_mark","row_content":"","page":""}},"collapsible_row_jwH7mP":{"type":"collapsible_row","settings":{"heading":"Collapsible row","icon":"check_mark","row_content":"","page":""}},"collapsible_row_eM4i39":{"type":"collapsible_row","settings":{"heading":"Collapsible row","icon":"check_mark","row_content":"","page":""}}},"block_order":["collapsible_row_mBcMtj","collapsible_row_aNFgai","collapsible_row_jwH7mP","collapsible_row_eM4i39"],"disabled":true,"name":"t:sections.collapsible_content.presets.name","settings":{"caption":"","heading":"Collapsible content","heading_size":"h1","heading_alignment":"center","layout":"none","color_scheme":"","container_color_scheme":"","open_first_collapsible_row":false,"image_ratio":"adapt","desktop_layout":"image_second","padding_top":36,"padding_bottom":36}},"custom_liquid_DWNWNh":{"type":"custom-liquid","settings":{"custom_liquid":"<div class=\"responsive-banner\">\n  <picture>\n    <!-- Mobile Image -->\n    <source srcset=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Mobile_1_582247a2-1098-4b9e-805e-9b2918baf95d.jpg?v=1737181523\" media=\"(max-width: 768px)\">\n    <!-- Desktop Image -->\n    <source srcset=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Desktop_2_14a2983e-3742-45c6-b082-42d2dfee3c95.jpg?v=1737181523\" media=\"(min-width: 769px)\">\n    <!-- Default Fallback Image -->\n    <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Desktop_2_14a2983e-3742-45c6-b082-42d2dfee3c95.jpg?v=1737181523\" alt=\"Banner Image\" class=\"full-width-banner\">\n  <\/picture>\n<\/div>\n\n<style>\n  .responsive-banner {\n    width: 100%;\n    position: relative;\n    margin: 0 auto;\n    display: block;\n  }\n\n  .responsive-banner img {\n    width: 100%;\n    height: auto;\n    display: block;\n  }\n<\/style>","color_scheme":"","padding_top":0,"padding_bottom":0}},"video_E8WJmt":{"type":"video","settings":{"heading":"","heading_size":"h2","enable_video_looping":true,"video":"shopify:\/\/files\/videos\/IsoMagic.mp4","video_url":"","description":"","full_width":true,"color_scheme":"","padding_top":0,"padding_bottom":0}},"collapsible_content_yRpLeQ":{"type":"collapsible-content","blocks":{"collapsible_row_C3ar9n":{"type":"collapsible_row","settings":{"heading":"What is Protein?","icon":"check_mark","row_content":"<p>Proteins are composed of many building blocks called Amino acids. These complex groups of molecules make up your hair, nails, bones, and muscles. It provides tissue and organ structure and helps them function properly.<\/p>","page":""}},"collapsible_row_CAFwCD":{"type":"collapsible_row","settings":{"heading":"What is Whey protein?","icon":"check_mark","row_content":"<p>When milk is processed to form cheese or yogurt, the liquid that remains is called whey. This liquid contains fast-digesting proteins commonly referred to as whey protein.<\/p><p>People who think that they are not getting enough protein from their diet can take the help of protein supplements.<\/p>","page":""}},"collapsible_row_Azx9nx":{"type":"collapsible_row","settings":{"heading":"What is IsoMagic Whey Protein?","icon":"check_mark","row_content":"<p>IsoMagic is the ideal choice of Whey Protein for everybody, be it an athlete, housewife, or fitness enthusiast. Since most people are not able to fulfil protein requirements through daily diet due to busy lifestyles or any other reason, whey protein is the best option and can be consumed by one and all irrespective of their age (above 18 years), gender, etc. It is a complete result-oriented formula because it has added free-form L-Glutamine and BCAAs. It not only promotes muscle growth and recovery but also boosts performance during workouts.<\/p>","page":""}},"collapsible_row_A6yNcP":{"type":"collapsible_row","settings":{"heading":"What makes IsoMagic Whey Protein special?","icon":"check_mark","row_content":"<ul><li>Most of the supplements have amino and glutamic acid in them as a part of whey itself, i.e., they aren't added separately, but IsoMagic has added free-form BCAAs and L-Glutamine, which has an added advantage of muscle recovery.<\/li><li>Has the higher protein content (27.7g) per serving (33g)<\/li><li>Low in carbs (3g) and almost zero fat (0.7g)<\/li><li>High-quality raw material formulated in the right proportions<\/li><li>Best mixability along with smooth and fine taste<\/li><li>Added Vitamin C and Calcium<\/li><\/ul>","page":""}},"collapsible_row_KXceza":{"type":"collapsible_row","settings":{"heading":"What are the benefits of using IsoMagic Whey Protein?","icon":"check_mark","row_content":"<ul><li>Boosts performance during workouts<\/li><li>Promotes muscle growth and recovery<\/li><li>Reduces muscle tissue breakdown<\/li><li>Highly satiating and easily absorbed<\/li><li>Gluten-free<\/li><li>Easy to digest and no bloating after consumption<\/li><\/ul>","page":""}},"collapsible_row_DaCCbf":{"type":"collapsible_row","settings":{"heading":"When can you consume IsoMagic Whey Protein?","icon":"check_mark","row_content":"<p>You should consume 1 scoop of IsoMagic post-workout for best results. Otherwise, you can consume it at any time of the day to fulfill your daily protein requirement.<\/p>","page":""}},"collapsible_row_94tQrX":{"type":"collapsible_row","settings":{"heading":"Can IsoMagic Whey Protein help me lose weight?","icon":"check_mark","row_content":"<p>Protein has been proven to boost metabolism and suppress hunger, both of which help with weight loss. While maintaining lean muscle mass, whey protein can help speed up fat loss.<\/p>","page":""}},"collapsible_row_PHUBE4":{"type":"collapsible_row","settings":{"heading":"Is IsoMagic Whey Protein safe to use?","icon":"check_mark","row_content":"<p>IsoMagic whey protein is likely safe when consumed as per the recommended dosage.<\/p>","page":""}},"collapsible_row_6edUcj":{"type":"collapsible_row","settings":{"heading":"Is IsoMagic Whey Protein suitable for vegetarians or vegans?","icon":"check_mark","row_content":"<p>Yes, IsoMagic is suitable for vegetarians but not for vegans, as whey is processed from dairy products.<\/p>","page":""}}},"block_order":["collapsible_row_C3ar9n","collapsible_row_CAFwCD","collapsible_row_Azx9nx","collapsible_row_A6yNcP","collapsible_row_KXceza","collapsible_row_DaCCbf","collapsible_row_94tQrX","collapsible_row_PHUBE4","collapsible_row_6edUcj"],"settings":{"caption":"","heading":"Frequently Asked Questions","heading_size":"h1","heading_alignment":"center","layout":"none","color_scheme":"","container_color_scheme":"","open_first_collapsible_row":false,"image_ratio":"adapt","desktop_layout":"image_second","padding_top":36,"padding_bottom":36}},"17406828937473c410":{"type":"apps","settings":{"include_margins":true}}},"order":["main","slideshow_yJDD7R","image_banner_nTrWen","rich_text_qKHCAU","featured_product_pUryNi","multirow_zjfgX7","collapsible_content_ecYULX","custom_liquid_DWNWNh","video_E8WJmt","collapsible_content_yRpLeQ","17406828937473c410"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "slideshow_yJDD7R": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_83dRB9": {
+          "type": "slide",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop_11_a784b8a8-958f-442a-8d2e-b8f0e43bfa3e.webp",
+            "mobile_image": "shopify://shop_images/Mobile_9_7397ded6-b717-4afc-9576-d9819b3de4c3.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_83dRB9"
+      ],
+      "custom_css": [
+        ".next,.prev {display: none;}"
+      ],
+      "name": "Slideshow Section",
+      "settings": {}
+    },
+    "image_banner_nTrWen": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_Pw9fPq": {
+          "type": "heading",
+          "settings": {
+            "heading": "Image banner",
+            "heading_size": "h1"
+          }
+        },
+        "text_PwfGU3": {
+          "type": "text",
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_4QpC9k": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "Button label",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Pw9fPq",
+        "text_PwfGU3",
+        "buttons_4QpC9k"
+      ],
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "rich_text_qKHCAU": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_3M4cwk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Talk about your brand",
+            "heading_size": "h1"
+          }
+        },
+        "text_iqYAGE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
+          }
+        },
+        "button_chjzaz": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3M4cwk",
+        "text_iqYAGE",
+        "button_chjzaz"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "featured_product_pUryNi": {
+      "type": "featured-product",
+      "blocks": {
+        "text_VE9W9U": {
+          "type": "text",
+          "settings": {
+            "text": "{{ section.settings.product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title_cjgzzG": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_KDYbyx": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_93cRxi": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_d7L7Y7": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_FJBJhV": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        },
+        "share_B8B6fr": {
+          "type": "share",
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "text_VE9W9U",
+        "title_cjgzzG",
+        "price_KDYbyx",
+        "variant_picker_93cRxi",
+        "quantity_selector_d7L7Y7",
+        "buy_buttons_FJBJhV",
+        "share_B8B6fr"
+      ],
+      "custom_css": [
+        "button#ProductSubmitButton-template--19230578311225__featured_product_pUryNi {display: none;}"
+      ],
+      "name": "t:sections.featured-product.presets.name",
+      "settings": {
+        "product": "isomagic",
+        "color_scheme": "",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "media_position": "left",
+        "image_zoom": "none",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_zjfgX7": {
+      "type": "multirow",
+      "blocks": {
+        "row_9B8mJw": {
+          "type": "row",
+          "settings": {
+            "caption": "Caption",
+            "heading": "Row",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        },
+        "row_NJi3zy": {
+          "type": "row",
+          "settings": {
+            "caption": "Caption",
+            "heading": "Row",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        },
+        "row_UEKhfV": {
+          "type": "row",
+          "settings": {
+            "caption": "Caption",
+            "heading": "Row",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "button_label": "Button label",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_9B8mJw",
+        "row_NJi3zy",
+        "row_UEKhfV"
+      ],
+      "disabled": true,
+      "name": "t:sections.multirow.presets.name",
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_ecYULX": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_mBcMtj": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_aNFgai": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_jwH7mP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_eM4i39": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_mBcMtj",
+        "collapsible_row_aNFgai",
+        "collapsible_row_jwH7mP",
+        "collapsible_row_eM4i39"
+      ],
+      "disabled": true,
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Collapsible content",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_DWNWNh": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"responsive-banner\">\n  <picture>\n    <!-- Mobile Image -->\n    <source srcset=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Mobile_1_582247a2-1098-4b9e-805e-9b2918baf95d.jpg?v=1737181523\" media=\"(max-width: 768px)\">\n    <!-- Desktop Image -->\n    <source srcset=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Desktop_2_14a2983e-3742-45c6-b082-42d2dfee3c95.jpg?v=1737181523\" media=\"(min-width: 769px)\">\n    <!-- Default Fallback Image -->\n    <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Desktop_2_14a2983e-3742-45c6-b082-42d2dfee3c95.jpg?v=1737181523\" alt=\"Banner Image\" class=\"full-width-banner\">\n  </picture>\n</div>\n\n<style>\n  .responsive-banner {\n    width: 100%;\n    position: relative;\n    margin: 0 auto;\n    display: block;\n  }\n\n  .responsive-banner img {\n    width: 100%;\n    height: auto;\n    display: block;\n  }\n</style>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "video_E8WJmt": {
+      "type": "video",
+      "settings": {
+        "heading": "",
+        "heading_size": "h2",
+        "enable_video_looping": true,
+        "video": "shopify://files/videos/IsoMagic.mp4",
+        "video_url": "",
+        "description": "",
+        "full_width": true,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "collapsible_content_yRpLeQ": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_C3ar9n": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is Protein?",
+            "icon": "check_mark",
+            "row_content": "<p>Proteins are composed of many building blocks called Amino acids. These complex groups of molecules make up your hair, nails, bones, and muscles. It provides tissue and organ structure and helps them function properly.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_CAFwCD": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is Whey protein?",
+            "icon": "check_mark",
+            "row_content": "<p>When milk is processed to form cheese or yogurt, the liquid that remains is called whey. This liquid contains fast-digesting proteins commonly referred to as whey protein.</p><p>People who think that they are not getting enough protein from their diet can take the help of protein supplements.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_Azx9nx": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What is IsoMagic Whey Protein?",
+            "icon": "check_mark",
+            "row_content": "<p>IsoMagic is the ideal choice of Whey Protein for everybody, be it an athlete, housewife, or fitness enthusiast. Since most people are not able to fulfil protein requirements through daily diet due to busy lifestyles or any other reason, whey protein is the best option and can be consumed by one and all irrespective of their age (above 18 years), gender, etc. It is a complete result-oriented formula because it has added free-form L-Glutamine and BCAAs. It not only promotes muscle growth and recovery but also boosts performance during workouts.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_A6yNcP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What makes IsoMagic Whey Protein special?",
+            "icon": "check_mark",
+            "row_content": "<ul><li>Most of the supplements have amino and glutamic acid in them as a part of whey itself, i.e., they aren't added separately, but IsoMagic has added free-form BCAAs and L-Glutamine, which has an added advantage of muscle recovery.</li><li>Has the higher protein content (27.7g) per serving (33g)</li><li>Low in carbs (3g) and almost zero fat (0.7g)</li><li>High-quality raw material formulated in the right proportions</li><li>Best mixability along with smooth and fine taste</li><li>Added Vitamin C and Calcium</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_KXceza": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What are the benefits of using IsoMagic Whey Protein?",
+            "icon": "check_mark",
+            "row_content": "<ul><li>Boosts performance during workouts</li><li>Promotes muscle growth and recovery</li><li>Reduces muscle tissue breakdown</li><li>Highly satiating and easily absorbed</li><li>Gluten-free</li><li>Easy to digest and no bloating after consumption</li></ul>",
+            "page": ""
+          }
+        },
+        "collapsible_row_DaCCbf": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When can you consume IsoMagic Whey Protein?",
+            "icon": "check_mark",
+            "row_content": "<p>You should consume 1 scoop of IsoMagic post-workout for best results. Otherwise, you can consume it at any time of the day to fulfill your daily protein requirement.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_94tQrX": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can IsoMagic Whey Protein help me lose weight?",
+            "icon": "check_mark",
+            "row_content": "<p>Protein has been proven to boost metabolism and suppress hunger, both of which help with weight loss. While maintaining lean muscle mass, whey protein can help speed up fat loss.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_PHUBE4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is IsoMagic Whey Protein safe to use?",
+            "icon": "check_mark",
+            "row_content": "<p>IsoMagic whey protein is likely safe when consumed as per the recommended dosage.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_6edUcj": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is IsoMagic Whey Protein suitable for vegetarians or vegans?",
+            "icon": "check_mark",
+            "row_content": "<p>Yes, IsoMagic is suitable for vegetarians but not for vegans, as whey is processed from dairy products.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_C3ar9n",
+        "collapsible_row_CAFwCD",
+        "collapsible_row_Azx9nx",
+        "collapsible_row_A6yNcP",
+        "collapsible_row_KXceza",
+        "collapsible_row_DaCCbf",
+        "collapsible_row_94tQrX",
+        "collapsible_row_PHUBE4",
+        "collapsible_row_6edUcj"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "17406828937473c410": {
+      "type": "apps",
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_yJDD7R",
+    "image_banner_nTrWen",
+    "rich_text_qKHCAU",
+    "featured_product_pUryNi",
+    "multirow_zjfgX7",
+    "collapsible_content_ecYULX",
+    "custom_liquid_DWNWNh",
+    "video_E8WJmt",
+    "collapsible_content_yRpLeQ",
+    "17406828937473c410"
+  ]
+}

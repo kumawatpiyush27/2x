@@ -3595,3 +3595,16 @@ details-disclosure > details {
     transform: translateX(100%) scaleX(0);
   }
 }
+
+.pdp_popcoin:not(.not-logged-in) {
+  display: none !important;
+}
+
+@media (max-width: 769px) {
+  .pop-star1 {
+    bottom: 77.59px !important;
+  }
+  div#floating-chat {
+    bottom: 116px !important;
+  }
+}

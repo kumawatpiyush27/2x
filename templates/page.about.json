@@ -1,1 +1,166 @@
-{"sections":{"main":{"type":"main-page","disabled":true,"settings":{"padding_top":28,"padding_bottom":28}},"slideshow_mt8dtH":{"type":"slideshow","blocks":{"slide_3mWRkP":{"type":"slide","settings":{"desktop_image":"shopify:\/\/shop_images\/Desktop.webp","mobile_image":"shopify:\/\/shop_images\/Mobile.webp","link":""}}},"block_order":["slide_3mWRkP"],"custom_css":["button {display: none;}"],"settings":{}},"rich-text":{"type":"rich-text","blocks":{"text_qH6nQG":{"type":"text","settings":{"text":"<h1><br\/>ABOUT 2X \/ THE REAL DEAL<\/h1>"}},"heading":{"type":"heading","settings":{"heading":"<span style=\"text-decoration:underline\"><strong>THE INSIDE SCOOP<\/strong><\/span>","heading_size":"h0"}},"text":{"type":"text","settings":{"text":"<p>Tired of all the marketing gimmicks promising you the moon and delivering just empty promises? We hear you because when the world is raging about ‘organic this, natural that’, it’s easy to get lost in the buzz. But at 2X Nutrition we're all about breaking stereotypes and proving that <em><strong>not all chemicals are bad<\/strong><\/em>. In fact, we're here to show you that <em><strong>some can be actually beneficial<\/strong><\/em> because <em><strong>we're not just providing what we're claiming – we're raising the bar<\/strong><\/em>.<\/p><p>Gone are the days of fearing every scientific-sounding ingredient. At 2X Nutrition, we're flipping the script and embracing the <em><strong>power of science to formulate the most efficient supplements<\/strong><\/em> that work wonders for your body. Our formulations are like the Avengers of the supplement world – <em><strong>powerful, efficient, and ready to save the day<\/strong><\/em>. And here's the catch – we're not into false promises or half-baked claims because we're not just another run-of-the-mill supplement brand trying to catch the latest trend train. So, if you're ready to ditch the fear and embrace the goodness of efficient formulations, dive in and discover a whole new world of wellness.<\/p>"}},"button":{"type":"button","disabled":true,"settings":{"button_label":"Button label","button_link":"","button_style_secondary":false,"button_label_2":"","button_link_2":"","button_style_secondary_2":false}}},"block_order":["text_qH6nQG","heading","text","button"],"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"scheme-1","full_width":true,"padding_top":60,"padding_bottom":36}},"about_ypYfLx":{"type":"about","settings":{"vision_image":"shopify:\/\/shop_images\/Vision.webp","image_position":"left","title":"THE VISION BEHIND","description":"<p>After being in the fitness industry for over two decades, consuming various supplements himself, and observing the intricacies of nutrition, our founder Mr. Yatinder Singh noticed a huge gap in the market- a lack of transparency and authenticity. This led him to the realization that despite our best efforts to maintain a balanced diet, there are often gaps in our nutrition that can only be filled with the right supplementation. It wasn’t just about finding the right product; it was about finding the efficient formulation to bridge the gap between what we consume and what our bodies truly need.<\/p><p><br\/>Fueled by a passion for fitness and a desire to make a difference, he had a unique perspective on the world of supplementation. He saw it as an opportunity to revolutionize the industry and provide consumers with products they could trust, formulations that were backed by science, and a level of transparency that was sorely lacking.<\/p>"}},"custom_liquid_4Wexfm":{"type":"custom-liquid","settings":{"custom_liquid":"<div class=\"features-section\">\n  <div class=\"features-container\">\n    <div class=\"features-grid1\">\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Premium_Quality_Health_Supplements.webp?v=1737185326\" alt=\"Premium Quality Health Supplements\">\n        <\/div>\n        <h3>PREMIUM QUALITY HEALTH SUPPLEMENTS<\/h3>\n        <p>Perfect ratio of every ingredient in all the products to ensure maximum benefits.<\/p>\n      <\/div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Macronutrients_Micronutrients.webp?v=1737185326\" alt=\"Macronutrients & Micronutrients\">\n        <\/div>\n        <h3>MACRONUTRIENTS + MICRONUTRIENTS<\/h3>\n        <p>We not only focus on fulfilling macronutrient requirements but micronutrient as well.<\/p>\n      <\/div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Our_Supplements_Constituents.webp?v=1737185326\" alt=\"Our Supplements Constituents\">\n        <\/div>\n        <h3>OUR SUPPLEMENTS' CONSTITUENTS<\/h3>\n        <p>2X Nutrition is crafted from carefully chosen, premium ingredients and expert guidance.<\/p>\n      <\/div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Transparent_Trustworthy.webp?v=1737185326\" alt=\"Transparent & Trustworthy\">\n        <\/div>\n        <h3>TRANSPARENT & TRUSTWORTHY<\/h3>\n        <p>Test Certificates from FSSAI-Approved labs to evidence our Claims on Nutritional Profiling.<\/p>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>\n<style>\n  .features-section {\n    background: #fdf8ea;\n    padding: 50px 20px;\n    text-align: center;\n  }\n\n  .features-container {\n    max-width: 1200px;\n    margin: auto;\n  }\n\n  \/* 4-column layout for desktop *\/\n.features-grid1 {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(250px, 1fr)); \/* Force 4 columns *\/\n  gap: 20px;\n  max-width: 1200px; \/* Ensures enough space *\/\n  margin: auto; \/* Center the grid *\/\n}\n\n  .feature-item {\n    background: #faf3e1;\n    padding: 20px;\n    border-radius: 12px;\n    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\n    text-align: center;\n    transition: transform 0.3s ease-in-out;\n  }\n\n  .feature-item:hover {\n    transform: translateY(-5px);\n  }\n\n  .feature-icon {\n    background: #ffd700;\n    width: 80px;\n    height: 80px;\n    border-radius: 50%;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    margin: 0 auto 15px;\n  }\n\n  .feature-icon img {\n    width: 40px;\n    height: 40px;\n  }\n\n  .feature-item h3 {\n    font-size: 18px;\n    font-weight: bold;\n    color: #222;\n    margin-bottom: 8px;\n  }\n\n  .feature-item p {\n    font-size: 14px;\n    color: #444;\n  }\n\n  \n\n  \/* Mobile View (1 Column) *\/\n  @media (max-width: 600px) {\n    .features-grid1 {\n    \n      overflow-x: auto;\n     \n      gap: 15px;\n     \n    }\n  }\n<\/style>","color_scheme":"","padding_top":0,"padding_bottom":0}},"about_KpXYXD":{"type":"about","settings":{"vision_image":"shopify:\/\/shop_images\/Yatindersingh.webp","image_position":"left","title":"YATINDER SINGH","description":"<p>“It all started with a simple idea- to create a product that would make a <em><strong>healthy and positive impact<\/strong><\/em> on people’s lives. Our mission is to provide consumers with <em><strong>high-quality supplements<\/strong><\/em> that help support their health, fitness, and wellness goals. <\/p><p>Being in the fitness industry for 24+ years, I understood that living a healthy lifestyle is very challenging given that the purity of food in our natural diet is unknown and the supplements available in the market were not up to the mark. With this in mind, we wanted to <em><strong>offer people quality supplements that they can trust<\/strong><\/em>. Our goal was to offer a product that not only meets but exceeds their expectations.<\/p><p>We are committed to using only the <em><strong>best ingredients<\/strong><\/em> and ensuring they are <em><strong>backed by scientific research<\/strong><\/em>. We believe that transparency is the key, and we want consumers to have all the <em><strong>right knowledge and information<\/strong><\/em> they need to make informed decisions about their health and fitness.”<\/p>"}},"about_r3fejc":{"type":"about","settings":{"vision_image":"shopify:\/\/shop_images\/Sargamgera.webp","image_position":"right","title":"SARGAM GERA","description":"<p>“Our journey began with the vision to create supplements that are not only effective but also truly reflect the passion we share for <em><strong>promoting health and wellness<\/strong><\/em>. We aimed at developing formulations that cater to the diverse needs of individuals seeking a healthier lifestyle.<\/p><p>When I made a career switch from being a corporate professional to a fitness enthusiast, I realized the importance of overall health. For me, <em><strong>it was never about supplements but about overall health<\/strong><\/em>. We identified a gap in the Indian market where supplements were available but the quality was being compromised. So, from the beginning, we focused on sourcing the <em><strong>highest quality ingredients<\/strong><\/em> from across the country. <\/p><p>We understand that trust is of paramount importance when it comes to choosing supplements. That is why we <em><strong>prioritize transparency and quality checks<\/strong><\/em> at every step. We provide <em><strong>detailed information about the ingredients<\/strong><\/em> used, so you can make an informed choice about your health.”<\/p>"}},"1740691997c7d41694":{"type":"apps","blocks":{"instafeed_app_block_CGpkQ7":{"type":"shopify:\/\/apps\/instafeed\/blocks\/app-block\/c447db20-095d-4a10-9725-b5977662c9d5","settings":{"title":"","title_color":"","title_size_v2":0,"alignment":"center","instafeed_margin_top":0,"instafeed_margin_bottom":0,"instafeed_margin_sides":0,"show_instagram_link":false,"link_alignment":"left","link_color":"#000000","background_color":"","feed_id":"","html_area":""}}},"block_order":["instafeed_app_block_CGpkQ7"],"settings":{"include_margins":true}}},"order":["main","slideshow_mt8dtH","rich-text","about_ypYfLx","custom_liquid_4Wexfm","about_KpXYXD","about_r3fejc","1740691997c7d41694"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "slideshow_mt8dtH": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_3mWRkP": {
+          "type": "slide",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop.webp",
+            "mobile_image": "shopify://shop_images/Mobile.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_3mWRkP"
+      ],
+      "custom_css": [
+        "button {display: none;}"
+      ],
+      "settings": {}
+    },
+    "rich-text": {
+      "type": "rich-text",
+      "blocks": {
+        "text_qH6nQG": {
+          "type": "text",
+          "settings": {
+            "text": "<h1><br/>ABOUT 2X / THE REAL DEAL</h1>"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "<span style=\"text-decoration:underline\"><strong>THE INSIDE SCOOP</strong></span>",
+            "heading_size": "h0"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Tired of all the marketing gimmicks promising you the moon and delivering just empty promises? We hear you because when the world is raging about ‘organic this, natural that’, it’s easy to get lost in the buzz. But at 2X Nutrition we're all about breaking stereotypes and proving that <em><strong>not all chemicals are bad</strong></em>. In fact, we're here to show you that <em><strong>some can be actually beneficial</strong></em> because <em><strong>we're not just providing what we're claiming – we're raising the bar</strong></em>.</p><p>Gone are the days of fearing every scientific-sounding ingredient. At 2X Nutrition, we're flipping the script and embracing the <em><strong>power of science to formulate the most efficient supplements</strong></em> that work wonders for your body. Our formulations are like the Avengers of the supplement world – <em><strong>powerful, efficient, and ready to save the day</strong></em>. And here's the catch – we're not into false promises or half-baked claims because we're not just another run-of-the-mill supplement brand trying to catch the latest trend train. So, if you're ready to ditch the fear and embrace the goodness of efficient formulations, dive in and discover a whole new world of wellness.</p>"
+          }
+        },
+        "button": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "text_qH6nQG",
+        "heading",
+        "text",
+        "button"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 36
+      }
+    },
+    "about_ypYfLx": {
+      "type": "about",
+      "settings": {
+        "vision_image": "shopify://shop_images/Vision.webp",
+        "image_position": "left",
+        "title": "THE VISION BEHIND",
+        "description": "<p>After being in the fitness industry for over two decades, consuming various supplements himself, and observing the intricacies of nutrition, our founder Mr. Yatinder Singh noticed a huge gap in the market- a lack of transparency and authenticity. This led him to the realization that despite our best efforts to maintain a balanced diet, there are often gaps in our nutrition that can only be filled with the right supplementation. It wasn’t just about finding the right product; it was about finding the efficient formulation to bridge the gap between what we consume and what our bodies truly need.</p><p><br/>Fueled by a passion for fitness and a desire to make a difference, he had a unique perspective on the world of supplementation. He saw it as an opportunity to revolutionize the industry and provide consumers with products they could trust, formulations that were backed by science, and a level of transparency that was sorely lacking.</p>"
+      }
+    },
+    "custom_liquid_4Wexfm": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"features-section\">\n  <div class=\"features-container\">\n    <div class=\"features-grid1\">\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Premium_Quality_Health_Supplements.webp?v=1737185326\" alt=\"Premium Quality Health Supplements\">\n        </div>\n        <h3>PREMIUM QUALITY HEALTH SUPPLEMENTS</h3>\n        <p>Perfect ratio of every ingredient in all the products to ensure maximum benefits.</p>\n      </div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Macronutrients_Micronutrients.webp?v=1737185326\" alt=\"Macronutrients & Micronutrients\">\n        </div>\n        <h3>MACRONUTRIENTS + MICRONUTRIENTS</h3>\n        <p>We not only focus on fulfilling macronutrient requirements but micronutrient as well.</p>\n      </div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Our_Supplements_Constituents.webp?v=1737185326\" alt=\"Our Supplements Constituents\">\n        </div>\n        <h3>OUR SUPPLEMENTS' CONSTITUENTS</h3>\n        <p>2X Nutrition is crafted from carefully chosen, premium ingredients and expert guidance.</p>\n      </div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Transparent_Trustworthy.webp?v=1737185326\" alt=\"Transparent & Trustworthy\">\n        </div>\n        <h3>TRANSPARENT & TRUSTWORTHY</h3>\n        <p>Test Certificates from FSSAI-Approved labs to evidence our Claims on Nutritional Profiling.</p>\n      </div>\n    </div>\n  </div>\n</div>\n<style>\n  .features-section {\n    background: #fdf8ea;\n    padding: 50px 20px;\n    text-align: center;\n  }\n\n  .features-container {\n    max-width: 1200px;\n    margin: auto;\n  }\n\n  /* 4-column layout for desktop */\n.features-grid1 {\n  display: grid;\n  grid-template-columns: repeat(4, minmax(250px, 1fr)); /* Force 4 columns */\n  gap: 20px;\n  max-width: 1200px; /* Ensures enough space */\n  margin: auto; /* Center the grid */\n}\n\n  .feature-item {\n    background: #faf3e1;\n    padding: 20px;\n    border-radius: 12px;\n    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\n    text-align: center;\n    transition: transform 0.3s ease-in-out;\n  }\n\n  .feature-item:hover {\n    transform: translateY(-5px);\n  }\n\n  .feature-icon {\n    background: #ffd700;\n    width: 80px;\n    height: 80px;\n    border-radius: 50%;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    margin: 0 auto 15px;\n  }\n\n  .feature-icon img {\n    width: 40px;\n    height: 40px;\n  }\n\n  .feature-item h3 {\n    font-size: 18px;\n    font-weight: bold;\n    color: #222;\n    margin-bottom: 8px;\n  }\n\n  .feature-item p {\n    font-size: 14px;\n    color: #444;\n  }\n\n  \n\n  /* Mobile View (1 Column) */\n  @media (max-width: 600px) {\n    .features-grid1 {\n    \n      overflow-x: auto;\n     \n      gap: 15px;\n     \n    }\n  }\n</style>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "about_KpXYXD": {
+      "type": "about",
+      "settings": {
+        "vision_image": "shopify://shop_images/Yatindersingh.webp",
+        "image_position": "left",
+        "title": "YATINDER SINGH",
+        "description": "<p>“It all started with a simple idea- to create a product that would make a <em><strong>healthy and positive impact</strong></em> on people’s lives. Our mission is to provide consumers with <em><strong>high-quality supplements</strong></em> that help support their health, fitness, and wellness goals. </p><p>Being in the fitness industry for 24+ years, I understood that living a healthy lifestyle is very challenging given that the purity of food in our natural diet is unknown and the supplements available in the market were not up to the mark. With this in mind, we wanted to <em><strong>offer people quality supplements that they can trust</strong></em>. Our goal was to offer a product that not only meets but exceeds their expectations.</p><p>We are committed to using only the <em><strong>best ingredients</strong></em> and ensuring they are <em><strong>backed by scientific research</strong></em>. We believe that transparency is the key, and we want consumers to have all the <em><strong>right knowledge and information</strong></em> they need to make informed decisions about their health and fitness.”</p>"
+      }
+    },
+    "about_r3fejc": {
+      "type": "about",
+      "settings": {
+        "vision_image": "shopify://shop_images/Sargamgera.webp",
+        "image_position": "right",
+        "title": "SARGAM GERA",
+        "description": "<p>“Our journey began with the vision to create supplements that are not only effective but also truly reflect the passion we share for <em><strong>promoting health and wellness</strong></em>. We aimed at developing formulations that cater to the diverse needs of individuals seeking a healthier lifestyle.</p><p>When I made a career switch from being a corporate professional to a fitness enthusiast, I realized the importance of overall health. For me, <em><strong>it was never about supplements but about overall health</strong></em>. We identified a gap in the Indian market where supplements were available but the quality was being compromised. So, from the beginning, we focused on sourcing the <em><strong>highest quality ingredients</strong></em> from across the country. </p><p>We understand that trust is of paramount importance when it comes to choosing supplements. That is why we <em><strong>prioritize transparency and quality checks</strong></em> at every step. We provide <em><strong>detailed information about the ingredients</strong></em> used, so you can make an informed choice about your health.”</p>"
+      }
+    },
+    "1740691997c7d41694": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_CGpkQ7": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_CGpkQ7"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "slideshow_mt8dtH",
+    "rich-text",
+    "about_ypYfLx",
+    "custom_liquid_4Wexfm",
+    "about_KpXYXD",
+    "about_r3fejc",
+    "1740691997c7d41694"
+  ]
+}
