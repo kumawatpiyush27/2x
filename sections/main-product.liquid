@@ -89,6 +89,25 @@
             {%- case block.type -%}
               {%- when '@app' -%}
                 {% render block %}
+              {%- when 'launch_badge' -%}
+                {%- if block.settings.badge_text != blank -%}
+                  <div class="product-launch-badge-container" {{ block.shopify_attributes }} style="margin-top: {{ block.settings.margin_top }}px; margin-bottom: {{ block.settings.margin_bottom }}px;">
+                    <span class="product-launch-badge{% if block.settings.pulse_animation %} pulse-anim{% endif %}" style="--badge-bg: {{ block.settings.bg_color }}; --badge-text-color: {{ block.settings.text_color }}; --badge-size: {{ block.settings.font_size }}px; --badge-weight: {{ block.settings.font_weight }}; --badge-radius: {{ block.settings.border_radius }}px;">
+                      {%- if block.settings.show_icon and block.settings.icon_type != 'none' -%}
+                        <span class="product-launch-badge__icon">
+                          {%- case block.settings.icon_type -%}
+                            {%- when 'fire' -%}🔥
+                            {%- when 'sparkles' -%}✨
+                            {%- when 'tag' -%}🏷️
+                            {%- when 'star' -%}⭐
+                            {%- when 'bolt' -%}⚡
+                          {%- endcase -%}
+                        </span>
+                      {%- endif -%}
+                      <span class="product-launch-badge__text">{{ block.settings.badge_text }}</span>
+                    </span>
+                  </div>
+                {%- endif -%}
               {%- when 'text' -%}
                 <p
                   class="product__text inline-richtext{% if block.settings.text_style == 'uppercase' %} caption-with-letter-spacing{% elsif block.settings.text_style == 'subtitle' %} subtitle{% endif %}"
@@ -732,6 +751,138 @@
   "blocks": [
     {
       "type": "@app"
+    },
+    {
+      "type": "launch_badge",
+      "name": "Special Launch Badge",
+      "settings": [
+        {
+          "type": "text",
+          "id": "badge_text",
+          "label": "Badge Text",
+          "default": "SPECIAL LAUNCH PRICE"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_icon",
+          "label": "Show Icon",
+          "default": true
+        },
+        {
+          "type": "select",
+          "id": "icon_type",
+          "label": "Icon",
+          "options": [
+            {
+              "value": "fire",
+              "label": "🔥 Flame"
+            },
+            {
+              "value": "sparkles",
+              "label": "✨ Sparkles"
+            },
+            {
+              "value": "tag",
+              "label": "🏷️ Tag"
+            },
+            {
+              "value": "star",
+              "label": "⭐ Star"
+            },
+            {
+              "value": "bolt",
+              "label": "⚡ Lightning"
+            },
+            {
+              "value": "none",
+              "label": "None"
+            }
+          ],
+          "default": "fire"
+        },
+        {
+          "type": "color",
+          "id": "bg_color",
+          "label": "Background Color",
+          "default": "#E63946"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "Text Color",
+          "default": "#FFFFFF"
+        },
+        {
+          "type": "range",
+          "id": "font_size",
+          "min": 10,
+          "max": 24,
+          "step": 1,
+          "unit": "px",
+          "label": "Font Size",
+          "default": 13
+        },
+        {
+          "type": "select",
+          "id": "font_weight",
+          "label": "Font Weight",
+          "options": [
+            {
+              "value": "500",
+              "label": "Medium"
+            },
+            {
+              "value": "600",
+              "label": "Semi Bold"
+            },
+            {
+              "value": "700",
+              "label": "Bold"
+            },
+            {
+              "value": "800",
+              "label": "Extra Bold"
+            }
+          ],
+          "default": "700"
+        },
+        {
+          "type": "range",
+          "id": "border_radius",
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "unit": "px",
+          "label": "Border Radius",
+          "default": 6
+        },
+        {
+          "type": "range",
+          "id": "margin_top",
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "unit": "px",
+          "label": "Margin Top",
+          "default": 0
+        },
+        {
+          "type": "range",
+          "id": "margin_bottom",
+          "min": 0,
+          "max": 30,
+          "step": 1,
+          "unit": "px",
+          "label": "Margin Bottom",
+          "default": 10
+        },
+        {
+          "type": "checkbox",
+          "id": "pulse_animation",
+          "label": "Enable Pulse Animation",
+          "default": false
+        }
+      ]
     },
     {
       "type": "text",
