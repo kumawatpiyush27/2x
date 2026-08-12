@@ -276,11 +276,11 @@
     "banner_LxbbjH": {
       "type": "Banner",
       "settings": {
-        "banner_1": "shopify://shop_images/offer_01_2_3.webp",
+        "banner_1": "shopify://shop_images/offer_01_98f8ebf6-7f1b-4ad1-b03a-284ae2869460.webp",
         "banner_1_heading": "Muscle Building Combos",
         "banner_1_subheading": "Fuel Growth, Crush Goals",
         "banner_1_link": "shopify://products/powerhouse-high-performance-pre-workout-105g",
-        "banner_2": "shopify://shop_images/offer_02_2_e77748da-2d97-450f-b7b1-e3ab56ea313f.webp",
+        "banner_2": "shopify://shop_images/offer_02_3.webp",
         "banner_2_heading": "No Mid-workout Crashes, Just Explosive Energy",
         "banner_2_link": "shopify://collections/promagic"
       }
