@@ -273,7 +273,7 @@
       "scheme-1": {
         "settings": {
           "background": "#fffdf5",
-          "background_gradient": "linear-gradient(54deg, rgba(240, 171, 86, 1), rgba(255, 255, 255, 1) 53%, rgba(99, 255, 118, 1) 82%)",
+          "background_gradient": "linear-gradient(54deg, rgba(240, 171, 86, 0.35), rgba(255, 255, 255, 1) 53%, rgba(69, 183, 83, 0.47) 81%)",
           "text": "#2b2c2d",
           "button": "#b7aca2",
           "button_label": "#262626",
@@ -284,7 +284,7 @@
       "scheme-2": {
         "settings": {
           "background": "#fffdf5",
-          "background_gradient": "linear-gradient(54deg, rgba(240, 171, 86, 1), rgba(255, 255, 255, 1) 53%, rgba(99, 255, 118, 1) 82%)",
+          "background_gradient": "linear-gradient(54deg, rgba(240, 171, 86, 0.35), rgba(255, 255, 255, 1) 53%, rgba(69, 183, 83, 0.47) 81%)",
           "text": "#001128",
           "button": "#ffffff",
           "button_label": "#001128",
@@ -295,7 +295,7 @@
       "scheme-3": {
         "settings": {
           "background": "#fdfcfb",
-          "background_gradient": "linear-gradient(54deg, rgba(240, 171, 86, 1), rgba(255, 255, 255, 1) 53%, rgba(99, 255, 118, 1) 82%)",
+          "background_gradient": "linear-gradient(54deg, rgba(240, 171, 86, 0.35), rgba(255, 255, 255, 1) 53%, rgba(69, 183, 83, 0.47) 81%)",
           "text": "#262626",
           "button": "#fdfdfd",
           "button_label": "#262626",
@@ -306,7 +306,7 @@
       "scheme-4": {
         "settings": {
           "background": "#ece8da",
-          "background_gradient": "linear-gradient(54deg, rgba(240, 171, 86, 1), rgba(255, 255, 255, 1) 53%, rgba(99, 255, 118, 1) 82%)",
+          "background_gradient": "linear-gradient(54deg, rgba(240, 171, 86, 0.35), rgba(255, 255, 255, 1) 53%, rgba(69, 183, 83, 0.47) 81%)",
           "text": "#253230",
           "button": "#253230",
           "button_label": "#001128",
