@@ -1,1 +1,465 @@
-{"sections":{"slideshow_REbCLp":{"type":"slideshow","blocks":{"slide_9dLUP9":{"type":"slide","settings":{"desktop_image":"shopify:\/\/shop_images\/ProMagic_Desktop.webp","mobile_image":"shopify:\/\/shop_images\/ProMagic_Mobile.webp","link":"shopify:\/\/products\/promagic-1kg"}},"slide_pxkxVX":{"type":"slide","disabled":true,"settings":{"desktop_image":"shopify:\/\/shop_images\/Desktop_5_26792f1b-0363-48ab-9cc5-6a32f7d051e8.webp","mobile_image":"shopify:\/\/shop_images\/Mobile_4_266d1012-9ea5-4483-8ca8-ef11b230e586.webp","link":"shopify:\/\/collections\/all-shop"}},"slide_CVRkRY":{"type":"slide","disabled":true,"settings":{"desktop_image":"shopify:\/\/shop_images\/Desktop_16_f84c8789-6464-490a-b853-629b7ed3046f.webp","mobile_image":"shopify:\/\/shop_images\/Mobile_16_1d3a61e5-0405-40ac-be7e-56ea29d476ab.webp","link":"shopify:\/\/collections\/performance"}},"slide_PyH4Dz":{"type":"slide","disabled":true,"settings":{"desktop_image":"shopify:\/\/shop_images\/Website_Desktop.webp","mobile_image":"shopify:\/\/shop_images\/Website_Mobile.webp","link":"shopify:\/\/collections\/performance"}},"slide_PGJEnJ":{"type":"slide","disabled":true,"settings":{"desktop_image":"shopify:\/\/shop_images\/Desktop_8_68e374ab-9ad1-4afd-b9c4-9bfedbc8ee6f.webp","mobile_image":"shopify:\/\/shop_images\/Mobile_6_5fd7e879-bb23-4bef-8de3-0bc912d9880d.webp","link":"shopify:\/\/products\/isomagic-pineapple-2kg"}},"slide_Rk4m37":{"type":"slide","disabled":true,"settings":{"desktop_image":"shopify:\/\/shop_images\/blueberry_Desktop.webp","mobile_image":"shopify:\/\/shop_images\/blueberry_Mobile.webp","link":"shopify:\/\/products\/powerhouse-energy-supplement"}},"slide_QKmNTy":{"type":"slide","disabled":true,"settings":{"desktop_image":"shopify:\/\/shop_images\/Desktop_9_f0d8bb22-e76f-46c2-bf48-8467ef80b0e1.webp","mobile_image":"shopify:\/\/shop_images\/Mobile_7_f5a80a7b-9c13-41d4-893f-1594a9fb338a.webp","link":"shopify:\/\/collections\/muscle-building-supplements"}}},"block_order":["slide_9dLUP9","slide_pxkxVX","slide_CVRkRY","slide_PyH4Dz","slide_PGJEnJ","slide_Rk4m37","slide_QKmNTy"],"settings":{}},"custom_liquid_Ab6f8M":{"type":"custom-liquid","settings":{"custom_liquid":"<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Announcement Bar with Infinite Scroll<\/title>\n    <style>\n        .unique-announcement-bar-v1 {\n            width: 100%;\n            padding: 20px 0;\n            overflow: hidden;\n            position: relative;\n          \n            border-left: none;\n            border-right: none;\n           \n            justify-content: center;\n            align-items: center;\n        }\n\n        .helps-with-text {\n            text-align: center;\n            font-weight: 500;\n            color: #2e2f3c;\n            margin-bottom: 15px;\n            font-size: 16px;\n            width: 100%;\n            display: inline-flex;\n            justify-content: center;\n        }\n\n        .unique-announcement-wrapper-v1 {\n            display: flex;\n            white-space: nowrap;\n            animation: scroll-left 15s linear infinite;\n        }\n\n        .unique-announcement-text-v1 {\n            color: #2e2f3c;\n            font-size: 20px;\n            font-weight: bold;\n            margin-right: 25px;\n            letter-spacing: -0.5px;\n            display: inline-flex;\n            align-items: center;\n        }\n\n        \/* Icon Style *\/\n        .announcement-icon {\n            margin-right: 10px;\n            font-size: 20px; \/* Adjust icon size *\/\n        }\n\n        @keyframes scroll-left {\n            0% {\n                transform: translateX(0);\n            }\n            100% {\n                transform: translateX(-100%);\n            }\n        }\n\n        \/* Responsive adjustments *\/\n        @media (max-width: 768px) {\n            .unique-announcement-wrapper-v1 {\n                animation: scroll-left 12s linear infinite;\n            }\n            .unique-announcement-text-v1 {\n                font-size: 16px;\n            }\n            .helps-with-text {\n                font-size: 14px;\n            }\n        }\n    <\/style>\n<\/head>\n<body>\n    <div class=\"unique-announcement-bar-v1\">\n        <div class=\"unique-announcement-wrapper-v1\">\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚<\/span> Shipping Pan India\n            <\/div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳<\/span> COD Available\n            <\/div>\n            <!-- Repeated content for seamless scrolling -->\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚<\/span> Shipping Pan India\n            <\/div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳<\/span> COD Available\n            <\/div><div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚<\/span> Shipping Pan India\n            <\/div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳<\/span> COD Available\n            <\/div><div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚<\/span> Shipping Pan India\n            <\/div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳<\/span> COD Available\n            <\/div><div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚<\/span> Shipping Pan India\n            <\/div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳<\/span> COD Available\n            <\/div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚<\/span> Shipping Pan India\n            <\/div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳<\/span> COD Available\n            <\/div>\n        <\/div>\n    <\/div>\n<\/body>\n<\/html>","color_scheme":"","padding_top":0,"padding_bottom":0}},"rich_text_ihCQj8":{"type":"rich-text","blocks":{"heading_qN78Hj":{"type":"heading","settings":{"heading":"Shop by Category","heading_size":"h0"}}},"block_order":["heading_qN78Hj"],"custom_css":["@media only screen and (max-width: 768px) {h2 {font-size: 26px; text-align: center; }}"],"settings":{"desktop_content_position":"left","content_alignment":"left","color_scheme":"scheme-1","full_width":true,"padding_top":32,"padding_bottom":16}},"collection_list":{"type":"collection-list","custom_css":[],"settings":{"collections":["promagic","muscle-building-supplements","performance","weight-loss","bulk-up-supplements","immunity-supplements"]}},"rich_text_MWF9Ht":{"type":"rich-text","blocks":{"heading_3X68ka":{"type":"heading","disabled":true,"settings":{"heading":"Your Favorites, Featured Here","heading_size":"h0"}}},"block_order":["heading_3X68ka"],"custom_css":["div {display: none;}","@media only screen and (max-width: 600px) {div {display: block; } h1.rich-text__heading.rte.inline-richtext.h0 {margin-left: -12px; }}","@media only screen and (max-width: 768px) {h2 {font-size: 26px; text-align: center; }}"],"settings":{"desktop_content_position":"left","content_alignment":"left","color_scheme":"scheme-4","full_width":true,"padding_top":32,"padding_bottom":0}},"collection_with_slider_mWiAJp":{"type":"Collection-with-Slider","disabled":true,"custom_css":["h3 {font-size: 15px;}"],"settings":{"collection_list":["best-sellers","supplement-combos"]}},"featured_collection_kN89bP":{"type":"featured-collection","settings":{"title":"","heading_size":"h1","description":"<h1><br\/>Fan Favorite Bestsellers<\/h1>","show_description":false,"description_style":"body","collection":"best-sellers","products_to_show":4,"columns_desktop":4,"full_width":true,"show_view_all":false,"view_all_style":"solid","enable_desktop_slider":true,"color_scheme":"scheme-4","image_ratio":"adapt","image_shape":"default","show_secondary_image":true,"show_vendor":false,"show_rating":false,"quick_add":"standard","columns_mobile":"1","swipe_on_mobile":true,"padding_top":36,"padding_bottom":36}},"rich_text_TYJdVe":{"type":"rich-text","blocks":{"heading_CPUctp":{"type":"heading","settings":{"heading":"Customer’s Hub","heading_size":"h1"}}},"block_order":["heading_CPUctp"],"custom_css":["@media only screen and (max-width: 768px) {h2 {font-size: 26px; text-align: center; }}"],"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"","full_width":true,"padding_top":32,"padding_bottom":16}},"custom_liquid_3kYQgn":{"type":"custom-liquid","settings":{"custom_liquid":"<!-- Video Carousel with Click-to-Open Popup -->\n<!-- Video Carousel with Click-to-Open Popup -->\n<div class=\"video-carousel-container\">\n  <div class=\"video-carousel\">\n    <!-- IsoMagic Belgian Chocolate -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https:\/\/2xnutrition.com\/products\/powerhouse')\" autoplay muted loop>\n      <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/f58598e305aa4800879a3e4fe7e1b211.mp4\" type=\"video\/mp4\">\n    <\/video>\n    \n    <!-- PowerHouse -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https:\/\/2xnutrition.com\/products\/metaboost')\" autoplay muted loop>\n      <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/e22224900ad7453dae251b5e1fdbfef9.mp4\" type=\"video\/mp4\">\n    <\/video>\n    \n    <!-- RealGainz Belgian Chocolate -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https:\/\/2xnutrition.com\/products\/realgainz-belgian-chocolate-1kg')\" autoplay muted loop>\n      <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/354bb57c81634ab098bc0bc3cc6754d8.mp4\" type=\"video\/mp4\">\n    <\/video>\n    \n    <!-- PowerHouse -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https:\/\/2xnutrition.com\/products\/isomagic')\" autoplay muted loop>\n      <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/0b709f29af2b4b1c8c105baa6b521cb2.mp4\" type=\"video\/mp4\">\n    <\/video>\n    \n    <!-- IsoMagic Pineapple -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https:\/\/2xnutrition.com\/products\/isomagic')\" autoplay muted loop>\n      <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/5e19dd26654b465aa3874ff31dce11d4.mp4\" type=\"video\/mp4\">\n    <\/video>\n    \n    <!-- IsoMagic Belgian Chocolate -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https:\/\/2xnutrition.com\/products\/isomagic')\" autoplay muted loop>\n      <source src=\"https:\/\/cdn.shopify.com\/videos\/c\/o\/v\/1cdaef79b0a0431bbbab4a6344b15766.mp4\" type=\"video\/mp4\">\n    <\/video>\n  <\/div>\n<\/div>\n\n\n\n<!-- Popup Modal -->\n<div id=\"videoPopup\" class=\"video-popup1-modal\">\n  <div class=\"popup1-content\">\n    <span class=\"close-btn\" onclick=\"closePopup()\">&times;<\/span>\n    \n    <div class=\"popup1-inner\">\n      <!-- Left Side: Product Info -->\n      <div class=\"popup1-left\">\n        <div class=\"product-info\">\n          <!-- Product Image -->\n          <img id=\"popup1-product-image\" alt=\"Product Image\" class=\"product-image\" \/>\n          \n          <!-- Product Name -->\n          <p id=\"popup1-product-name\" class=\"product-name\"><\/p>\n          \n          <!-- Product Price -->\n          <p id=\"popup1-product-price\" class=\"product-price\"><\/p>\n          <p id=\"popup1-product-sale-price\" class=\"product-sale-price\"><\/p>\n         \n          <!-- Add to Cart Button -->\n          <button id=\"popup1-add-to-cart\" class=\"add-to-cart\" onclick=\"addToCart()\">Add to Cart<\/button>\n        <\/div>\n      <\/div>\n      \n      <!-- Right Side: Video Section (Equal Size to Product Info) -->\n      <div class=\"popup1-right\">\n        <video id=\"popup1-video\" controls autoplay>\n          <source id=\"popup1-video-source\" type=\"video\/mp4\">\n        <\/video>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>\n\n<style>\n  .video-carousel-container {\n  position: relative;\n  width: 100%;\n  overflow: hidden;\n}\n\n.product-flavor {\n  text-align: left;\n  margin-left: 10px;\n  font-size: 14px;\n  color: #333;\n  margin-bottom: 10px;\n}\n\n.product-sale-price {\n  font-size: 16px;\n  color: red;\n  font-weight: bold;\n  margin-top: 10px;\n}\n\n\/* Flex container for the carousel *\/\n.video-carousel {\n  display: flex;\n  gap: 10px;\n  transition: transform 0.5s ease;\n  overflow-x: auto;\n  white-space: nowrap;\n  padding: 10px;\n}\n\nvideo.carousel-video {\n  border-radius: 10px;\n}\n\n\/* Individual video styling *\/\n.carousel-video {\n  width: calc(95% \/ 6);\n  max-width: 300px;\n  height: auto;\n  cursor: pointer;\n  object-fit: cover;\n}\n\n.video-popup1-modal {\n  display: none;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  z-index: 1000;\n}\n\n.video-popup1-modal {\n  display: none;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  background-color: rgba(0, 0, 0, 0.8);\n  z-index: 1000;\n  overflow: auto;\n  justify-content: center;\n  align-items: center;\n}\n\n.popup1-content {\n  position: relative;\n  display: flex;\n  width: 40vw;\n  height: 40vw;\n  max-width: 450px;\n  max-height: 400px;\n  border-radius: 4px;\n  overflow: hidden;\n}\n\n.rte div+div,\n.rte p+p .rte div+div,\n.rte p+p {\n  margin-top: 0;\n}\n\n.product-name,\n.product-price {\n  text-align: left;\n  margin-left: 10px;\n}\n\n.popup1-inner {\n  display: flex;\n  width: 100%;\n  height: 100%;\n}\n\n\/* Left Side: Product Info *\/\n.popup1-left {\n  flex: 1;\n  padding: 10px;\n  overflow-y: auto;\n  background-color: white;\n  text-align: center;\n  display: flex;\n  flex-direction: column;\n}\n\n.add-to-cart {\n  width: 100%;\n  background-color: black;\n  color: #fff;\n  margin-top: 15px;\n  border: none;\n  padding: 8px 16px;\n  cursor: pointer;\n  border-radius: 5px;\n  position: sticky;\n  bottom: 10px;\n  z-index: 10;\n}\n\n.add-to-cart:hover {\n  background-color: #0056b3;\n}\n\n.product-image {\n  width: 200px;\n  height: 200px;\n  object-fit: cover;\n}\n\n.product-name {\n  font-size: 16px;\n  font-weight: bold;\n  margin-bottom: 5px;\n}\n\n.product-price {\n  font-size: 14px;\n  color: #333;\n  margin-bottom: 10px;\n}\n\n.product-sale-price {\n  display: none;\n}\n\n\/* Right Side: Video (Reels Style) *\/\n.popup1-right {\n  flex: 1;\n  background-color: #000;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n\n.popup1-right video {\n  max-width: 100%;\n  height: auto;\n  object-fit: contain;\n}\n\n\/* Close Button *\/\n.close-btn {\n  position: absolute;\n  right: 10px;\n  font-size: 30px;\n  color: #fff;\n  cursor: pointer;\n}\n\n@media (max-width: 768px) {\n  .carousel-video {\n    width: 48%;\n  }\n\n  .video-carousel {\n    overflow-x: auto;\n    display: flex;\n    gap: 10px;\n    scroll-snap-type: x mandatory;\n  }\n\n  .carousel-video {\n    scroll-snap-align: center;\n  }\n}\n\n@media (max-width: 480px) {\n  .carousel-video {\n    width: 100%;\n  }\n\n  .video-popup1-modal {\n    display: none;\n  }\n\n  @media (max-width: 768px) {\n    .carousel-video {\n      width: 48%;\n      margin-right: 10px;\n    }\n\n   \n  }\n}\n\n\n<\/style>\n\n\n<style>\n  .custom-popup-overlay1 {\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    display: none;\n    justify-content: center; \/* Ensures horizontal centering *\/\n    align-items: center; \/* Ensures vertical centering *\/\n    z-index: 10000;\n    background-color: rgba(0, 0, 0, 0.7); \/* Dim background *\/\n    padding: 10px;\n  }\n\n  .custom-popup-content1 {\n    background: #fff;\n    border-radius: 10px;\n    text-align: center;\n    position: relative;\n    max-width: 500px;\n    max-height: 500px;\n    width: 100%;\n    box-sizing: border-box;\n    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); \/* Added shadow for better visibility *\/\n  }\n\n  .custom-popup-content1 img {\n    max-width: 100%;\n    height: auto;\n    object-fit: contain;\n    cursor: pointer;\n  }\n\n  .custom-close-popup1 {\n    position: absolute;\n    top: 10px;\n    right: 10px;\n    font-size: 24px;\n    cursor: pointer;\n    color: #000;\n  }\n\n  @media (max-width: 767px) {\n    .custom-popup-content1 {\n      width: 90%; \/* Ensure popup fits mobile screens *\/\n      max-width: none;\n    }\n\n    .custom-close-popup1 {\n      top: 5px; \/* Reduce padding for mobile close button *\/\n      right: 10px;\n    }\n  }\n<\/style>\n<style>\n  .video-carousel-container {\n  position: relative;\n  width: 100%;\n  overflow: hidden;\n}\n\n.product-flavor {\n  text-align: left;\n  margin-left: 10px;\n  font-size: 14px;\n  color: #333;\n  margin-bottom: 10px;\n}\n\n.product-sale-price {\n  font-size: 16px;\n  color: red;\n  font-weight: bold;\n  margin-top: 10px;\n}\n\n\/* Flex container for the carousel *\/\n.video-carousel {\n  display: flex;\n  gap: 10px;\n  transition: transform 0.5s ease;\n  overflow-x: auto;\n  white-space: nowrap;\n  padding: 10px;\n}\n\nvideo.carousel-video {\n  border-radius: 10px;\n}\n\n\/* Individual video styling *\/\n.carousel-video {\n  width: calc(95% \/ 6);\n  max-width: 300px;\n  height: auto;\n  cursor: pointer;\n  object-fit: cover;\n}\n\n.video-popup1-modal {\n  display: none;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  z-index: 1000;\n}\n\n.video-popup1-modal {\n  display: none;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  background-color: rgba(0, 0, 0, 0.8);\n  z-index: 1000;\n  overflow: auto;\n  justify-content: center;\n  align-items: center;\n}\n\n.popup1-content {\n  position: relative;\n  display: flex;\n  width: 40vw;\n  height: 40vw;\n  max-width: 450px;\n  max-height: 400px;\n  border-radius: 4px;\n  overflow: hidden;\n}\n\n\n\n.product-name,\n.product-price {\n  text-align: left;\n  margin-left: 10px;\n}\n\n.popup1-inner {\n  display: flex;\n  width: 100%;\n  height: 100%;\n}\n\n\/* Left Side: Product Info *\/\n.popup1-left {\n  flex: 1;\n  padding: 10px;\n  overflow-y: auto;\n  background-color: white;\n  text-align: center;\n  display: flex;\n  flex-direction: column;\n}\n\n.add-to-cart {\n  width: 100%;\n  background-color: black;\n  color: #fff;\n  margin-top: 15px;\n  border: none;\n  padding: 8px 16px;\n  cursor: pointer;\n  border-radius: 5px;\n  position: sticky;\n  bottom: 10px;\n  z-index: 10;\n}\n\n.add-to-cart:hover {\n  background-color: #0056b3;\n}\n\n.product-image {\n  width: 200px;\n  height: 200px;\n  object-fit: cover;\n}\n\n.product-name {\n  font-size: 16px;\n  font-weight: bold;\n  margin-bottom: 5px;\n}\n\n.product-price {\n  font-size: 14px;\n  color: #333;\n  margin-bottom: 10px;\n}\n\n.product-sale-price {\n  display: none;\n}\n\n\/* Right Side: Video (Reels Style) *\/\n.popup1-right {\n  flex: 1;\n  background-color: #000;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n\n.popup1-right video {\n  max-width: 100%;\n  height: auto;\n  object-fit: contain;\n}\n\n\/* Close Button *\/\n.close-btn {\n  position: absolute;\n  right: 10px;\n  font-size: 30px;\n  color: #fff;\n  cursor: pointer;\n}\n\n@media (max-width: 768px) {\n  .carousel-video {\n    width: 48%;\n  }\n.popup1-content {\n   \n    width: 500px;\n    height: 500px;\n}\n  .video-carousel {\n    overflow-x: auto;\n    display: flex;\n    gap: 10px;\n    scroll-snap-type: x mandatory;\n  }\n\n  .carousel-video {\n    scroll-snap-align: center;\n  }\n}\n\n@media (max-width: 480px) {\n  .carousel-video {\n    width: 100%;\n  }\n\n  .video-popup1-modal {\n    display: none;\n  }\n\n  @media (max-width: 768px) {\n    .carousel-video {\n      width: 48%;\n      margin-right: 10px;\n    }\n\n\n\n   \n  }\n}\n\n\n<\/style>\n<script>\n  document.addEventListener('DOMContentLoaded', function() {\n    setTimeout(function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'flex'; \/\/ Flex ensures centering via justify-content and align-items\n    }, 5000); \/\/ 5 seconds delay\n\n    document.querySelector('.custom-close-popup').addEventListener('click', function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'none';\n    });\n  });\n<\/script>\n<script>\n function openPopup(videoElement, productUrl) {\n    const videoPopup = document.getElementById('videoPopup');\n    const videoSource = document.getElementById('popup1-video-source');\n    const videoUrl = videoElement.querySelector('source').src; \/\/ Get video URL\n    videoSource.src = videoUrl;\n    document.getElementById('popup1-video').load(); \/\/ Reload the video\n\n    \/\/ Get product info\n    const productInfo = getProductInfo(productUrl);\n    if (productInfo) {\n        document.getElementById('popup1-product-image').src = productInfo.image;\n        document.getElementById('popup1-product-name').textContent = productInfo.name;\n        document.getElementById('popup1-product-price').textContent = productInfo.price;\n        document.getElementById('popup1-product-sale-price').textContent = productInfo.salePrice;\n\n        \/\/ Update add-to-cart button with correct product URL\n        document.getElementById('popup1-add-to-cart').setAttribute('data-url', productInfo.url);\n    }\n\n    videoPopup.style.display = \"flex\";\n}\n\n\/\/ **Updated getProductInfo() with six products**\nfunction getProductInfo(productUrl) {\n    const products = [\n        {\n    url: 'https:\/\/2xnutrition.com\/products\/realgainz-belgian-chocolate-1kg',\n    name: 'RealGainz Belgian Chocolate (1KG)',\n    price: 'Rs. 1,869.00',\n    salePrice: '$24.99',\n    flavor: 'Belgian Chocolate',\n    image: 'https:\/\/2xnutrition.com\/cdn\/shop\/files\/01_096b5b68-89e2-4848-a0c4-97db97b8c768.jpg'\n  },\n  {\n    url: 'https:\/\/2xnutrition.com\/products\/isomagic',\n    name: 'IsoMagic Belgian Chocolate',\n    price: 'Rs. 3,824.00',\n    salePrice: '$29.99',\n    flavor: 'Belgian Chocolate',\n    image: 'https:\/\/2xnutrition.com\/cdn\/shop\/files\/01_4f540562-d61c-4305-8910-3c2c82951b7f.jpg'\n  },\n  {\n    url: 'https:\/\/2xnutrition.com\/products\/powerhouse',\n    name: 'PowerHouse',\n    price: 'Rs. 2,804.00',\n    salePrice: '$34.99',\n    flavor: 'N\/A',\n    image: 'https:\/\/2xnutrition.com\/cdn\/shop\/files\/01_bfdaa2da-0c49-40a8-b169-656d903fa1dd.jpg'\n  },\n  {\n    url: 'https:\/\/2xnutrition.com\/products\/isomagic-1kg',\n    name: 'IsoMagic Pineapple',\n    price: 'Rs. 3,824.00',\n    salePrice: '$27.99',\n    flavor: 'Pineapple',\n    image: 'https:\/\/2xnutrition.com\/cdn\/shop\/files\/01_2589c196-6746-4ff8-b048-610cc93689f1.jpg'\n  },\n  {\n    url: 'https:\/\/2xnutrition.com\/products\/metaboost',\n    name: 'MetaBoost',\n    price: 'Rs. 1,519.20',\n    salePrice: '$34.99',\n    flavor: 'N\/A',\n    image: 'https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/01.jpg?v=1732859045'\n  },\n  {\n    url: 'https:\/\/2xnutrition.com\/products\/isomagic',\n    name: 'IsoMagic Belgian Chocolate',\n    price: 'Rs. 3,824.00',\n    salePrice: '$29.99',\n    flavor: 'Belgian Chocolate',\n    image: 'https:\/\/2xnutrition.com\/cdn\/shop\/files\/01_4f540562-d61c-4305-8910-3c2c82951b7f.jpg'\n  }\n    ];\n    return products.find(product => product.url === productUrl);\n}\n\n\/\/ Close popup\nfunction closePopup() {\n    document.getElementById('videoPopup').style.display = \"none\";\n}\n\n\/\/ Close when clicking outside\nwindow.onclick = function(event) {\n    const videoPopup = document.getElementById('videoPopup');\n    if (event.target === videoPopup) {\n        closePopup();\n    }\n}\n\n\/\/ Add to cart redirects to correct product page\nfunction addToCart() {\n    const button = document.getElementById('popup1-add-to-cart');\n    const productUrl = button.getAttribute('data-url'); \/\/ Get the stored URL\n    if (productUrl) {\n        window.location.href = productUrl; \/\/ Redirect to the product page\n    }\n}\n\n\/\/ Ensure inline video playback\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n    document.querySelectorAll(\"video\").forEach(video => {\n        video.setAttribute(\"playsinline\", \"true\");\n        video.setAttribute(\"webkit-playsinline\", \"true\");\n    });\n});\n\nfunction closePopup() {\n    var popup = document.getElementById(\"videoPopup\");\n    var video = document.getElementById(\"popup1-video\");\n\n    \/\/ Hide the popup\n    popup.style.display = \"none\";\n\n    \/\/ Stop the video and reset its playback position\n    video.pause();\n    video.currentTime = 0;\n}\n\n<\/script>","color_scheme":"","padding_top":0,"padding_bottom":52}},"featured_collection_LERRre":{"type":"featured-collection","custom_css":["@media only screen and (max-width: 600px) {.slider--tablet.grid--peek.grid--1-col-tablet-down .grid__item {width: calc(100% - var(--grid-mobile-horizontal-spacing) - 12rem);}"],"settings":{"title":"Champion's Combos","heading_size":"h1","description":"","show_description":false,"description_style":"body","collection":"supplement-combos","products_to_show":4,"columns_desktop":4,"full_width":true,"show_view_all":false,"view_all_style":"solid","enable_desktop_slider":true,"color_scheme":"scheme-4","image_ratio":"adapt","image_shape":"default","show_secondary_image":true,"show_vendor":false,"show_rating":false,"quick_add":"standard","columns_mobile":"1","swipe_on_mobile":true,"padding_top":36,"padding_bottom":36}},"banner_LxbbjH":{"type":"Banner","settings":{"banner_1":"shopify:\/\/shop_images\/offer_01_2_3.webp","banner_1_heading":"Muscle Building Combos","banner_1_subheading":"Fuel Growth, Crush Goals","banner_1_link":"shopify:\/\/products\/powerhouse-high-performance-pre-workout-105g","banner_2":"shopify:\/\/shop_images\/offer_02_2_e77748da-2d97-450f-b7b1-e3ab56ea313f.webp","banner_2_heading":"No Mid-workout Crashes, Just Explosive Energy","banner_2_link":"shopify:\/\/collections\/promagic"}},"custom_liquid_Hgkhcn":{"type":"custom-liquid","settings":{"custom_liquid":"<div class=\"features-section\">\n  <h2 class=\"features-title\">Why Choose 2X Nutrition<\/h2>\n  <div class=\"features-container\">\n    <div class=\"features-grid1\">\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Premium_Quality_Health_Supplements.webp?v=1737185326\" alt=\"Premium Quality Health Supplements\">\n        <\/div>\n        <h3>PREMIUM QUALITY HEALTH SUPPLEMENTS<\/h3>\n        <p>Perfect ratio of every ingredient in all the products to ensure maximum benefits.<\/p>\n      <\/div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Macronutrients_Micronutrients.webp?v=1737185326\" alt=\"Macronutrients & Micronutrients\">\n        <\/div>\n        <h3>MACRONUTRIENTS + MICRONUTRIENTS<\/h3>\n        <p>We not only focus on fulfilling macronutrient requirements but micronutrient as well.<\/p>\n      <\/div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Our_Supplements_Constituents.webp?v=1737185326\" alt=\"Our Supplements Constituents\">\n        <\/div>\n        <h3>OUR SUPPLEMENTS' CONSTITUENTS<\/h3>\n        <p>2X Nutrition is crafted from carefully chosen, premium ingredients and expert guidance.<\/p>\n      <\/div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Transparent_Trustworthy.webp?v=1737185326\" alt=\"Transparent & Trustworthy\">\n        <\/div>\n        <h3>TRANSPARENT & TRUSTWORTHY<\/h3>\n        <p>Test Certificates from FSSAI-Approved labs to evidence our Claims on Nutritional Profiling.<\/p>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>\n\n<style>\n  .features-section {\n    background: #fdf8ea;\n    padding: 50px 20px;\n    text-align: center;\n  }\n\n  .features-title {\n    font-size: 28px;\n    font-weight: bold;\n    color: #222;\n    text-align: center;\n    margin-bottom: 20px;\n  }\n\n  .features-container {\n    max-width: 1200px;\n    margin: auto;\n  }\n\n  \/* 4-column layout for desktop *\/\n  .features-grid1 {\n    display: grid;\n    grid-template-columns: repeat(4, minmax(250px, 1fr));\n    gap: 20px;\n    max-width: 1200px;\n    margin: auto;\n  }\n\n  .feature-item {\n    background: #faf3e1;\n    padding: 20px;\n    border-radius: 12px;\n    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\n    text-align: center;\n    transition: transform 0.3s ease-in-out;\n  }\n\n  .feature-item:hover {\n    transform: translateY(-5px);\n  }\n\n  .feature-icon {\n    background: #ffd700;\n    width: 80px;\n    height: 80px;\n    border-radius: 50%;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    margin: 0 auto 15px;\n  }\n\n  .feature-icon img {\n    width: 40px;\n    height: 40px;\n  }\n\n  .feature-item h3 {\n    font-size: 18px;\n    font-weight: bold;\n    color: #222;\n    margin-bottom: 8px;\n  }\n\n  .feature-item p {\n    font-size: 14px;\n    color: #444;\n  }\n\n  \/* Tablet View (2 Columns) *\/\n  @media (max-width: 992px) {\n    .features-grid1 {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      gap: 15px;\n    }\n  }\n\n  \/* Mobile View (1 Column) *\/\n  @media (max-width: 600px) {\n    .features-grid1 {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      gap: 15px;\n    }\n  }\n<\/style>","color_scheme":"","padding_top":0,"padding_bottom":0}},"rich_text_QRYmhB":{"type":"rich-text","blocks":{"heading_wQ7URB":{"type":"heading","settings":{"heading":"Welcome to 2X Nutrition","heading_size":"h1"}},"text_zbgyeU":{"type":"text","settings":{"text":"<p>At 2X Nutrition, we are committed to helping you reach your full potential. Our premium supplements are designed with quality ingredients to enhance your performance, support your health, and fuel your fitness journey. Start your transformation today!<\/p>"}},"button_KUVGEL":{"type":"button","settings":{"button_label":"","button_link":"","button_style_secondary":false,"button_label_2":"Learn More About 2X","button_link_2":"shopify:\/\/pages\/about-us","button_style_secondary_2":true}}},"block_order":["heading_wQ7URB","text_zbgyeU","button_KUVGEL"],"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"scheme-2","full_width":true,"padding_top":36,"padding_bottom":24}},"custom_liquid_dmUe8G":{"type":"custom-liquid","settings":{"custom_liquid":"<div class=\"scrolling-text-container\">\n  <div class=\"scrolling-text-section\">\n    <div class=\"scrolling-text-wrapper\">\n      <span>⭐ Follow Us on Instagram ⭐ Follow Us on Instagram ⭐ Follow Us on Instagram ⭐ Follow Us on Instagram ⭐<\/span>\n    <\/div>\n  <\/div>\n<\/div>\n\n<style>\n  \n\n  .scrolling-text-container {\n    width: 100vw;\n    overflow: hidden;\n    position: relative;\n  }\n\n  .scrolling-text-section {\n    position: relative;\n    left: -10vw;\n    width: 120vw;\n    background: #e2be69;\n    transform: rotate(-6deg);\n    transform-origin: center;\n    margin:90px 0px; \/*\n    padding: 0px 0px; \/* Remove all padding *\/\n    margin-bottom: 150px; \/* Optional, for spacing below *\/\n  }\n\n  .scrolling-text-wrapper {\n    display: flex;\n    white-space: nowrap;\n    animation: scrollText 30s linear infinite;\n    width: max-content;\n    padding: 20px 0; \/* Add some vertical padding if you want spacing inside the stripe *\/\n  }\n\n  .scrolling-text-wrapper span {\n    font-family: 'Poppins', sans-serif;\n    font-weight: 600;\n    font-size: 32px;\n    color: transparent;\n    -webkit-text-stroke: 1px black;\n    text-transform: uppercase;\n    text-shadow: none;\n    padding-right: 50px;\n  }\n\n  @keyframes scrollText {\n    from {\n      transform: translateX(0%);\n    }\n    to {\n      transform: translateX(-50%);\n    }\n  }\n\n\/* ✅ MOBILE FIX *\/\n  @media (max-width: 767px) {\n    .scrolling-text-section {\n      width: 130vw;   \/* Give extra width for the rotated effect *\/\n      left: -15vw;    \/* Shift it to center visually *\/|\n\n    }\n\n    .scrolling-text-wrapper span {\n      font-size: 5vw; \/* Responsive text size *\/\n      padding-right: 5vw;\n    }\n  .scrolling-text-container {\n    width: AUTO;\n MARGIN:-60PX 0PX;\n  }\n\n  }\n\n\n<\/style>","color_scheme":"","padding_top":0,"padding_bottom":0}},"rich_text_4KByBx":{"type":"rich-text","blocks":{"heading_iiL4xe":{"type":"heading","settings":{"heading":"INS","heading_size":"h1"}}},"block_order":["heading_iiL4xe"],"disabled":true,"settings":{"desktop_content_position":"center","content_alignment":"center","color_scheme":"","full_width":false,"padding_top":40,"padding_bottom":52}},"1740477107f5b4988c":{"type":"apps","blocks":{"instafeed_app_block_9kyTUh":{"type":"shopify:\/\/apps\/instafeed\/blocks\/app-block\/c447db20-095d-4a10-9725-b5977662c9d5","settings":{"title":"","title_color":"","title_size_v2":0,"alignment":"center","instafeed_margin_top":0,"instafeed_margin_bottom":0,"instafeed_margin_sides":0,"show_instagram_link":false,"link_alignment":"left","link_color":"#000000","background_color":"","feed_id":"","html_area":""}}},"block_order":["instafeed_app_block_9kyTUh"],"settings":{"include_margins":true}},"custom_liquid_3pJM8c":{"type":"custom-liquid","settings":{"custom_liquid":"<div class=\"features-section\">\n  <div class=\"features-container\">\n    <div class=\"features-grid\">\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/shipping.webp?v=1735117024\" alt=\"Shipping\">\n        <\/div>\n        <h3>SHIPPING PAN INDIA<\/h3>\n        <p>We serve all across the country<\/p>\n      <\/div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Customer.webp?v=1735117024\" alt=\"Support\">\n        <\/div>\n        <h3>EXCELLENT CUSTOMER SUPPORT<\/h3>\n        <p>Easy access to perfect support<\/p>\n      <\/div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https:\/\/2xnutrition.com\/cdn\/shop\/files\/secure_pay.webp?v=1735117024&width=160\" alt=\"Secure Payment\">\n        <\/div>\n        <h3>100% SECURE PAYMENT<\/h3>\n        <p>We ensure safe & secure payment<\/p>\n      <\/div>\n    <\/div>\n  <\/div>\n<\/div>\n\n<style>\n  .features-section {\n   \n    padding: 50px 20px;\n    text-align: center;\n  }\n  \n  .features-container {\n    max-width: 1200px;\n    margin: auto;\n  }\n\n  .features-grid {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 30px;\n  }\n\n  .feature-item {\n   \n    padding: 20px;\n    border-radius: 10px;\n    text-align: center;\n  }\n\n  .feature-icon img {\n    width: 60px;\n    height: 60px;\n    \n  }\n\n  .feature-item h3 {\n    font-size: 18px;\n    font-weight: bold;\n    color: #000;\n  }\n\n  .feature-item p {\n    font-size: 14px;\n    color: #444;\n  }\n\n  \/* Mobile Slider *\/\n  @media (max-width: 768px) {\n    .features-grid {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      gap: 15px;\n     \n    }\n\n    .feature-item {\n      flex: 0 0 80%;\n      scroll-snap-align: center;\n    }\n.feature-item h3 {\n    font-size: 12px;\n  \n    }\n  }\n<\/style>","color_scheme":"","padding_top":0,"padding_bottom":0}},"custom_liquid_Rtqrwe":{"type":"custom-liquid","disabled":true,"settings":{"custom_liquid":"{% comment %}\n  Custom Liquid Section: Homepage Popup with Image and Redirect\n{% endcomment %}\n\n<div id=\"homepage-popup\" class=\"custom-popup-overlay\">\n  <div class=\"custom-popup-content\">\n    <span class=\"custom-close-popup\">&times;<\/span>\n    <a href=\"https:\/\/2xnutrition.com\/collections\/all-shop\" target=\"_blank\">\n      <img src=\"https:\/\/cdn.shopify.com\/s\/files\/1\/0697\/0408\/9657\/files\/Desktop_Mobile_4.webp?v=1741406671\" alt=\"Popup Image\" \/>\n    <\/a>\n  <\/div>\n<\/div>\n\n<style>\n  .custom-popup-overlay {\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    display: none;\n    justify-content: center; \/* Ensures horizontal centering *\/\n    align-items: center; \/* Ensures vertical centering *\/\n    z-index: 10000;\n    background-color: rgba(0, 0, 0, 0.7); \/* Dim background *\/\n    padding: 10px;\n  }\n\n  .custom-popup-content {\n    background: #fff;\n    border-radius: 10px;\n    text-align: center;\n    position: relative;\n    max-width: 500px;\n    max-height: 500px;\n    width: 100%;\n    box-sizing: border-box;\n    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); \/* Added shadow for better visibility *\/\n  }\n\n  .custom-popup-content img {\n    max-width: 100%;\n    height: auto;\n    object-fit: contain;\n    cursor: pointer;\n  }\n\n  .custom-close-popup {\n    position: absolute;\n    top: 10px;\n    right: 10px;\n    font-size: 24px;\n    cursor: pointer;\n    color: #000;\n  }\n\n  @media (max-width: 767px) {\n    .custom-popup-content {\n      width: 90%; \/* Ensure popup fits mobile screens *\/\n      max-width: none;\n    }\n\n    .custom-close-popup {\n      top: 5px; \/* Reduce padding for mobile close button *\/\n      right: 10px;\n    }\n  }\n<\/style>\n\n<script>\n  document.addEventListener('DOMContentLoaded', function() {\n    setTimeout(function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'flex'; \/\/ Flex ensures centering via justify-content and align-items\n    }, 5000); \/\/ 5 seconds delay\n\n    document.querySelector('.custom-close-popup').addEventListener('click', function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'none';\n    });\n  });\n<\/script>\n\n\n<script>\n  document.addEventListener('DOMContentLoaded', function() {\n    setTimeout(function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'flex'; \/\/ Flex ensures centering via justify-content and align-items\n    }, 5000); \/\/ 5 seconds delay\n\n    \/\/ Close the popup when the close button is clicked\n    document.querySelector('.custom-close-popup').addEventListener('click', function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'none';\n    });\n\n    \/\/ Close the popup when clicking outside of the content area\n    document.addEventListener('click', function(event) {\n      var popup = document.getElementById('homepage-popup');\n      var popupContent = document.querySelector('.custom-popup-content');\n      if (!popupContent.contains(event.target)) { \/\/ Click outside of the popup content\n        popup.style.display = 'none';\n      }\n    });\n  });\n<\/script>","color_scheme":"","padding_top":0,"padding_bottom":0}},"jackpot_popup_G3qz8h":{"type":"jackpot-popup","disabled":true,"name":"🎰 Jackpot Slot Popup","settings":{"enable_popup":true,"popup_delay":5,"cookie_expiry":24,"brand_color":"#f3c623","bg_color":"#0d0d0f","text_color":"#ffffff","accent_color":"#25d366","headline":"Spin the Jackpot!","subheadline":"Match all the 3 boxes to unlock EXTRA Discount!.","phone_placeholder":"Enter 10-digit mobile number","button_text":"TRY YOUR LUCK","sender_id":"678f94999ae41a0d7d5e773e","api_endpoint":"https:\/\/app.thebotmode.com\/api\/shopify\/spinDiscount","reward_1_weight":55,"reward_2_weight":10,"reward_3_weight":15,"reward_4_weight":5,"losing_weight":10}}},"order":["slideshow_REbCLp","custom_liquid_Ab6f8M","rich_text_ihCQj8","collection_list","rich_text_MWF9Ht","collection_with_slider_mWiAJp","featured_collection_kN89bP","rich_text_TYJdVe","custom_liquid_3kYQgn","featured_collection_LERRre","banner_LxbbjH","custom_liquid_Hgkhcn","rich_text_QRYmhB","custom_liquid_dmUe8G","rich_text_4KByBx","1740477107f5b4988c","custom_liquid_3pJM8c","custom_liquid_Rtqrwe","jackpot_popup_G3qz8h"]}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_REbCLp": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_9dLUP9": {
+          "type": "slide",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Main_Desktop_1.webp",
+            "mobile_image": "shopify://shop_images/ProMagic_Mobile.webp",
+            "link": "shopify://products/promagic-1kg"
+          }
+        },
+        "slide_pxkxVX": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop_5_26792f1b-0363-48ab-9cc5-6a32f7d051e8.webp",
+            "mobile_image": "shopify://shop_images/Mobile_4_266d1012-9ea5-4483-8ca8-ef11b230e586.webp",
+            "link": "shopify://collections/all-shop"
+          }
+        },
+        "slide_CVRkRY": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop_16_f84c8789-6464-490a-b853-629b7ed3046f.webp",
+            "mobile_image": "shopify://shop_images/Mobile_16_1d3a61e5-0405-40ac-be7e-56ea29d476ab.webp",
+            "link": "shopify://collections/performance"
+          }
+        },
+        "slide_PyH4Dz": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "desktop_image": "shopify://shop_images/Website_Desktop.webp",
+            "mobile_image": "shopify://shop_images/Website_Mobile.webp",
+            "link": "shopify://collections/performance"
+          }
+        },
+        "slide_PGJEnJ": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop_8_68e374ab-9ad1-4afd-b9c4-9bfedbc8ee6f.webp",
+            "mobile_image": "shopify://shop_images/Mobile_6_5fd7e879-bb23-4bef-8de3-0bc912d9880d.webp",
+            "link": "shopify://products/isomagic-pineapple-2kg"
+          }
+        },
+        "slide_Rk4m37": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "desktop_image": "shopify://shop_images/blueberry_Desktop.webp",
+            "mobile_image": "shopify://shop_images/blueberry_Mobile.webp",
+            "link": "shopify://products/powerhouse-energy-supplement"
+          }
+        },
+        "slide_QKmNTy": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "desktop_image": "shopify://shop_images/Desktop_9_f0d8bb22-e76f-46c2-bf48-8467ef80b0e1.webp",
+            "mobile_image": "shopify://shop_images/Mobile_7_f5a80a7b-9c13-41d4-893f-1594a9fb338a.webp",
+            "link": "shopify://collections/muscle-building-supplements"
+          }
+        }
+      },
+      "block_order": [
+        "slide_9dLUP9",
+        "slide_pxkxVX",
+        "slide_CVRkRY",
+        "slide_PyH4Dz",
+        "slide_PGJEnJ",
+        "slide_Rk4m37",
+        "slide_QKmNTy"
+      ],
+      "settings": {}
+    },
+    "custom_liquid_Ab6f8M": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Announcement Bar with Infinite Scroll</title>\n    <style>\n        .unique-announcement-bar-v1 {\n            width: 100%;\n            padding: 20px 0;\n            overflow: hidden;\n            position: relative;\n          \n            border-left: none;\n            border-right: none;\n           \n            justify-content: center;\n            align-items: center;\n        }\n\n        .helps-with-text {\n            text-align: center;\n            font-weight: 500;\n            color: #2e2f3c;\n            margin-bottom: 15px;\n            font-size: 16px;\n            width: 100%;\n            display: inline-flex;\n            justify-content: center;\n        }\n\n        .unique-announcement-wrapper-v1 {\n            display: flex;\n            white-space: nowrap;\n            animation: scroll-left 15s linear infinite;\n        }\n\n        .unique-announcement-text-v1 {\n            color: #2e2f3c;\n            font-size: 20px;\n            font-weight: bold;\n            margin-right: 25px;\n            letter-spacing: -0.5px;\n            display: inline-flex;\n            align-items: center;\n        }\n\n        /* Icon Style */\n        .announcement-icon {\n            margin-right: 10px;\n            font-size: 20px; /* Adjust icon size */\n        }\n\n        @keyframes scroll-left {\n            0% {\n                transform: translateX(0);\n            }\n            100% {\n                transform: translateX(-100%);\n            }\n        }\n\n        /* Responsive adjustments */\n        @media (max-width: 768px) {\n            .unique-announcement-wrapper-v1 {\n                animation: scroll-left 12s linear infinite;\n            }\n            .unique-announcement-text-v1 {\n                font-size: 16px;\n            }\n            .helps-with-text {\n                font-size: 14px;\n            }\n        }\n    </style>\n</head>\n<body>\n    <div class=\"unique-announcement-bar-v1\">\n        <div class=\"unique-announcement-wrapper-v1\">\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚</span> Shipping Pan India\n            </div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳</span> COD Available\n            </div>\n            <!-- Repeated content for seamless scrolling -->\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚</span> Shipping Pan India\n            </div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳</span> COD Available\n            </div><div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚</span> Shipping Pan India\n            </div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳</span> COD Available\n            </div><div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚</span> Shipping Pan India\n            </div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳</span> COD Available\n            </div><div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚</span> Shipping Pan India\n            </div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳</span> COD Available\n            </div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">🚚</span> Shipping Pan India\n            </div>\n            <div class=\"unique-announcement-text-v1\">\n                <span class=\"announcement-icon\">💳</span> COD Available\n            </div>\n        </div>\n    </div>\n</body>\n</html>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_ihCQj8": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qN78Hj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop by Category",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qN78Hj"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {h2 {font-size: 26px; text-align: center; }}"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 16
+      }
+    },
+    "collection_list": {
+      "type": "collection-list",
+      "custom_css": [],
+      "settings": {
+        "collections": [
+          "promagic",
+          "muscle-building-supplements",
+          "performance",
+          "weight-loss",
+          "bulk-up-supplements",
+          "immunity-supplements"
+        ]
+      }
+    },
+    "rich_text_MWF9Ht": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_3X68ka": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Your Favorites, Featured Here",
+            "heading_size": "h0"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3X68ka"
+      ],
+      "custom_css": [
+        "div {display: none;}",
+        "@media only screen and (max-width: 600px) {div {display: block; } h1.rich-text__heading.rte.inline-richtext.h0 {margin-left: -12px; }}",
+        "@media only screen and (max-width: 768px) {h2 {font-size: 26px; text-align: center; }}"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 0
+      }
+    },
+    "collection_with_slider_mWiAJp": {
+      "type": "Collection-with-Slider",
+      "disabled": true,
+      "custom_css": [
+        "h3 {font-size: 15px;}"
+      ],
+      "settings": {
+        "collection_list": [
+          "best-sellers",
+          "supplement-combos"
+        ]
+      }
+    },
+    "featured_collection_kN89bP": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "description": "<h1><br/>Fan Favorite Bestsellers</h1>",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "best-sellers",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": true,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": true,
+        "color_scheme": "scheme-4",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_TYJdVe": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_CPUctp": {
+          "type": "heading",
+          "settings": {
+            "heading": "Customer’s Hub",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CPUctp"
+      ],
+      "custom_css": [
+        "@media only screen and (max-width: 768px) {h2 {font-size: 26px; text-align: center; }}"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 16
+      }
+    },
+    "custom_liquid_3kYQgn": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<!-- Video Carousel with Click-to-Open Popup -->\n<!-- Video Carousel with Click-to-Open Popup -->\n<div class=\"video-carousel-container\">\n  <div class=\"video-carousel\">\n    <!-- IsoMagic Belgian Chocolate -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https://2xnutrition.com/products/powerhouse')\" autoplay muted loop>\n      <source src=\"https://cdn.shopify.com/videos/c/o/v/f58598e305aa4800879a3e4fe7e1b211.mp4\" type=\"video/mp4\">\n    </video>\n    \n    <!-- PowerHouse -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https://2xnutrition.com/products/metaboost')\" autoplay muted loop>\n      <source src=\"https://cdn.shopify.com/videos/c/o/v/e22224900ad7453dae251b5e1fdbfef9.mp4\" type=\"video/mp4\">\n    </video>\n    \n    <!-- RealGainz Belgian Chocolate -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https://2xnutrition.com/products/realgainz-belgian-chocolate-1kg')\" autoplay muted loop>\n      <source src=\"https://cdn.shopify.com/videos/c/o/v/354bb57c81634ab098bc0bc3cc6754d8.mp4\" type=\"video/mp4\">\n    </video>\n    \n    <!-- PowerHouse -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https://2xnutrition.com/products/isomagic')\" autoplay muted loop>\n      <source src=\"https://cdn.shopify.com/videos/c/o/v/0b709f29af2b4b1c8c105baa6b521cb2.mp4\" type=\"video/mp4\">\n    </video>\n    \n    <!-- IsoMagic Pineapple -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https://2xnutrition.com/products/isomagic')\" autoplay muted loop>\n      <source src=\"https://cdn.shopify.com/videos/c/o/v/5e19dd26654b465aa3874ff31dce11d4.mp4\" type=\"video/mp4\">\n    </video>\n    \n    <!-- IsoMagic Belgian Chocolate -->\n    <video class=\"carousel-video\" onclick=\"openPopup(this, 'https://2xnutrition.com/products/isomagic')\" autoplay muted loop>\n      <source src=\"https://cdn.shopify.com/videos/c/o/v/1cdaef79b0a0431bbbab4a6344b15766.mp4\" type=\"video/mp4\">\n    </video>\n  </div>\n</div>\n\n\n\n<!-- Popup Modal -->\n<div id=\"videoPopup\" class=\"video-popup1-modal\">\n  <div class=\"popup1-content\">\n    <span class=\"close-btn\" onclick=\"closePopup()\">&times;</span>\n    \n    <div class=\"popup1-inner\">\n      <!-- Left Side: Product Info -->\n      <div class=\"popup1-left\">\n        <div class=\"product-info\">\n          <!-- Product Image -->\n          <img id=\"popup1-product-image\" alt=\"Product Image\" class=\"product-image\" />\n          \n          <!-- Product Name -->\n          <p id=\"popup1-product-name\" class=\"product-name\"></p>\n          \n          <!-- Product Price -->\n          <p id=\"popup1-product-price\" class=\"product-price\"></p>\n          <p id=\"popup1-product-sale-price\" class=\"product-sale-price\"></p>\n         \n          <!-- Add to Cart Button -->\n          <button id=\"popup1-add-to-cart\" class=\"add-to-cart\" onclick=\"addToCart()\">Add to Cart</button>\n        </div>\n      </div>\n      \n      <!-- Right Side: Video Section (Equal Size to Product Info) -->\n      <div class=\"popup1-right\">\n        <video id=\"popup1-video\" controls autoplay>\n          <source id=\"popup1-video-source\" type=\"video/mp4\">\n        </video>\n      </div>\n    </div>\n  </div>\n</div>\n\n<style>\n  .video-carousel-container {\n  position: relative;\n  width: 100%;\n  overflow: hidden;\n}\n\n.product-flavor {\n  text-align: left;\n  margin-left: 10px;\n  font-size: 14px;\n  color: #333;\n  margin-bottom: 10px;\n}\n\n.product-sale-price {\n  font-size: 16px;\n  color: red;\n  font-weight: bold;\n  margin-top: 10px;\n}\n\n/* Flex container for the carousel */\n.video-carousel {\n  display: flex;\n  gap: 10px;\n  transition: transform 0.5s ease;\n  overflow-x: auto;\n  white-space: nowrap;\n  padding: 10px;\n}\n\nvideo.carousel-video {\n  border-radius: 10px;\n}\n\n/* Individual video styling */\n.carousel-video {\n  width: calc(95% / 6);\n  max-width: 300px;\n  height: auto;\n  cursor: pointer;\n  object-fit: cover;\n}\n\n.video-popup1-modal {\n  display: none;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  z-index: 1000;\n}\n\n.video-popup1-modal {\n  display: none;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  background-color: rgba(0, 0, 0, 0.8);\n  z-index: 1000;\n  overflow: auto;\n  justify-content: center;\n  align-items: center;\n}\n\n.popup1-content {\n  position: relative;\n  display: flex;\n  width: 40vw;\n  height: 40vw;\n  max-width: 450px;\n  max-height: 400px;\n  border-radius: 4px;\n  overflow: hidden;\n}\n\n.rte div+div,\n.rte p+p .rte div+div,\n.rte p+p {\n  margin-top: 0;\n}\n\n.product-name,\n.product-price {\n  text-align: left;\n  margin-left: 10px;\n}\n\n.popup1-inner {\n  display: flex;\n  width: 100%;\n  height: 100%;\n}\n\n/* Left Side: Product Info */\n.popup1-left {\n  flex: 1;\n  padding: 10px;\n  overflow-y: auto;\n  background-color: white;\n  text-align: center;\n  display: flex;\n  flex-direction: column;\n}\n\n.add-to-cart {\n  width: 100%;\n  background-color: black;\n  color: #fff;\n  margin-top: 15px;\n  border: none;\n  padding: 8px 16px;\n  cursor: pointer;\n  border-radius: 5px;\n  position: sticky;\n  bottom: 10px;\n  z-index: 10;\n}\n\n.add-to-cart:hover {\n  background-color: #0056b3;\n}\n\n.product-image {\n  width: 200px;\n  height: 200px;\n  object-fit: cover;\n}\n\n.product-name {\n  font-size: 16px;\n  font-weight: bold;\n  margin-bottom: 5px;\n}\n\n.product-price {\n  font-size: 14px;\n  color: #333;\n  margin-bottom: 10px;\n}\n\n.product-sale-price {\n  display: none;\n}\n\n/* Right Side: Video (Reels Style) */\n.popup1-right {\n  flex: 1;\n  background-color: #000;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n\n.popup1-right video {\n  max-width: 100%;\n  height: auto;\n  object-fit: contain;\n}\n\n/* Close Button */\n.close-btn {\n  position: absolute;\n  right: 10px;\n  font-size: 30px;\n  color: #fff;\n  cursor: pointer;\n}\n\n@media (max-width: 768px) {\n  .carousel-video {\n    width: 48%;\n  }\n\n  .video-carousel {\n    overflow-x: auto;\n    display: flex;\n    gap: 10px;\n    scroll-snap-type: x mandatory;\n  }\n\n  .carousel-video {\n    scroll-snap-align: center;\n  }\n}\n\n@media (max-width: 480px) {\n  .carousel-video {\n    width: 100%;\n  }\n\n  .video-popup1-modal {\n    display: none;\n  }\n\n  @media (max-width: 768px) {\n    .carousel-video {\n      width: 48%;\n      margin-right: 10px;\n    }\n\n   \n  }\n}\n\n\n</style>\n\n\n<style>\n  .custom-popup-overlay1 {\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    display: none;\n    justify-content: center; /* Ensures horizontal centering */\n    align-items: center; /* Ensures vertical centering */\n    z-index: 10000;\n    background-color: rgba(0, 0, 0, 0.7); /* Dim background */\n    padding: 10px;\n  }\n\n  .custom-popup-content1 {\n    background: #fff;\n    border-radius: 10px;\n    text-align: center;\n    position: relative;\n    max-width: 500px;\n    max-height: 500px;\n    width: 100%;\n    box-sizing: border-box;\n    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Added shadow for better visibility */\n  }\n\n  .custom-popup-content1 img {\n    max-width: 100%;\n    height: auto;\n    object-fit: contain;\n    cursor: pointer;\n  }\n\n  .custom-close-popup1 {\n    position: absolute;\n    top: 10px;\n    right: 10px;\n    font-size: 24px;\n    cursor: pointer;\n    color: #000;\n  }\n\n  @media (max-width: 767px) {\n    .custom-popup-content1 {\n      width: 90%; /* Ensure popup fits mobile screens */\n      max-width: none;\n    }\n\n    .custom-close-popup1 {\n      top: 5px; /* Reduce padding for mobile close button */\n      right: 10px;\n    }\n  }\n</style>\n<style>\n  .video-carousel-container {\n  position: relative;\n  width: 100%;\n  overflow: hidden;\n}\n\n.product-flavor {\n  text-align: left;\n  margin-left: 10px;\n  font-size: 14px;\n  color: #333;\n  margin-bottom: 10px;\n}\n\n.product-sale-price {\n  font-size: 16px;\n  color: red;\n  font-weight: bold;\n  margin-top: 10px;\n}\n\n/* Flex container for the carousel */\n.video-carousel {\n  display: flex;\n  gap: 10px;\n  transition: transform 0.5s ease;\n  overflow-x: auto;\n  white-space: nowrap;\n  padding: 10px;\n}\n\nvideo.carousel-video {\n  border-radius: 10px;\n}\n\n/* Individual video styling */\n.carousel-video {\n  width: calc(95% / 6);\n  max-width: 300px;\n  height: auto;\n  cursor: pointer;\n  object-fit: cover;\n}\n\n.video-popup1-modal {\n  display: none;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  z-index: 1000;\n}\n\n.video-popup1-modal {\n  display: none;\n  position: fixed;\n  top: 0;\n  left: 0;\n  width: 100%;\n  height: 100%;\n  background-color: rgba(0, 0, 0, 0.8);\n  z-index: 1000;\n  overflow: auto;\n  justify-content: center;\n  align-items: center;\n}\n\n.popup1-content {\n  position: relative;\n  display: flex;\n  width: 40vw;\n  height: 40vw;\n  max-width: 450px;\n  max-height: 400px;\n  border-radius: 4px;\n  overflow: hidden;\n}\n\n\n\n.product-name,\n.product-price {\n  text-align: left;\n  margin-left: 10px;\n}\n\n.popup1-inner {\n  display: flex;\n  width: 100%;\n  height: 100%;\n}\n\n/* Left Side: Product Info */\n.popup1-left {\n  flex: 1;\n  padding: 10px;\n  overflow-y: auto;\n  background-color: white;\n  text-align: center;\n  display: flex;\n  flex-direction: column;\n}\n\n.add-to-cart {\n  width: 100%;\n  background-color: black;\n  color: #fff;\n  margin-top: 15px;\n  border: none;\n  padding: 8px 16px;\n  cursor: pointer;\n  border-radius: 5px;\n  position: sticky;\n  bottom: 10px;\n  z-index: 10;\n}\n\n.add-to-cart:hover {\n  background-color: #0056b3;\n}\n\n.product-image {\n  width: 200px;\n  height: 200px;\n  object-fit: cover;\n}\n\n.product-name {\n  font-size: 16px;\n  font-weight: bold;\n  margin-bottom: 5px;\n}\n\n.product-price {\n  font-size: 14px;\n  color: #333;\n  margin-bottom: 10px;\n}\n\n.product-sale-price {\n  display: none;\n}\n\n/* Right Side: Video (Reels Style) */\n.popup1-right {\n  flex: 1;\n  background-color: #000;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n\n.popup1-right video {\n  max-width: 100%;\n  height: auto;\n  object-fit: contain;\n}\n\n/* Close Button */\n.close-btn {\n  position: absolute;\n  right: 10px;\n  font-size: 30px;\n  color: #fff;\n  cursor: pointer;\n}\n\n@media (max-width: 768px) {\n  .carousel-video {\n    width: 48%;\n  }\n.popup1-content {\n   \n    width: 500px;\n    height: 500px;\n}\n  .video-carousel {\n    overflow-x: auto;\n    display: flex;\n    gap: 10px;\n    scroll-snap-type: x mandatory;\n  }\n\n  .carousel-video {\n    scroll-snap-align: center;\n  }\n}\n\n@media (max-width: 480px) {\n  .carousel-video {\n    width: 100%;\n  }\n\n  .video-popup1-modal {\n    display: none;\n  }\n\n  @media (max-width: 768px) {\n    .carousel-video {\n      width: 48%;\n      margin-right: 10px;\n    }\n\n\n\n   \n  }\n}\n\n\n</style>\n<script>\n  document.addEventListener('DOMContentLoaded', function() {\n    setTimeout(function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'flex'; // Flex ensures centering via justify-content and align-items\n    }, 5000); // 5 seconds delay\n\n    document.querySelector('.custom-close-popup').addEventListener('click', function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'none';\n    });\n  });\n</script>\n<script>\n function openPopup(videoElement, productUrl) {\n    const videoPopup = document.getElementById('videoPopup');\n    const videoSource = document.getElementById('popup1-video-source');\n    const videoUrl = videoElement.querySelector('source').src; // Get video URL\n    videoSource.src = videoUrl;\n    document.getElementById('popup1-video').load(); // Reload the video\n\n    // Get product info\n    const productInfo = getProductInfo(productUrl);\n    if (productInfo) {\n        document.getElementById('popup1-product-image').src = productInfo.image;\n        document.getElementById('popup1-product-name').textContent = productInfo.name;\n        document.getElementById('popup1-product-price').textContent = productInfo.price;\n        document.getElementById('popup1-product-sale-price').textContent = productInfo.salePrice;\n\n        // Update add-to-cart button with correct product URL\n        document.getElementById('popup1-add-to-cart').setAttribute('data-url', productInfo.url);\n    }\n\n    videoPopup.style.display = \"flex\";\n}\n\n// **Updated getProductInfo() with six products**\nfunction getProductInfo(productUrl) {\n    const products = [\n        {\n    url: 'https://2xnutrition.com/products/realgainz-belgian-chocolate-1kg',\n    name: 'RealGainz Belgian Chocolate (1KG)',\n    price: 'Rs. 1,869.00',\n    salePrice: '$24.99',\n    flavor: 'Belgian Chocolate',\n    image: 'https://2xnutrition.com/cdn/shop/files/01_096b5b68-89e2-4848-a0c4-97db97b8c768.jpg'\n  },\n  {\n    url: 'https://2xnutrition.com/products/isomagic',\n    name: 'IsoMagic Belgian Chocolate',\n    price: 'Rs. 3,824.00',\n    salePrice: '$29.99',\n    flavor: 'Belgian Chocolate',\n    image: 'https://2xnutrition.com/cdn/shop/files/01_4f540562-d61c-4305-8910-3c2c82951b7f.jpg'\n  },\n  {\n    url: 'https://2xnutrition.com/products/powerhouse',\n    name: 'PowerHouse',\n    price: 'Rs. 2,804.00',\n    salePrice: '$34.99',\n    flavor: 'N/A',\n    image: 'https://2xnutrition.com/cdn/shop/files/01_bfdaa2da-0c49-40a8-b169-656d903fa1dd.jpg'\n  },\n  {\n    url: 'https://2xnutrition.com/products/isomagic-1kg',\n    name: 'IsoMagic Pineapple',\n    price: 'Rs. 3,824.00',\n    salePrice: '$27.99',\n    flavor: 'Pineapple',\n    image: 'https://2xnutrition.com/cdn/shop/files/01_2589c196-6746-4ff8-b048-610cc93689f1.jpg'\n  },\n  {\n    url: 'https://2xnutrition.com/products/metaboost',\n    name: 'MetaBoost',\n    price: 'Rs. 1,519.20',\n    salePrice: '$34.99',\n    flavor: 'N/A',\n    image: 'https://cdn.shopify.com/s/files/1/0697/0408/9657/files/01.jpg?v=1732859045'\n  },\n  {\n    url: 'https://2xnutrition.com/products/isomagic',\n    name: 'IsoMagic Belgian Chocolate',\n    price: 'Rs. 3,824.00',\n    salePrice: '$29.99',\n    flavor: 'Belgian Chocolate',\n    image: 'https://2xnutrition.com/cdn/shop/files/01_4f540562-d61c-4305-8910-3c2c82951b7f.jpg'\n  }\n    ];\n    return products.find(product => product.url === productUrl);\n}\n\n// Close popup\nfunction closePopup() {\n    document.getElementById('videoPopup').style.display = \"none\";\n}\n\n// Close when clicking outside\nwindow.onclick = function(event) {\n    const videoPopup = document.getElementById('videoPopup');\n    if (event.target === videoPopup) {\n        closePopup();\n    }\n}\n\n// Add to cart redirects to correct product page\nfunction addToCart() {\n    const button = document.getElementById('popup1-add-to-cart');\n    const productUrl = button.getAttribute('data-url'); // Get the stored URL\n    if (productUrl) {\n        window.location.href = productUrl; // Redirect to the product page\n    }\n}\n\n// Ensure inline video playback\ndocument.addEventListener(\"DOMContentLoaded\", function () {\n    document.querySelectorAll(\"video\").forEach(video => {\n        video.setAttribute(\"playsinline\", \"true\");\n        video.setAttribute(\"webkit-playsinline\", \"true\");\n    });\n});\n\nfunction closePopup() {\n    var popup = document.getElementById(\"videoPopup\");\n    var video = document.getElementById(\"popup1-video\");\n\n    // Hide the popup\n    popup.style.display = \"none\";\n\n    // Stop the video and reset its playback position\n    video.pause();\n    video.currentTime = 0;\n}\n\n</script>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 52
+      }
+    },
+    "featured_collection_LERRre": {
+      "type": "featured-collection",
+      "custom_css": [
+        "@media only screen and (max-width: 600px) {.slider--tablet.grid--peek.grid--1-col-tablet-down .grid__item {width: calc(100% - var(--grid-mobile-horizontal-spacing) - 12rem);}"
+      ],
+      "settings": {
+        "title": "Champion's Combos",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "supplement-combos",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "full_width": true,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": true,
+        "color_scheme": "scheme-4",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "banner_LxbbjH": {
+      "type": "Banner",
+      "settings": {
+        "banner_1": "shopify://shop_images/offer_01_2_3.webp",
+        "banner_1_heading": "Muscle Building Combos",
+        "banner_1_subheading": "Fuel Growth, Crush Goals",
+        "banner_1_link": "shopify://products/powerhouse-high-performance-pre-workout-105g",
+        "banner_2": "shopify://shop_images/offer_02_2_e77748da-2d97-450f-b7b1-e3ab56ea313f.webp",
+        "banner_2_heading": "No Mid-workout Crashes, Just Explosive Energy",
+        "banner_2_link": "shopify://collections/promagic"
+      }
+    },
+    "custom_liquid_Hgkhcn": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"features-section\">\n  <h2 class=\"features-title\">Why Choose 2X Nutrition</h2>\n  <div class=\"features-container\">\n    <div class=\"features-grid1\">\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Premium_Quality_Health_Supplements.webp?v=1737185326\" alt=\"Premium Quality Health Supplements\">\n        </div>\n        <h3>PREMIUM QUALITY HEALTH SUPPLEMENTS</h3>\n        <p>Perfect ratio of every ingredient in all the products to ensure maximum benefits.</p>\n      </div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Macronutrients_Micronutrients.webp?v=1737185326\" alt=\"Macronutrients & Micronutrients\">\n        </div>\n        <h3>MACRONUTRIENTS + MICRONUTRIENTS</h3>\n        <p>We not only focus on fulfilling macronutrient requirements but micronutrient as well.</p>\n      </div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Our_Supplements_Constituents.webp?v=1737185326\" alt=\"Our Supplements Constituents\">\n        </div>\n        <h3>OUR SUPPLEMENTS' CONSTITUENTS</h3>\n        <p>2X Nutrition is crafted from carefully chosen, premium ingredients and expert guidance.</p>\n      </div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Transparent_Trustworthy.webp?v=1737185326\" alt=\"Transparent & Trustworthy\">\n        </div>\n        <h3>TRANSPARENT & TRUSTWORTHY</h3>\n        <p>Test Certificates from FSSAI-Approved labs to evidence our Claims on Nutritional Profiling.</p>\n      </div>\n    </div>\n  </div>\n</div>\n\n<style>\n  .features-section {\n    background: #fdf8ea;\n    padding: 50px 20px;\n    text-align: center;\n  }\n\n  .features-title {\n    font-size: 28px;\n    font-weight: bold;\n    color: #222;\n    text-align: center;\n    margin-bottom: 20px;\n  }\n\n  .features-container {\n    max-width: 1200px;\n    margin: auto;\n  }\n\n  /* 4-column layout for desktop */\n  .features-grid1 {\n    display: grid;\n    grid-template-columns: repeat(4, minmax(250px, 1fr));\n    gap: 20px;\n    max-width: 1200px;\n    margin: auto;\n  }\n\n  .feature-item {\n    background: #faf3e1;\n    padding: 20px;\n    border-radius: 12px;\n    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);\n    text-align: center;\n    transition: transform 0.3s ease-in-out;\n  }\n\n  .feature-item:hover {\n    transform: translateY(-5px);\n  }\n\n  .feature-icon {\n    background: #ffd700;\n    width: 80px;\n    height: 80px;\n    border-radius: 50%;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    margin: 0 auto 15px;\n  }\n\n  .feature-icon img {\n    width: 40px;\n    height: 40px;\n  }\n\n  .feature-item h3 {\n    font-size: 18px;\n    font-weight: bold;\n    color: #222;\n    margin-bottom: 8px;\n  }\n\n  .feature-item p {\n    font-size: 14px;\n    color: #444;\n  }\n\n  /* Tablet View (2 Columns) */\n  @media (max-width: 992px) {\n    .features-grid1 {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      gap: 15px;\n    }\n  }\n\n  /* Mobile View (1 Column) */\n  @media (max-width: 600px) {\n    .features-grid1 {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      gap: 15px;\n    }\n  }\n</style>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_QRYmhB": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_wQ7URB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Welcome to 2X Nutrition",
+            "heading_size": "h1"
+          }
+        },
+        "text_zbgyeU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At 2X Nutrition, we are committed to helping you reach your full potential. Our premium supplements are designed with quality ingredients to enhance your performance, support your health, and fuel your fitness journey. Start your transformation today!</p>"
+          }
+        },
+        "button_KUVGEL": {
+          "type": "button",
+          "settings": {
+            "button_label": "",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "Learn More About 2X",
+            "button_link_2": "shopify://pages/about-us",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_wQ7URB",
+        "text_zbgyeU",
+        "button_KUVGEL"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-2",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 24
+      }
+    },
+    "custom_liquid_dmUe8G": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"scrolling-text-container\">\n  <div class=\"scrolling-text-section\">\n    <div class=\"scrolling-text-wrapper\">\n      <span>⭐ Follow Us on Instagram ⭐ Follow Us on Instagram ⭐ Follow Us on Instagram ⭐ Follow Us on Instagram ⭐</span>\n    </div>\n  </div>\n</div>\n\n<style>\n  \n\n  .scrolling-text-container {\n    width: 100vw;\n    overflow: hidden;\n    position: relative;\n  }\n\n  .scrolling-text-section {\n    position: relative;\n    left: -10vw;\n    width: 120vw;\n    background: #e2be69;\n    transform: rotate(-6deg);\n    transform-origin: center;\n    margin:90px 0px; /*\n    padding: 0px 0px; /* Remove all padding */\n    margin-bottom: 150px; /* Optional, for spacing below */\n  }\n\n  .scrolling-text-wrapper {\n    display: flex;\n    white-space: nowrap;\n    animation: scrollText 30s linear infinite;\n    width: max-content;\n    padding: 20px 0; /* Add some vertical padding if you want spacing inside the stripe */\n  }\n\n  .scrolling-text-wrapper span {\n    font-family: 'Poppins', sans-serif;\n    font-weight: 600;\n    font-size: 32px;\n    color: transparent;\n    -webkit-text-stroke: 1px black;\n    text-transform: uppercase;\n    text-shadow: none;\n    padding-right: 50px;\n  }\n\n  @keyframes scrollText {\n    from {\n      transform: translateX(0%);\n    }\n    to {\n      transform: translateX(-50%);\n    }\n  }\n\n/* ✅ MOBILE FIX */\n  @media (max-width: 767px) {\n    .scrolling-text-section {\n      width: 130vw;   /* Give extra width for the rotated effect */\n      left: -15vw;    /* Shift it to center visually */|\n\n    }\n\n    .scrolling-text-wrapper span {\n      font-size: 5vw; /* Responsive text size */\n      padding-right: 5vw;\n    }\n  .scrolling-text-container {\n    width: AUTO;\n MARGIN:-60PX 0PX;\n  }\n\n  }\n\n\n</style>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_4KByBx": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_iiL4xe": {
+          "type": "heading",
+          "settings": {
+            "heading": "INS",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_iiL4xe"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": false,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "1740477107f5b4988c": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_9kyTUh": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_9kyTUh"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "custom_liquid_3pJM8c": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"features-section\">\n  <div class=\"features-container\">\n    <div class=\"features-grid\">\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/shipping.webp?v=1735117024\" alt=\"Shipping\">\n        </div>\n        <h3>SHIPPING PAN INDIA</h3>\n        <p>We serve all across the country</p>\n      </div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Customer.webp?v=1735117024\" alt=\"Support\">\n        </div>\n        <h3>EXCELLENT CUSTOMER SUPPORT</h3>\n        <p>Easy access to perfect support</p>\n      </div>\n      <div class=\"feature-item\">\n        <div class=\"feature-icon\">\n          <img src=\"https://2xnutrition.com/cdn/shop/files/secure_pay.webp?v=1735117024&width=160\" alt=\"Secure Payment\">\n        </div>\n        <h3>100% SECURE PAYMENT</h3>\n        <p>We ensure safe & secure payment</p>\n      </div>\n    </div>\n  </div>\n</div>\n\n<style>\n  .features-section {\n   \n    padding: 50px 20px;\n    text-align: center;\n  }\n  \n  .features-container {\n    max-width: 1200px;\n    margin: auto;\n  }\n\n  .features-grid {\n    display: grid;\n    grid-template-columns: repeat(3, 1fr);\n    gap: 30px;\n  }\n\n  .feature-item {\n   \n    padding: 20px;\n    border-radius: 10px;\n    text-align: center;\n  }\n\n  .feature-icon img {\n    width: 60px;\n    height: 60px;\n    \n  }\n\n  .feature-item h3 {\n    font-size: 18px;\n    font-weight: bold;\n    color: #000;\n  }\n\n  .feature-item p {\n    font-size: 14px;\n    color: #444;\n  }\n\n  /* Mobile Slider */\n  @media (max-width: 768px) {\n    .features-grid {\n      display: flex;\n      overflow-x: auto;\n      scroll-snap-type: x mandatory;\n      gap: 15px;\n     \n    }\n\n    .feature-item {\n      flex: 0 0 80%;\n      scroll-snap-align: center;\n    }\n.feature-item h3 {\n    font-size: 12px;\n  \n    }\n  }\n</style>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_Rtqrwe": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "{% comment %}\n  Custom Liquid Section: Homepage Popup with Image and Redirect\n{% endcomment %}\n\n<div id=\"homepage-popup\" class=\"custom-popup-overlay\">\n  <div class=\"custom-popup-content\">\n    <span class=\"custom-close-popup\">&times;</span>\n    <a href=\"https://2xnutrition.com/collections/all-shop\" target=\"_blank\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Desktop_Mobile_4.webp?v=1741406671\" alt=\"Popup Image\" />\n    </a>\n  </div>\n</div>\n\n<style>\n  .custom-popup-overlay {\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100%;\n    height: 100%;\n    display: none;\n    justify-content: center; /* Ensures horizontal centering */\n    align-items: center; /* Ensures vertical centering */\n    z-index: 10000;\n    background-color: rgba(0, 0, 0, 0.7); /* Dim background */\n    padding: 10px;\n  }\n\n  .custom-popup-content {\n    background: #fff;\n    border-radius: 10px;\n    text-align: center;\n    position: relative;\n    max-width: 500px;\n    max-height: 500px;\n    width: 100%;\n    box-sizing: border-box;\n    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Added shadow for better visibility */\n  }\n\n  .custom-popup-content img {\n    max-width: 100%;\n    height: auto;\n    object-fit: contain;\n    cursor: pointer;\n  }\n\n  .custom-close-popup {\n    position: absolute;\n    top: 10px;\n    right: 10px;\n    font-size: 24px;\n    cursor: pointer;\n    color: #000;\n  }\n\n  @media (max-width: 767px) {\n    .custom-popup-content {\n      width: 90%; /* Ensure popup fits mobile screens */\n      max-width: none;\n    }\n\n    .custom-close-popup {\n      top: 5px; /* Reduce padding for mobile close button */\n      right: 10px;\n    }\n  }\n</style>\n\n<script>\n  document.addEventListener('DOMContentLoaded', function() {\n    setTimeout(function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'flex'; // Flex ensures centering via justify-content and align-items\n    }, 5000); // 5 seconds delay\n\n    document.querySelector('.custom-close-popup').addEventListener('click', function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'none';\n    });\n  });\n</script>\n\n\n<script>\n  document.addEventListener('DOMContentLoaded', function() {\n    setTimeout(function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'flex'; // Flex ensures centering via justify-content and align-items\n    }, 5000); // 5 seconds delay\n\n    // Close the popup when the close button is clicked\n    document.querySelector('.custom-close-popup').addEventListener('click', function() {\n      var popup = document.getElementById('homepage-popup');\n      popup.style.display = 'none';\n    });\n\n    // Close the popup when clicking outside of the content area\n    document.addEventListener('click', function(event) {\n      var popup = document.getElementById('homepage-popup');\n      var popupContent = document.querySelector('.custom-popup-content');\n      if (!popupContent.contains(event.target)) { // Click outside of the popup content\n        popup.style.display = 'none';\n      }\n    });\n  });\n</script>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "jackpot_popup_G3qz8h": {
+      "type": "jackpot-popup",
+      "disabled": true,
+      "name": "🎰 Jackpot Slot Popup",
+      "settings": {
+        "enable_popup": true,
+        "popup_delay": 5,
+        "cookie_expiry": 24,
+        "brand_color": "#f3c623",
+        "bg_color": "#0d0d0f",
+        "text_color": "#ffffff",
+        "accent_color": "#25d366",
+        "headline": "Spin the Jackpot!",
+        "subheadline": "Match all the 3 boxes to unlock EXTRA Discount!.",
+        "phone_placeholder": "Enter 10-digit mobile number",
+        "button_text": "TRY YOUR LUCK",
+        "sender_id": "678f94999ae41a0d7d5e773e",
+        "api_endpoint": "https://app.thebotmode.com/api/shopify/spinDiscount",
+        "reward_1_weight": 55,
+        "reward_2_weight": 10,
+        "reward_3_weight": 15,
+        "reward_4_weight": 5,
+        "losing_weight": 10
+      }
+    }
+  },
+  "order": [
+    "slideshow_REbCLp",
+    "custom_liquid_Ab6f8M",
+    "rich_text_ihCQj8",
+    "collection_list",
+    "rich_text_MWF9Ht",
+    "collection_with_slider_mWiAJp",
+    "featured_collection_kN89bP",
+    "rich_text_TYJdVe",
+    "custom_liquid_3kYQgn",
+    "featured_collection_LERRre",
+    "banner_LxbbjH",
+    "custom_liquid_Hgkhcn",
+    "rich_text_QRYmhB",
+    "custom_liquid_dmUe8G",
+    "rich_text_4KByBx",
+    "1740477107f5b4988c",
+    "custom_liquid_3pJM8c",
+    "custom_liquid_Rtqrwe",
+    "jackpot_popup_G3qz8h"
+  ]
+}
