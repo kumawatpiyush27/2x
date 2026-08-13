@@ -541,7 +541,7 @@
       "@media only screen and (max-width: 600px) {.czm-chat-support-1 .czm-button-person-avatar {width: 80px; } .header-phone-icon {margin-top: 00px; } .czm-button-person-avatar svg {margin-left: 40px; margin-top: -10px; } #cx_whatsapp_init .czm-button {margin-bottom: 60px; }}",
       "a._1m2hr9ge._1m2hr9gd._1fragemss._1fragemlj._1fragemnk._1fragem2i._1fragems6._1fragemsl._1fragemsn._1fragemsc._1m2hr9g1j._1m2hr9g1f._1fragemne._1m2hr9g18._1m2hr9g15._1fragemsb._1fragems0._1m2hr9g1r._1m2hr9g1q._1m2hr9g12._1m2hr9gz._1m2hr9g14._1m2hr9g13._1fragemrk._1m2hr9g1d._1m2hr9g1b._1fragems7 {display: none;}",
       ".button {background-color: #253230; color: #fcca44;}",
-      ".sale-countdown-container {display: none;}"
+      "/* .sale-countdown-container {display: none;} */"
     ]
   }
 }
