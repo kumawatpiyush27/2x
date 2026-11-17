@@ -1,0 +1,39 @@
+{%- capture rv_items -%}
+  {%- for block in section.blocks -%}
+    <span class="rv-strip__item" {{ block.shopify_attributes }}>{{ block.settings.text | escape }}<i aria-hidden="true">✦</i></span>
+  {%- endfor -%}
+{%- endcapture -%}
+<div class="rv-strip" style="--rv-speed: {{ section.settings.speed }}s;">
+  <div class="rv-strip__track">
+    <div>{{ rv_items }}</div>
+    <div aria-hidden="true">{{ rv_items }}</div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Revamp: Scrolling strip",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    { "type": "range", "id": "speed", "label": "Speed (seconds per loop)", "min": 10, "max": 90, "step": 5, "default": 40 }
+  ],
+  "blocks": [
+    { "type": "item", "name": "Item", "settings": [{ "type": "text", "id": "text", "label": "Text", "default": "cGMP certified" }] }
+  ],
+  "presets": [
+    {
+      "name": "Revamp: Scrolling strip",
+      "blocks": [
+        { "type": "item", "settings": { "text": "cGMP certified" } },
+        { "type": "item", "settings": { "text": "ISO 9001:2015" } },
+        { "type": "item", "settings": { "text": "FDA registered" } },
+        { "type": "item", "settings": { "text": "HACCP" } },
+        { "type": "item", "settings": { "text": "Free shipping on prepaid" } },
+        { "type": "item", "settings": { "text": "COD available" } },
+        { "type": "item", "settings": { "text": "100% authentic" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

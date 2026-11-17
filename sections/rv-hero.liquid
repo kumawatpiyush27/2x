@@ -1,0 +1,87 @@
+{%- liquid
+  assign fp = section.settings.featured_product
+  assign hero_img = section.settings.image
+  if hero_img == blank and fp != blank
+    assign hero_img = fp.featured_media.preview_image
+  endif
+-%}
+<section class="rv-hero" style="background: {{ section.settings.background }};">
+  <div class="rv-wrap rv-hero__grid">
+    <div>
+      {%- if section.settings.eyebrow != blank -%}<p class="rv-eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h1 class="rv-display">{{ section.settings.heading }}</h1>
+      {%- if section.settings.text != blank -%}<div class="rv-hero__lead">{{ section.settings.text }}</div>{%- endif -%}
+      <div class="rv-hero__ctas">
+        {%- if section.settings.button_label != blank -%}
+          <a class="rv-btn rv-btn--dark" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">{{ section.settings.button_label }} {% render 'rv-icon', name: 'arrow' %}</a>
+        {%- endif -%}
+        {%- if section.settings.button_label_2 != blank -%}
+          <a class="rv-btn rv-btn--line" href="{{ section.settings.button_link_2 | default: '#' }}">{{ section.settings.button_label_2 }}</a>
+        {%- endif -%}
+      </div>
+      {%- if section.blocks.size > 0 -%}
+        <div class="rv-proof">
+          {%- for block in section.blocks -%}
+            <div {{ block.shopify_attributes }}><b>{{ block.settings.value }}</b><span>{{ block.settings.label }}</span></div>
+          {%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+    <div class="rv-hero__art">
+      {%- if hero_img != blank -%}
+        {{ hero_img | image_url: width: 1400 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '500, 750, 1000, 1400', sizes: '(min-width: 990px) 46vw, 100vw', alt: section.settings.image_alt }}
+      {%- else -%}
+        {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
+      {%- endif -%}
+      {%- if fp != blank -%}
+        {%- assign fv = fp.selected_or_first_available_variant -%}
+        <a class="rv-float" href="{{ fp.url }}">
+          <span class="rv-float__t">{{ fp.featured_media.preview_image | image_url: width: 200 | image_tag: loading: 'lazy', alt: '' }}</span>
+          <span>
+            {%- if section.settings.featured_label != blank -%}<span class="rv-eyebrow">{{ section.settings.featured_label }}</span>{%- endif -%}
+            <h3 class="rv-display">{{ section.settings.featured_title | default: fp.title }}</h3>
+            <span class="rv-price"><b>{% render 'rv-money', cents: fv.price %}</b>{% if fv.compare_at_price > fv.price %}<s>{% render 'rv-money', cents: fv.compare_at_price %}</s>{% endif %}</span>
+          </span>
+          <span class="rv-btn rv-btn--dark rv-btn--sm">{{ section.settings.featured_button }}</span>
+        </a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Revamp: Hero",
+  "tag": "div",
+  "class": "section",
+  "max_blocks": 3,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Clean sports nutrition · by Yatinder Singh" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "Built different. <em>Made clean.</em>", "info": "Italic text is shown in saffron." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Whey isolate, fermented yeast protein, mass gainers and pre-workouts with no fillers, made in certified facilities for Indian athletes.</p>" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop bestsellers" },
+    { "type": "url", "id": "button_link", "label": "Button link" },
+    { "type": "text", "id": "button_label_2", "label": "Second button label", "default": "Find your stack" },
+    { "type": "url", "id": "button_link_2", "label": "Second button link" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "image_alt", "label": "Image alt text", "default": "Yatinder Singh with a 2X shaker" },
+    { "type": "color", "id": "background", "label": "Background", "default": "#f4f1ea" },
+    { "type": "header", "content": "Featured product card" },
+    { "type": "product", "id": "featured_product", "label": "Product" },
+    { "type": "text", "id": "featured_label", "label": "Label", "default": "New launch" },
+    { "type": "text", "id": "featured_title", "label": "Title override" },
+    { "type": "text", "id": "featured_button", "label": "Button label", "default": "Shop now" }
+  ],
+  "blocks": [
+    {
+      "type": "stat",
+      "name": "Proof point",
+      "settings": [
+        { "type": "text", "id": "value", "label": "Value", "default": "1 lakh+" },
+        { "type": "text", "id": "label", "label": "Label", "default": "athletes trust 2X" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Revamp: Hero", "blocks": [{ "type": "stat" }] }]
+}
+{% endschema %}
