@@ -1,0 +1,27 @@
+{%- comment -%}
+  Key numbers under the price: e.g. 27.6g protein per scoop · 60 servings · ₹134 per serving.
+  Price per serving is calculated from the current price and the servings value.
+  Accepts: block {Object}, product {Object}
+{%- endcomment -%}
+{%- liquid
+  assign s = block.settings
+  assign servings = s.servings | times: 1
+  assign n = 0
+  if s.value_1 != blank
+    assign n = n | plus: 1
+  endif
+  if servings > 0
+    assign n = n | plus: 1
+  endif
+  if s.show_per_serving and servings > 0
+    assign n = n | plus: 1
+    assign per = product.selected_or_first_available_variant.price | divided_by: servings
+  endif
+-%}
+{%- if n > 0 -%}
+  <div class="rv-stats" style="--n: {{ n }};" {{ block.shopify_attributes }}>
+    {%- if s.value_1 != blank -%}<div><b>{{ s.value_1 }}</b><span>{{ s.label_1 }}</span></div>{%- endif -%}
+    {%- if servings > 0 -%}<div><b>{{ servings }}</b><span>{{ s.servings_label }}</span></div>{%- endif -%}
+    {%- if s.show_per_serving and servings > 0 -%}<div><b>{% render 'rv-money', cents: per %}</b><span>{{ s.per_serving_label }}</span></div>{%- endif -%}
+  </div>
+{%- endif -%}

@@ -1,0 +1,14 @@
+{%- comment -%}
+  Up to four benefit chips with icons, e.g. "Added Ashwagandha".
+  Accepts: block {Object}
+{%- endcomment -%}
+{%- capture rv_items -%}
+  {%- for i in (1..4) -%}
+    {%- assign tk = 'text_' | append: i -%}
+    {%- assign ik = 'icon_' | append: i -%}
+    {%- if block.settings[tk] != blank -%}<span>{% render 'rv-icon', name: block.settings[ik] %}{{ block.settings[tk] }}</span>{%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if rv_items != blank -%}
+  <div class="rv-hl" {{ block.shopify_attributes }}>{{ rv_items }}</div>
+{%- endif -%}

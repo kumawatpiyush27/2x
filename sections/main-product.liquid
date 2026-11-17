@@ -127,19 +127,16 @@
                 </div>
               {%- when 'price' -%}
                 <div id="price-{{ section.id }}" role="status" {{ block.shopify_attributes }}>
-                  {%- render 'price',
-                    product: product,
-                    use_variant: true,
-                    show_badges: true,
-                    price_class: 'price--large'
-                  -%}
+                  {%- comment -%} Revamp price box: price, MRP, Save %, taxes note, price per kg {%- endcomment -%}
+                  {%- render 'rv-price-box', product: product -%}
                 </div>
                 {%- if product.quantity_price_breaks_configured? -%}
                   <div class="volume-pricing-note" id="Volume-Note-{{ section.id }}">
                     <span>{{ 'products.product.volume_pricing.note' | t }}</span>
                   </div>
                 {%- endif -%}
-                {%- if cart.taxes_included or cart.duties_included or shop.shipping_policy.body != blank -%}
+                {%- comment -%} The price box already says "Inclusive of all taxes", so the old tax line is off. {%- endcomment -%}
+                {%- if false -%}
                   <div class="product__tax caption rte">
                     {%- if cart.duties_included and cart.taxes_included -%}
                       {{ 'products.product.duties_and_taxes_included' | t }}
@@ -159,6 +156,14 @@
                     <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
                     {{ form | payment_terms }}
                   {%- endform -%}
+                </div>
+              {%- when 'rv_stats' -%}
+                {%- render 'rv-stats', block: block, product: product -%}
+              {%- when 'rv_highlights' -%}
+                {%- render 'rv-highlights', block: block -%}
+              {%- when 'rv_family' -%}
+                <div class="rv-family" {{ block.shopify_attributes }}>
+                  {%- render 'rv-family', block: block, product: product -%}
                 </div>
               {%- when 'inventory' -%}
                 <p

@@ -1,0 +1,114 @@
+{%- comment -%}
+  Flavour + size switcher for products sold as separate listings
+  (e.g. "IsoMagic (Pineapple-2kg)" and "IsoMagic (Belgian Chocolate-2kg)").
+  Each option is a product picker, so prices, availability and price per kg stay live.
+  Accepts: block {Object} (main-product rv_family block), product {Object} (current product)
+{%- endcomment -%}
+{%- liquid
+  assign has_flav = false
+  assign has_size = false
+  assign cur_flav = ''
+  assign cur_size = ''
+  for i in (1..4)
+    assign fk = 'flavour_' | append: i | append: '_product'
+    assign sk = 'size_' | append: i | append: '_product'
+    if block.settings[fk] != blank
+      assign has_flav = true
+      if block.settings[fk].id == product.id
+        assign lk = 'flavour_' | append: i | append: '_label'
+        assign cur_flav = block.settings[lk]
+      endif
+    endif
+    if block.settings[sk] != blank
+      assign has_size = true
+      if block.settings[sk].id == product.id
+        assign lk = 'size_' | append: i | append: '_label'
+        assign cur_size = block.settings[lk]
+      endif
+    endif
+  endfor
+
+  comment
+    Lowest price per kg across the size options gets the "Best value" tag.
+  endcomment
+  assign best_i = 0
+  assign best_val = 0
+  assign kg_count = 0
+  for i in (1..4)
+    assign sk = 'size_' | append: i | append: '_product'
+    assign lk = 'size_' | append: i | append: '_label'
+    assign sp = block.settings[sk]
+    if sp != blank and sp.available
+      capture rv_kg
+        render 'rv-kg', text: block.settings[lk]
+      endcapture
+      assign kg = rv_kg | strip | times: 1.0
+      if kg > 0
+        assign kg_count = kg_count | plus: 1
+        assign per = sp.selected_or_first_available_variant.price | divided_by: kg
+        if best_i == 0 or per < best_val
+          assign best_i = i
+          assign best_val = per
+        endif
+      endif
+    endif
+  endfor
+  if kg_count < 2
+    assign best_i = 0
+  endif
+-%}
+{%- if has_flav -%}
+  <div class="rv-opt">
+    <div class="rv-opt__lbl">{% if has_size %}1. {% endif %}{{ block.settings.flavour_heading }} <span>{{ cur_flav }}</span></div>
+    <div class="rv-flav">
+      {%- for i in (1..4) -%}
+        {%- liquid
+          assign fk = 'flavour_' | append: i | append: '_product'
+          assign lk = 'flavour_' | append: i | append: '_label'
+          assign ik = 'flavour_' | append: i | append: '_image'
+          assign fp = block.settings[fk]
+        -%}
+        {%- if fp != blank -%}
+          {%- assign on = false -%}{%- if fp.id == product.id -%}{%- assign on = true -%}{%- endif -%}
+          <a href="{{ fp.url }}" class="{% if on %}is-on{% endif %}"{% if on %} aria-current="true"{% endif %}>
+            {%- assign fimg = block.settings[ik] | default: fp.featured_media.preview_image -%}
+            {%- if fimg != blank -%}{{ fimg | image_url: width: 160 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}
+            {{ block.settings[lk] | default: fp.title }}
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+{%- endif -%}
+{%- if has_size -%}
+  <div class="rv-opt">
+    <div class="rv-opt__lbl">{% if has_flav %}2. {% endif %}{{ block.settings.size_heading }} <span>{{ cur_size }}</span></div>
+    <div class="rv-size">
+      {%- for i in (1..4) -%}
+        {%- liquid
+          assign sk = 'size_' | append: i | append: '_product'
+          assign lk = 'size_' | append: i | append: '_label'
+          assign sp = block.settings[sk]
+        -%}
+        {%- if sp != blank -%}
+          {%- assign sv = sp.selected_or_first_available_variant -%}
+          {%- assign on = false -%}{%- if sp.id == product.id -%}{%- assign on = true -%}{%- endif -%}
+          {%- capture rv_kg -%}{% render 'rv-kg', text: block.settings[lk] %}{%- endcapture -%}
+          {%- assign kg = rv_kg | strip | times: 1.0 -%}
+          <a href="{{ sp.url }}" class="{% if on %}is-on{% endif %}{% unless sp.available %} is-out{% endunless %}"{% if on %} aria-current="true"{% endif %}>
+            {%- if i == best_i -%}<em>{{ block.settings.best_label }}</em>{%- endif -%}
+            <b>{{ block.settings[lk] }}</b>
+            <span>
+              {%- if sp.available -%}
+                {% render 'rv-money', cents: sv.price %}
+                {%- if kg > 0 -%}{%- assign per_kg = sv.price | divided_by: kg | round %} · {% render 'rv-money', cents: per_kg %}/kg{%- endif -%}
+              {%- else -%}
+                {{ 'products.product.sold_out' | t }}
+              {%- endif -%}
+            </span>
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+{%- endif -%}
