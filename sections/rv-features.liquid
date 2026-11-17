@@ -1,0 +1,51 @@
+<section class="rv-sec{% if section.settings.tight %} rv-sec--tight{% endif %}">
+  <div class="rv-wrap">
+    <div class="rv-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="rv-eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 class="rv-display">{{ section.settings.heading }}</h2>
+      </div>
+      {%- if section.settings.link_label != blank -%}<a class="rv-link" href="{{ section.settings.link | default: '#' }}">{{ section.settings.link_label }}</a>{%- endif -%}
+    </div>
+    <div class="rv-feat">
+      {%- for block in section.blocks -%}
+        <div {{ block.shopify_attributes }}>
+          <span class="rv-feat__ic">{% render 'rv-icon', name: block.settings.icon %}</span>
+          <h3 class="rv-display">{{ block.settings.title }}</h3>
+          <p>{{ block.settings.text }}</p>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Revamp: Why us",
+  "tag": "div",
+  "class": "section",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Why 2X" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "No fillers. No shortcuts." },
+    { "type": "text", "id": "link_label", "label": "Link label", "default": "Our story" },
+    { "type": "url", "id": "link", "label": "Link" },
+    { "type": "checkbox", "id": "tight", "label": "Remove top spacing", "default": false }
+  ],
+  "blocks": [
+    {
+      "type": "feature",
+      "name": "Feature",
+      "settings": [
+        { "type": "select", "id": "icon", "label": "Icon", "default": "leaf", "options": [
+          { "value": "leaf", "label": "Leaf" }, { "value": "flask", "label": "Lab flask" }, { "value": "shield", "label": "Shield" },
+          { "value": "user", "label": "Person" }, { "value": "truck", "label": "Truck" }, { "value": "star", "label": "Star" },
+          { "value": "bolt", "label": "Bolt" }, { "value": "heart", "label": "Heart" }, { "value": "lock", "label": "Lock" } ] },
+        { "type": "text", "id": "title", "label": "Title", "default": "Clean label" },
+        { "type": "textarea", "id": "text", "label": "Text", "default": "No fillers, no compromises. What's on the label is what's in the jar." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Revamp: Why us", "blocks": [{ "type": "feature" }, { "type": "feature" }, { "type": "feature" }, { "type": "feature" }] }]
+}
+{% endschema %}

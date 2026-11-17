@@ -1,0 +1,72 @@
+{%- liquid
+  assign sp = section.settings.summary_product
+  assign r = sp.metafields.reviews.rating.value
+  assign rc = sp.metafields.reviews.rating_count.value | default: sp.metafields.reviews.rating_count
+-%}
+<section class="rv-sec{% if section.settings.tight %} rv-sec--tight{% endif %}">
+  <div class="rv-wrap">
+    <div class="rv-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="rv-eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 class="rv-display">{{ section.settings.heading }}</h2>
+      </div>
+      {%- if section.settings.link_label != blank -%}<a class="rv-link" href="{{ section.settings.link | default: sp.url | default: '#' }}">{{ section.settings.link_label }}</a>{%- endif -%}
+    </div>
+    <div class="rv-revs">
+      {%- if r != blank -%}
+        <div class="rv-sum">
+          <b>{{ r.rating | round: 2 }}</b>
+          <div class="rv-sum__st" aria-hidden="true">★★★★★</div>
+          <p>{{ sp.title | split: '(' | first | strip | remove: ',' }}{% if rc > 0 %} · {{ rc }} verified reviews{% endif %}</p>
+          <a class="rv-btn rv-btn--light rv-btn--sm" href="{{ sp.url }}">{{ section.settings.summary_button }}</a>
+        </div>
+      {%- endif -%}
+      {%- for block in section.blocks -%}
+        {%- assign bp = block.settings.product -%}
+        <div class="rv-rev" {{ block.shopify_attributes }}>
+          <div class="rv-rev__st" aria-label="{{ block.settings.rating }} out of 5 stars">{% for i in (1..block.settings.rating) %}★{% endfor %}{% assign rest = 5 | minus: block.settings.rating %}{% for i in (1..rest) %}☆{% endfor %}</div>
+          <blockquote>{{ block.settings.text }}</blockquote>
+          <div class="rv-rev__who">
+            <span class="rv-rev__av" aria-hidden="true">{{ block.settings.name | slice: 0, 2 | upcase }}</span>
+            <div><b>{{ block.settings.name }}</b>{% if block.settings.verified %}<br><span class="rv-rev__ver">✓ Verified buyer</span>{% endif %}</div>
+          </div>
+          {%- if bp != blank -%}
+            <a class="rv-rev__prod" href="{{ bp.url }}"><span>{{ bp.featured_media.preview_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: '' }}</span>{{ bp.title | split: '(' | first | strip | remove: ',' }}</a>
+          {%- endif -%}
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Revamp: Reviews",
+  "tag": "div",
+  "class": "section",
+  "max_blocks": 6,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Reviews" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Lifters love it" },
+    { "type": "text", "id": "link_label", "label": "Link label", "default": "Read all reviews" },
+    { "type": "url", "id": "link", "label": "Link" },
+    { "type": "product", "id": "summary_product", "label": "Rating summary from product", "info": "Shows that product's average rating and review count (from the review app)." },
+    { "type": "text", "id": "summary_button", "label": "Summary button label", "default": "Shop now" },
+    { "type": "checkbox", "id": "tight", "label": "Remove top spacing", "default": true }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        { "type": "range", "id": "rating", "label": "Stars", "min": 1, "max": 5, "step": 1, "default": 5 },
+        { "type": "textarea", "id": "text", "label": "Review text", "default": "Taste is good." },
+        { "type": "text", "id": "name", "label": "Name", "default": "Customer" },
+        { "type": "checkbox", "id": "verified", "label": "Verified buyer", "default": true },
+        { "type": "product", "id": "product", "label": "Product" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Revamp: Reviews", "blocks": [{ "type": "review" }, { "type": "review" }, { "type": "review" }] }]
+}
+{% endschema %}

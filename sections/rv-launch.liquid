@@ -1,0 +1,61 @@
+{%- liquid
+  assign p = section.settings.product
+  assign img = section.settings.image
+  if img == blank and p != blank
+    assign img = p.media[1].preview_image | default: p.featured_media.preview_image
+  endif
+  assign chips = section.settings.chips | split: ','
+-%}
+<section class="rv-sec rv-launch">
+  <div class="rv-wrap rv-launch__grid">
+    <div class="rv-launch__art">
+      {%- if img != blank -%}
+        {{ img | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '500, 800, 1200', sizes: '(min-width: 990px) 46vw, 100vw', alt: p.title | escape }}
+      {%- else -%}
+        {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
+      {%- endif -%}
+    </div>
+    <div>
+      {%- if section.settings.eyebrow != blank -%}<p class="rv-eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="rv-display">{{ section.settings.heading }}</h2>
+      {%- if section.settings.text != blank -%}<div class="rv-launch__text">{{ section.settings.text }}</div>{%- endif -%}
+      {%- if section.settings.chips != blank -%}
+        <div class="rv-chips">{% for c in chips %}<span>{{ c | strip | escape }}</span>{% endfor %}</div>
+      {%- endif -%}
+      {%- if p != blank -%}
+        {%- assign v = p.selected_or_first_available_variant -%}
+        <div class="rv-price">
+          <b>{% render 'rv-money', cents: v.price %}</b>
+          {%- if v.compare_at_price > v.price -%}<s>{% render 'rv-money', cents: v.compare_at_price %}</s>{%- endif -%}
+          {%- if section.settings.price_label != blank -%}<span class="rv-badge">{{ section.settings.price_label }}</span>{%- endif -%}
+        </div>
+      {%- endif -%}
+      <div class="rv-launch__ctas">
+        <a class="rv-btn rv-btn--saffron" href="{{ section.settings.button_link | default: p.url | default: '#' }}">{{ section.settings.button_label }}</a>
+        {%- if section.settings.button_label_2 != blank -%}<a class="rv-btn rv-btn--ghost" href="{{ section.settings.button_link_2 | default: p.url | default: '#' }}">{{ section.settings.button_label_2 }}</a>{%- endif -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Revamp: Launch band",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "product", "id": "product", "label": "Product" },
+    { "type": "image_picker", "id": "image", "label": "Image", "info": "Defaults to the product's second image." },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "New launch" },
+    { "type": "inline_richtext", "id": "heading", "label": "Heading", "default": "ProMagic <em>Thandai</em>", "info": "Italic text is shown in saffron." },
+    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Premium fermented yeast protein in a real Thandai flavour. Smooth, rich and made for every day.</p>" },
+    { "type": "text", "id": "chips", "label": "Feature chips", "default": "Fermented yeast protein, Added digestive enzymes, Added vitamins & minerals", "info": "Separate with commas." },
+    { "type": "text", "id": "price_label", "label": "Price label", "default": "Launch price" },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Shop now" },
+    { "type": "url", "id": "button_link", "label": "Button link", "info": "Defaults to the product." },
+    { "type": "text", "id": "button_label_2", "label": "Second button label" },
+    { "type": "url", "id": "button_link_2", "label": "Second button link" }
+  ],
+  "presets": [{ "name": "Revamp: Launch band" }]
+}
+{% endschema %}

@@ -1,0 +1,72 @@
+<section class="rv-sec{% if section.settings.tight %} rv-sec--tight{% endif %}">
+  <div class="rv-wrap">
+    <div class="rv-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="rv-eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 class="rv-display">{{ section.settings.heading }}</h2>
+      </div>
+      {%- if section.blocks.size > 1 -%}
+        <div class="rv-tabs" role="tablist" aria-label="{{ section.settings.heading | escape }}">
+          {%- for block in section.blocks -%}
+            <button type="button" role="tab" id="RvTab-{{ block.id }}" aria-controls="RvPanel-{{ block.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" {{ block.shopify_attributes }}>{{ block.settings.label | default: block.settings.collection.title }}</button>
+          {%- endfor -%}
+        </div>
+      {%- elsif section.settings.link_label != blank -%}
+        <a class="rv-link" href="{{ section.blocks.first.settings.collection.url | default: routes.all_products_collection_url }}">{{ section.settings.link_label }}</a>
+      {%- endif -%}
+    </div>
+    {%- for block in section.blocks -%}
+      <div class="rv-tabpanel" role="tabpanel" id="RvPanel-{{ block.id }}" aria-labelledby="RvTab-{{ block.id }}" {% unless forloop.first %}hidden{% endunless %}>
+        <ul class="rv-grid">
+          {%- for product in block.settings.collection.products limit: section.settings.limit -%}
+            <li>{% render 'rv-product-card', product: product, section_id: block.id, lazy: true %}</li>
+          {%- else -%}
+            {%- for i in (1..4) -%}<li><div class="rv-card"><div class="rv-card__media">{{ 'product-1' | placeholder_svg_tag: 'placeholder-svg' }}</div><div class="rv-card__body"><h3 class="rv-card__title">Product</h3></div></div></li>{%- endfor -%}
+          {%- endfor -%}
+        </ul>
+      </div>
+    {%- endfor -%}
+  </div>
+</section>
+<script>
+  (function () {
+    var root = document.currentScript.previousElementSibling;
+    var tabs = root.querySelectorAll('[role="tab"]');
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on);
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Revamp: Product tabs",
+  "tag": "div",
+  "class": "section",
+  "max_blocks": 5,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Bestsellers" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Fan favourites" },
+    { "type": "text", "id": "link_label", "label": "Link label (one tab only)", "default": "View all" },
+    { "type": "range", "id": "limit", "label": "Products per tab", "min": 2, "max": 12, "step": 1, "default": 4 },
+    { "type": "checkbox", "id": "tight", "label": "Remove top spacing", "default": true }
+  ],
+  "blocks": [
+    {
+      "type": "tab",
+      "name": "Tab",
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "All" },
+        { "type": "collection", "id": "collection", "label": "Collection" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Revamp: Product tabs", "blocks": [{ "type": "tab" }] }]
+}
+{% endschema %}
