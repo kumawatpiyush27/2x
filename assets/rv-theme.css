@@ -339,6 +339,15 @@ variant-radios input[type=radio] + label, .product-form__input input[type=radio]
 .rv-pay { display: flex; gap: .8rem; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
 .rv-pay li { border: 1px solid rgba(244, 241, 234, .25); border-radius: .6rem; padding: .4rem .9rem; font: 700 1.1rem var(--rv-sans); color: rgba(244, 241, 234, .8); }
 
+/* Scrolling strip: two copies side by side for a seamless loop */
+.rv-strip__track > div { display: inline-flex; flex-shrink: 0; }
+
+/* Sticky add-to-cart bar (snippets/sticky-atc.liquid) in the revamp type system */
+.sticky-atc__button { font-family: var(--rv-sans) !important; font-weight: 700 !important; text-transform: none !important; letter-spacing: .01em !important; border-radius: 999px !important; color: var(--rv-bone) !important; box-shadow: none !important; height: 5rem !important; }
+.sticky-atc__title { font-family: var(--rv-display) !important; text-transform: uppercase; letter-spacing: .01em !important; }
+.sticky-atc__now { font-family: var(--rv-sans) !important; font-weight: 800 !important; }
+.sticky-atc__badge { border-radius: 999px !important; background: var(--rv-saffron-soft) !important; color: var(--rv-ink) !important; }
+
 /* WhatsApp float (layout/theme.liquid) */
 #floating-chat #chat-toggle { box-shadow: 0 6px 20px rgba(var(--rv-ink-rgb), .18) !important; }
 #floating-chat svg { width: 28px; height: 28px; }

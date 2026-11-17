@@ -50,6 +50,7 @@
     <script src="{{ 'constants.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'pubsub.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'global.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'details-disclosure.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'details-modal.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'search-form.js' | asset_url }}" defer="defer"></script>
@@ -366,6 +367,7 @@
     {% endstyle %}
 
     {{ 'base.css' | asset_url | stylesheet_tag }}
+    {{ 'rv-theme.css' | asset_url | stylesheet_tag }}
     <link rel="stylesheet" href="{{ 'component-cart-items.css' | asset_url }}" media="print" onload="this.media='all'">
 
     {%- if settings.cart_type == 'drawer' -%}
@@ -376,16 +378,11 @@
       {{ 'component-discounts.css' | asset_url | stylesheet_tag }}
     {%- endif -%}
 
-    {%- unless settings.type_body_font.system? -%}
-      {% comment %}theme-check-disable AssetPreload{% endcomment %}
-      <link rel="preload" as="font" href="{{ settings.type_body_font | font_url }}" type="font/woff2" crossorigin>
-      {% comment %}theme-check-enable AssetPreload{% endcomment %}
-    {%- endunless -%}
-    {%- unless settings.type_header_font.system? -%}
-      {% comment %}theme-check-disable AssetPreload{% endcomment %}
-      <link rel="preload" as="font" href="{{ settings.type_header_font | font_url }}" type="font/woff2" crossorigin>
-      {% comment %}theme-check-enable AssetPreload{% endcomment %}
-    {%- endunless -%}
+    {%- comment -%} Revamp fonts are self-hosted in assets/ (rv-theme.css). {%- endcomment -%}
+    {% comment %}theme-check-disable AssetPreload{% endcomment %}
+    <link rel="preload" as="font" href="{{ 'rv-manrope.woff2' | asset_url }}" type="font/woff2" crossorigin>
+    <link rel="preload" as="font" href="{{ 'rv-barlowcondensed-700.woff2' | asset_url }}" type="font/woff2" crossorigin>
+    {% comment %}theme-check-enable AssetPreload{% endcomment %}
 
     {%- if localization.available_countries.size > 1 or localization.available_languages.size > 1 -%}
       {{ 'component-localization-form.css' | asset_url | stylesheet_tag: preload: true }}
@@ -568,7 +565,7 @@ document.addEventListener("DOMContentLoaded", function() {
 <div id="floating-chat" style="position: fixed; right: 20px; z-index: 2; ">
   <!-- Icon Button -->
   <div id="chat-toggle" onclick="toggleChat()" style="background: white; width: 48px; height: 48px; border-radius: 50%; box-shadow: 0 2px 8px rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; cursor: pointer;">
-    <i id="chat-icon" class="fab fa-whatsapp" style="font-size: 30px; color: #25D366;"></i>
+    <span id="chat-icon" class="rv-chat-icon" style="color: #25D366; display: inline-flex;">{% render 'rv-icon', name: 'whatsapp' %}<svg class="rv-icon rv-chat-close" viewBox="0 0 24 24" aria-hidden="true" style="color:#121513"><path d="m6 9 6 6 6-6"/></svg></span>
   </div>
 
   <!-- Chat Popup -->
@@ -605,8 +602,8 @@ document.addEventListener("DOMContentLoaded", function() {
     <!-- Contact Button -->
 <a id="whatsapp-link" href="#" target="_blank" style="text-decoration: none;">
       <div style="background: #1c1c1c; color: white; padding: 12px 16px; border-radius: 12px; display: flex; align-items: center; justify-content: space-between; cursor: pointer; font-weight: 600; font-size: 14px;">
-        <div><i class="fab fa-whatsapp" style="margin-right: 8px;"></i> Contact Us</div>
-        <div><i class="fas fa-chevron-right"></i></div>
+        <div style="display:inline-flex;align-items:center;gap:8px">{% render 'rv-icon', name: 'whatsapp' %} Contact Us</div>
+        <div>{% render 'rv-icon', name: 'arrow' %}</div>
       </div>
     </a>
 
@@ -620,9 +617,7 @@ document.addEventListener("DOMContentLoaded", function() {
   </div>
 </div>
 
-<!-- Font Awesome -->
-<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- Font Awesome removed in the revamp: the kit returned 403 and the 100 KB CSS was only used for two icons. -->
 
 <!-- Toggle Script -->
 <script>
@@ -642,6 +637,7 @@ document.addEventListener("DOMContentLoaded", function() {
       icon.classList.add("fas", "fa-chevron-down");
     }
 
+    icon.classList.toggle("is-open", !isChatOpen);
     isChatOpen = !isChatOpen;
   }
 

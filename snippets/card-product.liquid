@@ -20,6 +20,13 @@
   Usage:
   {% render 'card-product', show_vendor: section.settings.show_vendor %}
 {% endcomment %}
+{%- comment -%}
+  Revamp: hand product cards to snippets/rv-product-card unless the card is horizontal,
+  a bulk quick-add card or an empty placeholder. Turn off in Theme settings > Revamp.
+{%- endcomment -%}
+{%- if settings.rv_cards != false and horizontal_class != true and quick_add != 'bulk' and card_product != blank and card_product != empty and card_product.handle != 'fuel-pack-creatine-100g-shaker' -%}
+  {%- render 'rv-product-card', product: card_product, section_id: section_id, lazy: lazy_load -%}
+{%- else -%}
 {%- unless skip_styles -%}
   {{ 'component-rating.css' | asset_url | stylesheet_tag }}
   {{ 'component-volume-pricing.css' | asset_url | stylesheet_tag }}
@@ -639,4 +646,5 @@
       </div>
     </div>
   </div>
+{%- endif -%}
 {%- endif -%}

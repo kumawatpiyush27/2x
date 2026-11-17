@@ -87,11 +87,11 @@
           {%- if sa_variant -%}
             <span class="sticky-atc__price">
               <span class="visually-hidden">{{ 'products.product.price.sale_price' | t }}</span>
-              <span class="sticky-atc__now">{{ sa_variant.price | money_without_trailing_zeros }}</span>
+              <span class="sticky-atc__now">{% render 'rv-money', cents: sa_variant.price %}</span>
               {%- if sa_pct > 0 -%}
                 <span class="visually-hidden">{{ 'products.product.price.regular_price' | t }}</span>
-                <s class="sticky-atc__was">{{ sa_variant.compare_at_price | money_without_trailing_zeros }}</s>
-                <span class="sticky-atc__badge">{{ sa_pct }}% OFF</span>
+                <s class="sticky-atc__was">{% render 'rv-money', cents: sa_variant.compare_at_price %}</s>
+                <span class="sticky-atc__badge">Save {{ sa_pct }}%</span>
               {%- endif -%}
             </span>
           {%- endif -%}
