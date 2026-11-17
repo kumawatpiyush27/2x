@@ -1,0 +1,64 @@
+{%- comment -%}
+  Mobile bottom navigation (replaces the Font Awesome version). Hidden on desktop and on
+  product pages while the sticky add-to-cart bar is active (body.has-sticky-atc).
+{%- endcomment -%}
+<nav class="rv-mnav" aria-label="Quick links">
+  {%- for block in section.blocks -%}
+    {%- liquid
+      assign url = block.settings.link | default: '#'
+      assign on = false
+      if request.path == url or url == request.origin | append: request.path
+        assign on = true
+      endif
+    -%}
+    <a href="{{ url }}" class="rv-mnav__a{% if on %} is-on{% endif %}" {{ block.shopify_attributes }}>
+      {%- case block.settings.icon -%}
+        {%- when 'home' -%}<svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg>
+        {%- when 'heart' -%}{% render 'rv-icon', name: 'heart' %}
+        {%- when 'grid' -%}<svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+        {%- when 'truck' -%}{% render 'rv-icon', name: 'truck' %}
+        {%- when 'user' -%}{% render 'rv-icon', name: 'user' %}
+        {%- when 'search' -%}<svg class="rv-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      {%- endcase -%}
+      <span>{{ block.settings.label }}</span>
+    </a>
+  {%- endfor -%}
+</nav>
+<style>
+  .rv-mnav { display: none; }
+  @media screen and (max-width: 749px) {
+    .rv-mnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 80; display: grid; grid-template-columns: repeat({{ section.blocks.size | at_least: 1 }}, 1fr); background: rgba(255, 253, 248, .97); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--rv-line); padding: .6rem .4rem calc(.6rem + env(safe-area-inset-bottom)); }
+    .rv-mnav__a { display: flex; flex-direction: column; align-items: center; gap: .3rem; padding: .4rem 0; color: var(--rv-muted); text-decoration: none; font: 600 1.1rem/1.2 var(--rv-sans); }
+    .rv-mnav__a .rv-icon { width: 2.2rem; height: 2.2rem; }
+    .rv-mnav__a.is-on { color: var(--rv-ink); }
+    .rv-mnav__a.is-on .rv-icon { stroke-width: 2.2; }
+    body { padding-bottom: calc(6.4rem + env(safe-area-inset-bottom)); }
+    body.has-sticky-atc .rv-mnav { display: none; }
+    body.has-sticky-atc { padding-bottom: 0; }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Revamp: Mobile bottom nav",
+  "tag": "div",
+  "class": "section",
+  "enabled_on": { "groups": ["footer"] },
+  "max_blocks": 5,
+  "settings": [],
+  "blocks": [
+    {
+      "type": "link",
+      "name": "Link",
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "Home" },
+        { "type": "url", "id": "link", "label": "Link" },
+        { "type": "select", "id": "icon", "label": "Icon", "default": "home", "options": [
+          { "value": "home", "label": "Home" }, { "value": "heart", "label": "Heart" }, { "value": "grid", "label": "Grid" },
+          { "value": "truck", "label": "Truck" }, { "value": "user", "label": "Person" }, { "value": "search", "label": "Search" } ] }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Revamp: Mobile bottom nav", "blocks": [{ "type": "link" }] }]
+}
+{% endschema %}
