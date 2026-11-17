@@ -1,0 +1,35 @@
+{%- liquid
+  assign number = section.settings.number | remove: '+' | remove: ' ' | remove: '-'
+-%}
+{%- capture wa_href -%}https://wa.me/{{ number }}?text={{ section.settings.message | url_encode }}{%- endcapture -%}
+<section class="rv-sec rv-sec--tight">
+  <div class="rv-wrap">
+    <div class="rv-club">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="rv-eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 class="rv-display">{{ section.settings.heading }}</h2>
+        {%- if section.settings.text != blank -%}<p>{{ section.settings.text }}</p>{%- endif -%}
+      </div>
+      {%- if number != blank -%}
+        <a class="rv-btn rv-btn--dark" href="{{ wa_href }}" target="_blank" rel="noopener">{% render 'rv-icon', name: 'whatsapp' %}{{ section.settings.button_label }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Revamp: WhatsApp club",
+  "tag": "div",
+  "class": "section",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The 2X club" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Launches first. On WhatsApp." },
+    { "type": "textarea", "id": "text", "label": "Text", "default": "Early access to new flavours, restock alerts and members-only offers. No spam." },
+    { "type": "text", "id": "number", "label": "WhatsApp number", "info": "With country code, digits only, e.g. 919876543210." },
+    { "type": "text", "id": "message", "label": "Pre-filled message", "default": "Hi 2X! I want to join the 2X club.", "info": "Use the opt-in keyword your WhatsApp automation listens for." },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Join on WhatsApp" }
+  ],
+  "presets": [{ "name": "Revamp: WhatsApp club" }]
+}
+{% endschema %}

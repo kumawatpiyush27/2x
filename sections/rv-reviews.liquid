@@ -27,7 +27,7 @@
           <div class="rv-rev__st" aria-label="{{ block.settings.rating }} out of 5 stars">{% for i in (1..block.settings.rating) %}★{% endfor %}{% assign rest = 5 | minus: block.settings.rating %}{% for i in (1..rest) %}☆{% endfor %}</div>
           <blockquote>{{ block.settings.text }}</blockquote>
           <div class="rv-rev__who">
-            <span class="rv-rev__av" aria-hidden="true">{{ block.settings.name | slice: 0, 2 | upcase }}</span>
+            <span class="rv-rev__av" aria-hidden="true">{{ block.settings.name | slice: 0, 1 | upcase }}</span>
             <div><b>{{ block.settings.name }}</b>{% if block.settings.verified %}<br><span class="rv-rev__ver">✓ Verified buyer</span>{% endif %}</div>
           </div>
           {%- if bp != blank -%}

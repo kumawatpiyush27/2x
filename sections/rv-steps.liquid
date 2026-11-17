@@ -1,0 +1,46 @@
+<section class="rv-sec{% if section.settings.tight %} rv-sec--tight{% endif %}">
+  <div class="rv-wrap">
+    <div class="rv-head">
+      <div>
+        {%- if section.settings.eyebrow != blank -%}<p class="rv-eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+        <h2 class="rv-display">{{ section.settings.heading }}</h2>
+      </div>
+      {%- if section.settings.note != blank -%}<span class="rv-muted">{{ section.settings.note }}</span>{%- endif -%}
+    </div>
+    <div class="rv-steps">
+      {%- for block in section.blocks -%}
+        <div class="rv-step" {{ block.shopify_attributes }}>
+          <b>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</b>
+          <h3 class="rv-display">{{ block.settings.title }}</h3>
+          <p>{{ block.settings.text }}</p>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Revamp: How to use",
+  "tag": "div",
+  "class": "section",
+  "max_blocks": 4,
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "How to use" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Three steps. One scoop." },
+    { "type": "text", "id": "note", "label": "Note", "default": "1–2 servings daily" },
+    { "type": "checkbox", "id": "tight", "label": "Remove top spacing", "default": true }
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "Add one scoop" },
+        { "type": "text", "id": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Revamp: How to use", "blocks": [{ "type": "step" }, { "type": "step" }, { "type": "step" }] }]
+}
+{% endschema %}
