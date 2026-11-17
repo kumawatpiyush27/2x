@@ -1465,7 +1465,8 @@
         "default": "scheme-1"
       }
     ]
-  },{
+  },
+  {
     "name": "Gokwik",
     "settings": [
       {
@@ -1605,6 +1606,22 @@
         "id": "btnTextClr",
         "label": "Text Color",
         "default": "#FFFFFF"
+      }
+    ]
+  },
+  {
+    "name": "Revamp",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Obsidian & Saffron redesign. Fonts are self-hosted (Barlow Condensed + Manrope) and override the Typography settings."
+      },
+      {
+        "type": "checkbox",
+        "id": "rv_cards",
+        "label": "Use the revamp product cards",
+        "default": true,
+        "info": "Applies to collection pages, search, related products and featured collections."
       }
     ]
   }

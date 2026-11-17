@@ -351,6 +351,10 @@ variant-radios input[type=radio] + label, .product-form__input input[type=radio]
 /* WhatsApp float (layout/theme.liquid) */
 #floating-chat #chat-toggle { box-shadow: 0 6px 20px rgba(var(--rv-ink-rgb), .18) !important; }
 #floating-chat svg { width: 28px; height: 28px; }
+#chat-popup svg { width: 18px; height: 18px; }
+.rv-chat-icon .rv-chat-close { display: none; }
+.rv-chat-icon.is-open svg:first-child { display: none; }
+.rv-chat-icon.is-open .rv-chat-close { display: block; }
 #chat-popup { font-family: var(--rv-sans) !important; border-radius: 18px !important; }
 
 /* ---------- Mobile ---------- */
