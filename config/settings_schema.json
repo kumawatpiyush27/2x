@@ -1463,46 +1463,6 @@
         "id": "cart_color_scheme",
         "label": "t:sections.all.colors.label",
         "default": "scheme-1"
-      },
-      {
-        "type": "header",
-        "content": "2X cart drawer"
-      },
-      {
-        "type": "text",
-        "id": "cart_drawer_perk_text",
-        "label": "Perk message",
-        "default": "Free shipping on all prepaid orders",
-        "info": "Shown in a green strip under the cart heading. Leave blank to hide."
-      },
-      {
-        "type": "collection",
-        "id": "cart_drawer_upsell_collection",
-        "label": "Recommended products collection",
-        "info": "Quick-add suggestions shown in the cart (e.g. shakers and accessories). If empty, the collection above is used. Products already in the cart, sold out or free are skipped."
-      },
-      {
-        "type": "text",
-        "id": "cart_drawer_upsell_heading",
-        "label": "Recommended products heading",
-        "default": "Complete your stack"
-      },
-      {
-        "type": "range",
-        "id": "cart_drawer_upsell_limit",
-        "min": 0,
-        "max": 8,
-        "step": 1,
-        "label": "Number of recommended products",
-        "info": "Set to 0 to hide recommendations.",
-        "default": 4
-      },
-      {
-        "type": "text",
-        "id": "cart_drawer_trust_text",
-        "label": "Message under checkout button",
-        "default": "Safe & secure checkout",
-        "info": "Leave blank to hide."
       }
     ]
   },{
