@@ -36,7 +36,8 @@
       "custom_css": [
         ".dot,button {display: none;}"
       ],
-      "settings": {}
+      "settings": {},
+      "disabled": true
     },
     "product-grid": {
       "type": "main-collection-product-grid",
@@ -145,9 +146,18 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
+    },
+    "rv_collection_hero": {
+      "type": "rv-collection-hero",
+      "settings": {
+        "show_breadcrumb": true,
+        "eyebrow": "",
+        "fact": "Free shipping on prepaid"
+      }
     }
   },
   "order": [
+    "rv_collection_hero",
     "banner",
     "slideshow_NaaDrk",
     "product-grid",

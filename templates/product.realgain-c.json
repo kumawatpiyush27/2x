@@ -142,8 +142,8 @@
         "variant_picker",
         "quantity_selector",
         "buy_buttons",
-        "custom_liquid_zwmt6H2",
         "custom_liquid_JqV6NH",
+        "custom_liquid_zwmt6H2",
         "collapsible_tab_8QwydK",
         "collapsible_tab_hpxKXM",
         "share"
@@ -363,11 +363,24 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "rv_fbt": {
+      "type": "rv-fbt",
+      "settings": {
+        "eyebrow": "Complete the stack",
+        "heading": "Frequently bought together",
+        "product_2": "creatine-monohydrate",
+        "product_3": "crystal-shaker-durable-and-sleek",
+        "total_label": "All together",
+        "button_label": "Add all to cart",
+        "tight": false
+      }
     }
   },
   "order": [
     "custom_liquid_Ji8jPz",
     "main",
+    "rv_fbt",
     "custom_liquid_DWNWNh",
     "video_E8WJmt",
     "collapsible_content_yRpLeQ",

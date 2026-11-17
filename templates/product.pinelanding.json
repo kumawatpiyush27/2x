@@ -140,6 +140,19 @@
           "settings": {
             "share_label": "Share"
           }
+        },
+        "rv_highlights": {
+          "type": "rv_highlights",
+          "settings": {
+            "text_1": "Added Ashwagandha",
+            "icon_1": "leaf",
+            "text_2": "Almost no carbs & fat",
+            "icon_2": "drop",
+            "text_3": "Added recovery formula",
+            "icon_3": "pulse",
+            "text_4": "Added vitamins & minerals",
+            "icon_4": "plus"
+          }
         }
       },
       "block_order": [
@@ -148,6 +161,7 @@
         "custom_liquid_YybNPz",
         "product-rating",
         "price",
+        "rv_highlights",
         "custom_liquid_pGXfHJ",
         "custom_liquid_xY8jX6",
         "custom_liquid_zn9CtL",
@@ -360,12 +374,63 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "rv_fbt": {
+      "type": "rv-fbt",
+      "settings": {
+        "eyebrow": "Complete the stack",
+        "heading": "Frequently bought together",
+        "product_2": "creatine-monohydrate",
+        "product_3": "crystal-shaker-durable-and-sleek",
+        "total_label": "All together",
+        "button_label": "Add all to cart",
+        "tight": false
+      }
+    },
+    "rv_steps": {
+      "type": "rv-steps",
+      "settings": {
+        "eyebrow": "How to use",
+        "heading": "Three steps. One scoop.",
+        "note": "One serving after your workout, one any other time of the day",
+        "tight": true
+      },
+      "blocks": {
+        "s1": {
+          "type": "step",
+          "settings": {
+            "title": "Take 250ml water or milk",
+            "text": "Cold works best."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "title": "Add one heaping scoop",
+            "text": "About 33g of IsoMagic."
+          }
+        },
+        "s3": {
+          "type": "step",
+          "settings": {
+            "title": "Shake or blend well",
+            "text": "Until it is completely mixed."
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ]
     }
   },
   "order": [
     "custom_liquid_rw3nrh",
     "slideshow_CmPCcg",
     "main",
+    "rv_fbt",
+    "rv_steps",
     "custom_liquid_DWNWNh",
     "video_E8WJmt",
     "collapsible_content_yRpLeQ",

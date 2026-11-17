@@ -401,6 +401,18 @@
         "padding_top": 40,
         "padding_bottom": 52
       }
+    },
+    "rv_fbt": {
+      "type": "rv-fbt",
+      "settings": {
+        "eyebrow": "Complete the stack",
+        "heading": "Frequently bought together",
+        "product_2": "creatine-monohydrate",
+        "product_3": "crystal-shaker-durable-and-sleek",
+        "total_label": "All together",
+        "button_label": "Add all to cart",
+        "tight": false
+      }
     }
   },
   "order": [
@@ -408,6 +420,7 @@
     "multicolumn_GYTPAW",
     "slideshow_FEVAGJ",
     "main",
+    "rv_fbt",
     "custom_liquid_DWNWNh",
     "video_E8WJmt",
     "collapsible_content_yRpLeQ",
