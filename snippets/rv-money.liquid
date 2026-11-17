@@ -1,0 +1,11 @@
+{%- comment -%}
+  Prints a price in whole rupees with the ₹ sign, e.g. 805003 → ₹8,050.
+  The store's catalogue prices currently carry paise (₹8,050.03); this keeps
+  the storefront consistent until those prices are rounded in Shopify admin.
+  Accepts: cents {Number}
+  Usage: {% render 'rv-money', cents: variant.price %}
+{%- endcomment -%}
+{%- liquid
+  assign rv_rounded = cents | plus: 50 | divided_by: 100 | times: 100
+  echo rv_rounded | money_without_currency | remove: '.00' | prepend: '₹'
+-%}

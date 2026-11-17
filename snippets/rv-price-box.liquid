@@ -1,0 +1,39 @@
+{%- comment -%}
+  Product-page price box: price, MRP, "Save X%", taxes note and price per kg.
+  Rendered inside the main-product price block, which Dawn re-renders on variant change.
+  Accepts: product {Object}
+{%- endcomment -%}
+{%- liquid
+  assign v = product.selected_or_first_available_variant
+  assign price = v.price
+  assign compare = v.compare_at_price | default: 0
+  assign save = 0
+  if compare > price
+    assign save = compare | minus: price | times: 100 | divided_by: compare
+  endif
+-%}
+{%- capture rv_kg -%}{% render 'rv-kg', text: v.title %}{%- endcapture -%}
+{%- assign kg = rv_kg | strip | times: 1.0 -%}
+{%- if kg == 0 -%}
+  {%- capture rv_kg -%}{% render 'rv-kg', text: product.title %}{%- endcapture -%}
+  {%- assign kg = rv_kg | strip | times: 1.0 -%}
+{%- endif -%}
+<div class="rv-pbox{% unless v.available %} rv-pbox--soldout{% endunless %}">
+  <div class="rv-pbox__row">
+    <b>{% render 'rv-money', cents: price %}</b>
+    {%- if save > 0 -%}
+      <s>MRP {% render 'rv-money', cents: compare %}</s>
+      <span class="rv-badge">Save {{ save }}%</span>
+    {%- endif -%}
+    {%- unless v.available -%}
+      <span class="rv-badge rv-badge--muted">{{ 'products.product.sold_out' | t }}</span>
+    {%- endunless -%}
+  </div>
+  <div class="rv-pbox__meta">
+    <span>{% if cart.taxes_included %}Inclusive of all taxes{% else %}{{ 'products.product.price.regular_price' | t }}{% endif %}</span>
+    {%- if kg > 0 -%}
+      {%- assign per_kg = price | divided_by: kg | round -%}
+      <span><strong>{% render 'rv-money', cents: per_kg %}/kg</strong></span>
+    {%- endif -%}
+  </div>
+</div>

@@ -1,0 +1,32 @@
+{%- comment -%}
+  Finds a pack weight in a title such as "IsoMagic (Pineapple-2kg)", "450g" or "1 kg"
+  and prints it in kilograms (2.0, 0.45). Prints nothing when no weight is found.
+  Accepts: text {String}
+  Usage: {%- capture kg -%}{% render 'rv-kg', text: product.title %}{%- endcapture -%}
+{%- endcomment -%}
+{%- liquid
+  assign rv_t = text | downcase | replace: '(', ' ' | replace: ')', ' ' | replace: '-', ' ' | replace: ',', ' ' | replace: '|', ' ' | replace: '/', ' '
+  assign rv_words = rv_t | split: ' '
+  assign rv_kg = 0
+  assign rv_prev = ''
+  for w in rv_words
+    assign rv_first = w | slice: 0, 1
+    assign rv_last2 = w | slice: -2, 2
+    assign rv_last1 = w | slice: -1, 1
+    if w == 'kg' and rv_prev != ''
+      assign rv_kg = rv_prev | times: 1.0
+    elsif w == 'g' and rv_prev != ''
+      assign rv_kg = rv_prev | times: 1.0 | divided_by: 1000
+    elsif '0123456789' contains rv_first
+      if rv_last2 == 'kg'
+        assign rv_kg = w | remove: 'kg' | times: 1.0
+      elsif rv_last1 == 'g'
+        assign rv_kg = w | remove: 'g' | times: 1.0 | divided_by: 1000
+      endif
+    endif
+    assign rv_prev = w
+  endfor
+  if rv_kg > 0
+    echo rv_kg
+  endif
+-%}

@@ -1,0 +1,122 @@
+{%- comment -%}
+  Revamp product card. Splits "Name (Flavour-Size)" titles into a name and a
+  "Flavour · Size" line, shows rating, Save %, whole-rupee price and price per kg,
+  and a quick add-to-cart that uses Dawn's <product-form> (so the cart app keeps
+  intercepting it like the old cards).
+  Accepts:
+  - product {Object}
+  - section_id {String} keeps form ids unique per section
+  - lazy {Boolean} lazy-load the image (default true)
+  - hide_cta {Boolean}
+  Usage: {% render 'rv-product-card', product: product, section_id: section.id %}
+{%- endcomment -%}
+{%- liquid
+  assign p = product
+  assign v = p.selected_or_first_available_variant
+  assign name = p.title
+  assign sub = ''
+  if p.title contains '('
+    assign rv_parts = p.title | split: '('
+    assign name = rv_parts.first | strip
+    assign rv_last = name | slice: -1, 1
+    if rv_last == ','
+      assign name = name | remove_last: ','
+    endif
+    assign sub = rv_parts.last | remove: ')' | replace: '-', ' · ' | strip
+  elsif p.variants.size > 1
+    assign sub = p.variants.size | append: ' options'
+  endif
+  assign save = 0
+  if v.compare_at_price > v.price
+    assign save = v.compare_at_price | minus: v.price | times: 100 | divided_by: v.compare_at_price
+  endif
+  assign rating = p.metafields.reviews.rating.value
+  assign rating_count = p.metafields.reviews.rating_count.value | default: p.metafields.reviews.rating_count
+  assign tagline = p.metafields.custom.card_tagline.value
+  assign tags = p.tags | join: ',' | downcase
+  assign label = ''
+  if tags contains 'bestseller'
+    assign label = 'Bestseller'
+  elsif tags contains 'new'
+    assign label = 'New'
+  endif
+  assign img = p.featured_media.preview_image
+  assign img2 = p.media[1].preview_image
+  assign form_id = 'rv-card-' | append: section_id | append: '-' | append: p.id
+  assign loading = 'lazy'
+  if lazy == false
+    assign loading = 'eager'
+  endif
+-%}
+{%- capture rv_kg -%}{% render 'rv-kg', text: p.title %}{%- endcapture -%}
+{%- assign kg = rv_kg | strip | times: 1.0 -%}
+<div class="rv-card">
+  <a class="rv-card__media" href="{{ p.url }}" tabindex="-1" aria-hidden="true">
+    <span class="rv-card__badges">
+      {%- if p.available == false -%}
+        <span class="rv-badge rv-badge--muted">{{ 'products.product.sold_out' | t }}</span>
+      {%- elsif save > 0 -%}
+        <span class="rv-badge">Save {{ save }}%</span>
+      {%- else -%}
+        <span></span>
+      {%- endif -%}
+      {%- if label != '' -%}<span class="rv-badge rv-badge--light">{{ label }}</span>{%- endif -%}
+    </span>
+    {%- if img -%}
+      {{ img | image_url: width: 720 | image_tag: loading: loading, widths: '300, 450, 600, 720', sizes: '(min-width: 990px) 25vw, 50vw', alt: p.title | escape }}
+      {%- if img2 -%}
+        {{ img2 | image_url: width: 720 | image_tag: loading: 'lazy', widths: '300, 450, 600, 720', sizes: '(min-width: 990px) 25vw, 50vw', alt: '' }}
+      {%- endif -%}
+    {%- else -%}
+      {{ 'product-1' | placeholder_svg_tag: 'placeholder-svg' }}
+    {%- endif -%}
+  </a>
+  <div class="rv-card__body">
+    {%- if rating != blank -%}
+      <div class="rv-stars">
+        {%- assign rv_full = rating.rating | round -%}
+        <i aria-hidden="true">{% for i in (1..rv_full) %}★{% endfor %}</i>{{ rating.rating | round: 2 }}
+        {%- if rating_count > 0 %} <span>({{ rating_count }})</span>{% endif -%}
+        <span class="visually-hidden">{{ 'accessibility.star_reviews_info' | t: rating_value: rating.rating, rating_max: rating.scale_max }}</span>
+      </div>
+    {%- elsif tagline != blank -%}
+      <div class="rv-card__tag">{{ tagline }}</div>
+    {%- endif -%}
+    <h3 class="rv-card__title"><a href="{{ p.url }}" id="title-{{ section_id }}-{{ p.id }}">{{ name | escape }}</a></h3>
+    {%- if sub != '' -%}<div class="rv-card__var">{{ sub | escape }}</div>{%- endif -%}
+    <div class="rv-price">
+      <b>{% render 'rv-money', cents: v.price %}</b>
+      {%- if save > 0 -%}<s>{% render 'rv-money', cents: v.compare_at_price %}</s>{%- endif -%}
+      {%- if kg > 0 -%}
+        {%- assign per_kg = v.price | divided_by: kg | round -%}
+        <small>{% render 'rv-money', cents: per_kg %}/kg</small>
+      {%- endif -%}
+    </div>
+    {%- unless hide_cta -%}
+      <div class="rv-card__cta">
+        {%- if p.available and p.variants.size == 1 -%}
+          <product-form data-section-id="{{ section_id }}">
+            {%- form 'product', p, id: form_id, class: 'form', novalidate: 'novalidate', data-type: 'add-to-cart-form' -%}
+              <input type="hidden" name="id" value="{{ v.id }}" class="product-variant-id">
+              <button
+                id="{{ form_id }}-submit"
+                type="submit"
+                name="add"
+                class="rv-btn rv-btn--line rv-btn--sm quick-add__submit"
+                aria-haspopup="dialog"
+                aria-labelledby="{{ form_id }}-submit title-{{ section_id }}-{{ p.id }}"
+              >
+                <span>{{ 'products.product.add_to_cart' | t }}</span>
+                {%- render 'loading-spinner' -%}
+              </button>
+            {%- endform -%}
+          </product-form>
+        {%- elsif p.available -%}
+          <a class="rv-btn rv-btn--line rv-btn--sm" href="{{ p.url }}">{{ 'products.product.choose_options' | t }}</a>
+        {%- else -%}
+          <a class="rv-btn rv-btn--line rv-btn--sm" href="{{ p.url }}" aria-disabled="true">{{ 'products.product.sold_out' | t }}</a>
+        {%- endif -%}
+      </div>
+    {%- endunless -%}
+  </div>
+</div>
