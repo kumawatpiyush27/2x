@@ -3,14 +3,7 @@
   "Add all" posts every in-stock item to /cart/add.js in one request, then opens the
   cart app's drawer (Corner Cart) or falls back to the cart page.
 {%- endcomment -%}
-{%- liquid
-  assign items = ''
-  assign p1 = section.settings.product_1 | default: product
-  assign list = '' | split: ''
-  if p1 != blank
-    assign list = list | concat: p1 | split: '§§'
-  endif
--%}
+{%- assign p1 = section.settings.product_1 | default: product -%}
 {%- capture rv_ids -%}{%- if p1 != blank and p1.available -%}{{ p1.selected_or_first_available_variant.id }},{%- endif -%}{%- if section.settings.product_2 != blank and section.settings.product_2.available -%}{{ section.settings.product_2.selected_or_first_available_variant.id }},{%- endif -%}{%- if section.settings.product_3 != blank and section.settings.product_3.available -%}{{ section.settings.product_3.selected_or_first_available_variant.id }}{%- endif -%}{%- endcapture -%}
 {%- liquid
   assign total = 0
