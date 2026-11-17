@@ -747,6 +747,8 @@
       {{ product | structured_data }}
     </script>
   </div>
+
+  {%- render 'sticky-atc', product: product, product_form_id: product_form_id -%}
 </product-info>
 
 {% schema %}
@@ -757,6 +759,418 @@
   "blocks": [
     {
       "type": "@app"
+    },
+    {
+      "type": "rv_family",
+      "name": "Revamp: Flavour & size",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "flavour_heading",
+          "label": "Flavour heading",
+          "default": "Flavour"
+        },
+        {
+          "type": "header",
+          "content": "Flavour 1"
+        },
+        {
+          "type": "text",
+          "id": "flavour_1_label",
+          "label": "Label"
+        },
+        {
+          "type": "image_picker",
+          "id": "flavour_1_image",
+          "label": "Image",
+          "info": "Defaults to the product image."
+        },
+        {
+          "type": "product",
+          "id": "flavour_1_product",
+          "label": "Product"
+        },
+        {
+          "type": "header",
+          "content": "Flavour 2"
+        },
+        {
+          "type": "text",
+          "id": "flavour_2_label",
+          "label": "Label"
+        },
+        {
+          "type": "image_picker",
+          "id": "flavour_2_image",
+          "label": "Image",
+          "info": "Defaults to the product image."
+        },
+        {
+          "type": "product",
+          "id": "flavour_2_product",
+          "label": "Product"
+        },
+        {
+          "type": "header",
+          "content": "Flavour 3"
+        },
+        {
+          "type": "text",
+          "id": "flavour_3_label",
+          "label": "Label"
+        },
+        {
+          "type": "image_picker",
+          "id": "flavour_3_image",
+          "label": "Image",
+          "info": "Defaults to the product image."
+        },
+        {
+          "type": "product",
+          "id": "flavour_3_product",
+          "label": "Product"
+        },
+        {
+          "type": "header",
+          "content": "Flavour 4"
+        },
+        {
+          "type": "text",
+          "id": "flavour_4_label",
+          "label": "Label"
+        },
+        {
+          "type": "image_picker",
+          "id": "flavour_4_image",
+          "label": "Image",
+          "info": "Defaults to the product image."
+        },
+        {
+          "type": "product",
+          "id": "flavour_4_product",
+          "label": "Product"
+        },
+        {
+          "type": "header",
+          "content": "Sizes"
+        },
+        {
+          "type": "text",
+          "id": "size_heading",
+          "label": "Size heading",
+          "default": "Size"
+        },
+        {
+          "type": "text",
+          "id": "best_label",
+          "label": "Best value tag",
+          "default": "Best value",
+          "info": "Shown on the size with the lowest price per kg. Size labels must contain the weight, e.g. 1kg or 450g."
+        },
+        {
+          "type": "text",
+          "id": "size_1_label",
+          "label": "Size 1 label"
+        },
+        {
+          "type": "product",
+          "id": "size_1_product",
+          "label": "Size 1 product"
+        },
+        {
+          "type": "text",
+          "id": "size_2_label",
+          "label": "Size 2 label"
+        },
+        {
+          "type": "product",
+          "id": "size_2_product",
+          "label": "Size 2 product"
+        },
+        {
+          "type": "text",
+          "id": "size_3_label",
+          "label": "Size 3 label"
+        },
+        {
+          "type": "product",
+          "id": "size_3_product",
+          "label": "Size 3 product"
+        },
+        {
+          "type": "text",
+          "id": "size_4_label",
+          "label": "Size 4 label"
+        },
+        {
+          "type": "product",
+          "id": "size_4_product",
+          "label": "Size 4 product"
+        }
+      ]
+    },
+    {
+      "type": "rv_stats",
+      "name": "Revamp: Key stats",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "value_1",
+          "label": "Stat value",
+          "info": "For example 27.6g"
+        },
+        {
+          "type": "text",
+          "id": "label_1",
+          "label": "Stat label",
+          "default": "protein per scoop"
+        },
+        {
+          "type": "text",
+          "id": "servings",
+          "label": "Servings per pack",
+          "info": "Numbers only. Also used to calculate price per serving."
+        },
+        {
+          "type": "text",
+          "id": "servings_label",
+          "label": "Servings label",
+          "default": "servings per pack"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_per_serving",
+          "label": "Show price per serving",
+          "default": true
+        },
+        {
+          "type": "text",
+          "id": "per_serving_label",
+          "label": "Price per serving label",
+          "default": "per serving"
+        }
+      ]
+    },
+    {
+      "type": "rv_highlights",
+      "name": "Revamp: Highlights",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "text_1",
+          "label": "Highlight 1"
+        },
+        {
+          "type": "select",
+          "id": "icon_1",
+          "label": "Icon 1",
+          "options": [
+            {
+              "value": "leaf",
+              "label": "Leaf"
+            },
+            {
+              "value": "drop",
+              "label": "Drop"
+            },
+            {
+              "value": "pulse",
+              "label": "Pulse"
+            },
+            {
+              "value": "plus",
+              "label": "Plus"
+            },
+            {
+              "value": "bolt",
+              "label": "Bolt"
+            },
+            {
+              "value": "shield",
+              "label": "Shield"
+            },
+            {
+              "value": "flask",
+              "label": "Lab flask"
+            },
+            {
+              "value": "star",
+              "label": "Star"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "check",
+              "label": "Check"
+            }
+          ],
+          "default": "leaf"
+        },
+        {
+          "type": "text",
+          "id": "text_2",
+          "label": "Highlight 2"
+        },
+        {
+          "type": "select",
+          "id": "icon_2",
+          "label": "Icon 2",
+          "options": [
+            {
+              "value": "leaf",
+              "label": "Leaf"
+            },
+            {
+              "value": "drop",
+              "label": "Drop"
+            },
+            {
+              "value": "pulse",
+              "label": "Pulse"
+            },
+            {
+              "value": "plus",
+              "label": "Plus"
+            },
+            {
+              "value": "bolt",
+              "label": "Bolt"
+            },
+            {
+              "value": "shield",
+              "label": "Shield"
+            },
+            {
+              "value": "flask",
+              "label": "Lab flask"
+            },
+            {
+              "value": "star",
+              "label": "Star"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "check",
+              "label": "Check"
+            }
+          ],
+          "default": "drop"
+        },
+        {
+          "type": "text",
+          "id": "text_3",
+          "label": "Highlight 3"
+        },
+        {
+          "type": "select",
+          "id": "icon_3",
+          "label": "Icon 3",
+          "options": [
+            {
+              "value": "leaf",
+              "label": "Leaf"
+            },
+            {
+              "value": "drop",
+              "label": "Drop"
+            },
+            {
+              "value": "pulse",
+              "label": "Pulse"
+            },
+            {
+              "value": "plus",
+              "label": "Plus"
+            },
+            {
+              "value": "bolt",
+              "label": "Bolt"
+            },
+            {
+              "value": "shield",
+              "label": "Shield"
+            },
+            {
+              "value": "flask",
+              "label": "Lab flask"
+            },
+            {
+              "value": "star",
+              "label": "Star"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "check",
+              "label": "Check"
+            }
+          ],
+          "default": "pulse"
+        },
+        {
+          "type": "text",
+          "id": "text_4",
+          "label": "Highlight 4"
+        },
+        {
+          "type": "select",
+          "id": "icon_4",
+          "label": "Icon 4",
+          "options": [
+            {
+              "value": "leaf",
+              "label": "Leaf"
+            },
+            {
+              "value": "drop",
+              "label": "Drop"
+            },
+            {
+              "value": "pulse",
+              "label": "Pulse"
+            },
+            {
+              "value": "plus",
+              "label": "Plus"
+            },
+            {
+              "value": "bolt",
+              "label": "Bolt"
+            },
+            {
+              "value": "shield",
+              "label": "Shield"
+            },
+            {
+              "value": "flask",
+              "label": "Lab flask"
+            },
+            {
+              "value": "star",
+              "label": "Star"
+            },
+            {
+              "value": "heart",
+              "label": "Heart"
+            },
+            {
+              "value": "check",
+              "label": "Check"
+            }
+          ],
+          "default": "plus"
+        }
+      ]
     },
     {
       "type": "launch_badge",
@@ -2239,6 +2653,30 @@
       "id": "enable_sticky_info",
       "default": true,
       "label": "t:sections.main-product.settings.enable_sticky_info.label"
+    },
+    {
+      "type": "header",
+      "content": "Sticky add to cart"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_sticky_atc",
+      "default": true,
+      "label": "Show sticky add to cart bar",
+      "info": "Slides up from the bottom once the customer scrolls past the main Add to cart button."
+    },
+    {
+      "type": "checkbox",
+      "id": "sticky_atc_desktop",
+      "default": true,
+      "label": "Show on desktop and tablet"
+    },
+    {
+      "type": "checkbox",
+      "id": "sticky_atc_quantity",
+      "default": true,
+      "label": "Show quantity selector on desktop and tablet",
+      "info": "Requires the Quantity selector block."
     },
     {
       "type": "color_scheme",
