@@ -78,7 +78,8 @@
           "type": "custom_liquid",
           "settings": {
             "custom_liquid": "<div class=\"variant-options\">\n\n  <!-- Pineapple variant -->\n  <div class=\"variant-option \" onclick=\"redirectToVariant('https://2xnutrition.com/products/powerhouse-blueberry-450g')\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/blueberry_2.webp?v=1769150478\" alt=\"Masala \">\n    <p>Blueberry</p>\n  </div>\n\n  <!-- Chocolate variant -->\n  <div class=\"variant-option selected \" onclick=\"redirectToVariant('https://2xnutrition.com/products/powerhouse-mango-450g')\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Mango_Icon_c06ce3a6-703b-4238-98ca-fba307a72091.webp?v=1749282124\" alt=\"Mango\">\n    <p>Mango</p>\n  </div>\n<div class=\"variant-option \" onclick=\"redirectToVariant('https://2xnutrition.com/products/powerhousemasala-lemonade-450g')\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0697/0408/9657/files/Lemon_Icon_fb474ea8-3436-425e-a76c-7929d0c7d25a.webp?v=1749282124\" alt=\"Mango\">\n    <p>Masala lemon</p>\n  </div>\n</div>\n\n<style>\n  .variant-options {\n    display: flex;\n    justify-content: flex-start; /* Align items to the left */\n    gap: 20px;\n  }\n\n  .variant-option {\n    text-align: center;\n    border: 2px solid rgba(0, 0, 0, 0.2); /* Default light black border */\n    padding: 10px;\n    border-radius: 8px;\n    transition: border-color 0.3s ease;\n    cursor: pointer;\n  }\n\n  .variant-option img {\n    width: 100px;\n    height: 100px;\n    object-fit: cover;\n    border-radius: 50%;\n  }\n\n  .variant-option p {\n    margin-top: 10px;\n    font-size: 16px;\n    font-weight: bold;\n  }\n\n  /* Highlight selected option */\n  .variant-option.selected {\n    border-color: black; /* Solid black for Pineapple */\n\n  }\n\n  .variant-option:hover,\n  .variant-option:focus {\n    border-color: black; /* Solid black on hover */\n  }\n\n  @media (max-width: 768px) {\n    .variant-options {\n      flex-wrap: wrap; /* Allow wrapping on smaller screens */\n      gap: 10px; /* Reduce gap between options */\n    }\n  \n    .variant-option img {\n      width: 80px; /* Slightly smaller images on mobile */\n      height: 80px;\n    }\n    .variant-option p {\n      font-size: 14px; /* Smaller text size */\n    }\n\n  }\n</style>\n\n<script>\n  function redirectToVariant(url) {\n    window.location.href = url;\n  }\n</script>"
-          }
+          },
+          "disabled": true
         },
         "custom_liquid_AJF7kj": {
           "type": "custom_liquid",
@@ -153,6 +154,23 @@
           "settings": {
             "share_label": "Share"
           }
+        },
+        "rv_family": {
+          "type": "rv_family",
+          "settings": {
+            "flavour_heading": "Flavour",
+            "size_heading": "Size",
+            "best_label": "Best value",
+            "flavour_1_label": "Blueberry",
+            "flavour_1_image": "shopify://shop_images/blueberry_2.webp",
+            "flavour_1_product": "powerhouse-high-performance-pre-workout-blueberry-450g",
+            "flavour_2_label": "Mango",
+            "flavour_2_image": "shopify://shop_images/Mango_Icon_c06ce3a6-703b-4238-98ca-fba307a72091.webp",
+            "flavour_2_product": "powerhouse-energy-supplement",
+            "flavour_3_label": "Masala lemon",
+            "flavour_3_image": "shopify://shop_images/Lemon_Icon_fb474ea8-3436-425e-a76c-7929d0c7d25a.webp",
+            "flavour_3_product": "powerhouse-masala-lemonade-450g"
+          }
         }
       },
       "block_order": [
@@ -162,6 +180,7 @@
         "product-rating",
         "price",
         "custom_liquid_Mgdqme",
+        "rv_family",
         "custom_liquid_4E86ak",
         "custom_liquid_AJF7kj",
         "custom_liquid_xY8jX6",
