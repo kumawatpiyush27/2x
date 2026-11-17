@@ -6,8 +6,9 @@
   {%- for block in section.blocks -%}
     {%- liquid
       assign url = block.settings.link | default: '#'
+      assign full = request.origin | append: request.path
       assign on = false
-      if request.path == url or url == request.origin | append: request.path
+      if request.path == url or url == full
         assign on = true
       endif
     -%}
