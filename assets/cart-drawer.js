@@ -5,6 +5,57 @@ class CartDrawer extends HTMLElement {
     this.addEventListener('keyup', (evt) => evt.code === 'Escape' && this.close());
     this.querySelector('#CartDrawer-Overlay').addEventListener('click', this.close.bind(this));
     this.setHeaderCartIconAccessibility();
+
+    // Recommended-product quick add. Delegated on the persistent <cart-drawer> element because
+    // the drawer's inner HTML is re-rendered after every cart change.
+    this.addEventListener('click', (event) => {
+      const button = event.target.closest('[data-cdx-add]');
+      if (button) this.quickAdd(button);
+    });
+  }
+
+  quickAdd(button) {
+    if (button.getAttribute('aria-disabled') === 'true') return;
+    button.setAttribute('aria-disabled', 'true');
+    button.classList.add('is-loading');
+
+    const variantId = Number(button.dataset.cdxAdd);
+    const body = JSON.stringify({
+      items: [{ id: variantId, quantity: 1 }],
+      sections: this.getSectionsToRender().map((section) => section.id),
+      sections_url: window.location.pathname,
+    });
+
+    fetch(`${routes.cart_add_url}`, { ...fetchConfig(), body })
+      .then((response) => response.json())
+      .then((response) => {
+        if (response.status) {
+          this.showQuickAddError(button, response.description || response.message || window.cartStrings.error);
+          return;
+        }
+        this.classList.remove('is-empty');
+        this.renderContents(response);
+        publish(PUB_SUB_EVENTS.cartUpdate, { source: 'cart-drawer', productVariantId: variantId, cartData: response });
+      })
+      .catch(() => this.showQuickAddError(button, window.cartStrings.error))
+      .finally(() => {
+        // On success the button has already been replaced by the re-render; this only matters on error.
+        button.classList.remove('is-loading');
+        button.removeAttribute('aria-disabled');
+      });
+  }
+
+  showQuickAddError(button, message) {
+    const card = button.closest('.cdx-upsell__card');
+    if (!card) return;
+    let error = card.querySelector('.cdx-upsell__error');
+    if (!error) {
+      error = document.createElement('p');
+      error.className = 'cdx-upsell__error';
+      error.setAttribute('role', 'alert');
+      card.appendChild(error);
+    }
+    error.textContent = message;
   }
 
   setHeaderCartIconAccessibility() {
@@ -37,9 +88,9 @@ class CartDrawer extends HTMLElement {
     this.addEventListener(
       'transitionend',
       () => {
-        const containerToTrapFocusOn = this.classList.contains('is-empty')
-          ? this.querySelector('.drawer__inner-empty')
-          : document.getElementById('CartDrawer');
+        // The 2X drawer keeps its header (and close button) visible in the empty state too,
+        // so focus is always trapped on the whole drawer.
+        const containerToTrapFocusOn = document.getElementById('CartDrawer');
         const focusElement = this.querySelector('.drawer__inner') || this.querySelector('.drawer__close');
         trapFocus(containerToTrapFocusOn, focusElement);
       },

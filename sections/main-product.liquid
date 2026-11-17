@@ -741,6 +741,8 @@
       {{ product | structured_data }}
     </script>
   </div>
+
+  {%- render 'sticky-atc', product: product, product_form_id: product_form_id -%}
 </product-info>
 
 {% schema %}
@@ -2233,6 +2235,30 @@
       "id": "enable_sticky_info",
       "default": true,
       "label": "t:sections.main-product.settings.enable_sticky_info.label"
+    },
+    {
+      "type": "header",
+      "content": "Sticky add to cart"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_sticky_atc",
+      "default": true,
+      "label": "Show sticky add to cart bar",
+      "info": "Slides up from the bottom once the customer scrolls past the main Add to cart button."
+    },
+    {
+      "type": "checkbox",
+      "id": "sticky_atc_desktop",
+      "default": true,
+      "label": "Show on desktop and tablet"
+    },
+    {
+      "type": "checkbox",
+      "id": "sticky_atc_quantity",
+      "default": true,
+      "label": "Show quantity selector on desktop and tablet",
+      "info": "Requires the Quantity selector block."
     },
     {
       "type": "color_scheme",

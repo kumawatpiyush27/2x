@@ -1,0 +1,132 @@
+{% comment %}
+  2X sticky add-to-cart bar for the main product section.
+
+  Slides up from the bottom once the customer scrolls past the main "Add to cart" button.
+  Clicking it presses the real product-form button, so variant, quantity, GoKwik tracking,
+  error handling and the cart drawer all keep a single source of truth.
+
+  The button intentionally has no name="add" and no .product-form__submit class:
+  GoKwik's scripts look for the first `button[name='add']` / `.product-form__submit` in the page.
+
+  Reads the main-product section settings enable_sticky_atc, sticky_atc_desktop and
+  sticky_atc_quantity, and renders nothing when the section has no Buy buttons block.
+
+  Accepts:
+  - product: {Object} product object
+  - product_form_id: {String} id of the main product form
+
+  Usage:
+  {% render 'sticky-atc', product: product, product_form_id: product_form_id %}
+{% endcomment %}
+
+{%- liquid
+  assign sa_buy_blocks = section.blocks | where: 'type', 'buy_buttons'
+  assign sa_enabled = true
+  if section.settings.enable_sticky_atc == false or sa_buy_blocks.size == 0 or product.gift_card?
+    assign sa_enabled = false
+  endif
+
+  assign sa_qty_blocks = section.blocks | where: 'type', 'quantity_selector'
+  assign show_quantity = false
+  if section.settings.sticky_atc_quantity and sa_qty_blocks.size > 0
+    assign show_quantity = true
+  endif
+  assign desktop = section.settings.sticky_atc_desktop
+
+  assign sa_variant = product.selected_or_first_available_variant
+  assign sa_media = product.featured_media
+  if sa_variant.featured_media
+    assign sa_media = sa_variant.featured_media
+  endif
+
+  assign sa_label = 'products.product.add_to_cart' | t
+  assign sa_disabled = false
+  if sa_variant == null
+    assign sa_label = 'products.product.unavailable' | t
+    assign sa_disabled = true
+  elsif sa_variant.available == false
+    assign sa_label = 'products.product.sold_out' | t
+    assign sa_disabled = true
+  endif
+
+  assign sa_pct = 0
+  if sa_variant.compare_at_price > sa_variant.price
+    assign sa_pct = sa_variant.compare_at_price | minus: sa_variant.price | times: 100 | divided_by: sa_variant.compare_at_price
+  endif
+-%}
+
+{%- if sa_enabled -%}
+{{ 'component-sticky-atc.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'sticky-atc.js' | asset_url }}" defer="defer"></script>
+
+<sticky-atc
+  id="StickyAtc-{{ section.id }}"
+  class="sticky-atc quick-add-hidden{% unless desktop %} sticky-atc--mobile-only{% endunless %}"
+  data-section="{{ section.id }}"
+  data-form="{{ product_form_id }}"
+  aria-hidden="true"
+  inert
+>
+  <div class="sticky-atc__inner">
+    <div class="sticky-atc__product" id="StickyAtc-Info-{{ section.id }}">
+      <div class="sticky-atc__media">
+        {%- if sa_media -%}
+          {{
+            sa_media
+            | image_url: width: 160
+            | image_tag: loading: 'lazy', widths: '80, 160', sizes: '60px', alt: '', class: 'sticky-atc__img'
+          }}
+        {%- endif -%}
+      </div>
+      <div class="sticky-atc__text">
+        <p class="sticky-atc__title">{{ product.title | escape }}</p>
+        <div class="sticky-atc__meta">
+          {%- unless product.has_only_default_variant or sa_variant == null -%}
+            <span class="sticky-atc__variant">{{ sa_variant.title | escape }}</span>
+          {%- endunless -%}
+          {%- if sa_variant -%}
+            <span class="sticky-atc__price">
+              <span class="visually-hidden">{{ 'products.product.price.sale_price' | t }}</span>
+              <span class="sticky-atc__now">{{ sa_variant.price | money_without_trailing_zeros }}</span>
+              {%- if sa_pct > 0 -%}
+                <span class="visually-hidden">{{ 'products.product.price.regular_price' | t }}</span>
+                <s class="sticky-atc__was">{{ sa_variant.compare_at_price | money_without_trailing_zeros }}</s>
+                <span class="sticky-atc__badge">{{ sa_pct }}% OFF</span>
+              {%- endif -%}
+            </span>
+          {%- endif -%}
+        </div>
+      </div>
+    </div>
+
+    <div class="sticky-atc__actions">
+      {%- if show_quantity -%}
+        <div class="sticky-atc__qty" role="group" aria-label="{{ 'products.product.quantity.label' | t }}">
+          <button type="button" data-sa-qty="minus" aria-label="{{ 'products.product.quantity.decrease' | t: product: product.title | escape }}">
+            <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M2 6h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+          <span class="sticky-atc__qty-value" aria-live="polite">1</span>
+          <button type="button" data-sa-qty="plus" aria-label="{{ 'products.product.quantity.increase' | t: product: product.title | escape }}">
+            <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false"><path d="M2 6h8M6 2v8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      {%- endif -%}
+
+      <button
+        type="button"
+        class="sticky-atc__button"
+        aria-haspopup="dialog"
+        {% if sa_disabled %}
+          disabled
+        {% endif %}
+      >
+        <svg class="sticky-atc__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 8h14l-1.2 11.1A2 2 0 0 1 15.8 21H8.2a2 2 0 0 1-2-1.9z"/><path d="M9 11V7a3 3 0 0 1 6 0v4"/></svg>
+        <span class="sticky-atc__label">{{ sa_label }}</span>
+        <span class="sticky-atc__spinner" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <span class="sticky-atc__error" role="alert"></span>
+</sticky-atc>
+{%- endif -%}
