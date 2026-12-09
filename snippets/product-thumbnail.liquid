@@ -15,6 +15,7 @@
   - media_fit: {String} Method ("contain" or "cover") to fit image into container
   - media_width: {Float} The width percentage that the media column occupies on desktop.
   - lazy_load: {Boolean} Image should be lazy loaded. Default: true (optional)
+  - share_block: {Object} Share block (optional). When passed, renders a round share button on the top right of the media. Needs 'gallery-share.js'.
 
   Usage:
   {% render 'product-thumbnail',
@@ -168,5 +169,28 @@
     {%- else -%}
       </deferred-media>
     {%- endif -%}
+  {%- endif -%}
+
+  {%- if share_block -%}
+    {%- liquid
+      assign share_default_label = 'products.product.share' | t
+      assign share_label = share_block.settings.share_label | default: share_default_label
+    -%}
+    <gallery-share
+      class="gallery-share quick-add-hidden"
+      data-url="{{ product.url | prepend: request.origin }}"
+      data-title="{{ product.title | escape }}"
+      data-copied-message="{{ 'general.share.success_message' | t | escape }}"
+      {% if position == 1 %}
+        {{ share_block.shopify_attributes }}
+      {% endif %}
+    >
+      <button type="button" class="gallery-share__button" aria-label="{{ share_label | escape }}">
+        <span class="svg-wrapper">
+          {{- 'icon-share-nodes.svg' | inline_asset_content -}}
+        </span>
+      </button>
+      <span class="gallery-share__message" role="status" hidden></span>
+    </gallery-share>
   {%- endif -%}
 </div>

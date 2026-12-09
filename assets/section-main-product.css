@@ -1544,3 +1544,102 @@ a.product__text {
   100% { transform: scale(1); }
 }
 
+
+/* Share button floating on the top right of each product gallery image */
+.gallery-share {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  z-index: 2;
+  display: block;
+}
+
+.gallery-share__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 4.4rem;
+  height: 4.4rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: #fff;
+  color: rgb(var(--color-foreground));
+  box-shadow: 0 0.2rem 1rem rgba(0, 0, 0, 0.14);
+  cursor: pointer;
+  transition: transform var(--duration-short) ease, box-shadow var(--duration-short) ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.gallery-share__button .svg-wrapper {
+  width: 2.2rem;
+  height: 2.2rem;
+}
+
+.gallery-share__button:active {
+  transform: scale(0.94);
+}
+
+.gallery-share__button:focus-visible {
+  outline: 0.2rem solid rgba(var(--color-foreground), 0.5);
+  outline-offset: 0.3rem;
+}
+
+@media (hover: hover) {
+  .gallery-share__button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0.3rem 1.4rem rgba(0, 0, 0, 0.2);
+  }
+}
+
+/* "Link copied" note, shown beside the button where the native share sheet is not available */
+.gallery-share__message {
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 0.8rem);
+  transform: translateY(-50%);
+  padding: 0.6rem 1.2rem;
+  border-radius: 10rem;
+  background-color: rgb(var(--color-foreground));
+  color: rgb(var(--color-background));
+  font-size: 1.2rem;
+  line-height: 1.4;
+  letter-spacing: 0.04rem;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.gallery-share__message[hidden] {
+  display: none;
+}
+
+/* Keep the corner clear once a video or 3D model is playing */
+.product-media-container:has(.deferred-media[loaded]) .gallery-share {
+  display: none;
+}
+
+@media screen and (max-width: 749px) {
+  .gallery-share {
+    top: 1rem;
+    right: 1rem;
+  }
+
+  .gallery-share__button {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .gallery-share__button .svg-wrapper {
+    width: 2rem;
+    height: 2rem;
+  }
+}
+
+@media screen and (min-width: 750px) {
+  /* Layouts that show every image at once only need the button on the first one */
+  .product--stacked .product__media-item:not(:first-child) .gallery-share,
+  .product--columns .product__media-item:not(:first-child) .gallery-share {
+    display: none;
+  }
+}

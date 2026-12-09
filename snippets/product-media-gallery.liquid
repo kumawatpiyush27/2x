@@ -6,6 +6,7 @@
   - product: {Object} Product liquid object
   - variant_images: {Array} Product images associated with a variant
   - limit: {Number} (optional) When passed, limits the number of media items to render
+  - share_block: {Object} (optional) Share block; when passed, a round share button floats on the top right of each media item
 
   Usage:
   {% render 'product-media-gallery' %}
@@ -81,7 +82,8 @@
             media_width: media_width,
             media_fit: section.settings.media_fit,
             constrain_to_viewport: section.settings.constrain_to_viewport,
-            lazy_load: false
+            lazy_load: false,
+            share_block: share_block
           %}
         </li>
       {%- endif -%}
@@ -119,7 +121,8 @@
               media_width: media_width,
               media_fit: section.settings.media_fit,
               constrain_to_viewport: section.settings.constrain_to_viewport,
-              lazy_load: lazy_load
+              lazy_load: lazy_load,
+              share_block: share_block
             %}
           </li>
         {%- endunless -%}

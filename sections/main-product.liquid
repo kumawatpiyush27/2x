@@ -42,6 +42,7 @@
 
   <script src="{{ 'product-info.js' | asset_url }}" defer="defer"></script>
   <script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'gallery-share.js' | asset_url }}" defer="defer"></script>
   {%- if product.quantity_price_breaks_configured? -%}
     <script src="{{ 'show-more.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'price-per-item.js' | asset_url }}" defer="defer"></script>
@@ -74,10 +75,20 @@
   {%- endif -%}
 
   {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
+  {%- liquid
+    assign gallery_share_block = nil
+    if product.media.size > 0
+      for block in section.blocks
+        if block.type == 'share' and block.settings.position != 'in_info'
+          assign gallery_share_block = block
+        endif
+      endfor
+    endif
+  -%}
   <div class="page-width">
     <div class="product product--{{ section.settings.media_size }} product--{{ section.settings.media_position }} product--{{ section.settings.gallery_layout }} product--mobile-{{ section.settings.mobile_thumbnails }} grid grid--1-col {% if product.media.size > 0 %}grid--2-col-tablet{% else %}product--no-media{% endif %}">
       <div class="grid__item product__media-wrapper">
-        {% render 'product-media-gallery', variant_images: variant_images %}
+        {% render 'product-media-gallery', variant_images: variant_images, share_block: gallery_share_block %}
       </div>
       <div class="product__info-wrapper grid__item{% if settings.page_width > 1400 and section.settings.media_size == "small" %} product__info-wrapper--extra-padding{% endif %}{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
         <section
@@ -476,9 +487,15 @@
                   </button>
                 </modal-opener>
               {%- when 'share' -%}
+                {%- comment -%}
+                  By default the share button floats on the product gallery (see 'product-media-gallery').
+                  It only renders here when set to "In product info", or when the product has no media.
+                {%- endcomment -%}
                 {% liquid
-                  assign share_url = product.selected_variant.url | default: product.url | prepend: request.origin
-                  render 'share-button', block: block, share_link: share_url
+                  if block.settings.position == 'in_info' or product.media.size == 0
+                    assign share_url = product.selected_variant.url | default: product.url | prepend: request.origin
+                    render 'share-button', block: block, share_link: share_url
+                  endif
                 %}
 
               {%- when 'variant_picker' -%}
@@ -1082,6 +1099,22 @@
           "id": "share_label",
           "label": "t:sections.main-product.blocks.share.settings.text.label",
           "default": "t:sections.main-product.blocks.share.settings.text.default"
+        },
+        {
+          "type": "select",
+          "id": "position",
+          "label": "Position",
+          "options": [
+            {
+              "value": "on_image",
+              "label": "On product image (top right)"
+            },
+            {
+              "value": "in_info",
+              "label": "In product info"
+            }
+          ],
+          "default": "on_image"
         },
         {
           "type": "paragraph",
