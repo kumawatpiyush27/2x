@@ -1,1 +1,554 @@
-{"current":{"logo":"shopify:\/\/shop_images\/logo-black.png","logo_width":110,"favicon":"shopify:\/\/shop_images\/WhatsApp_Image_2025-02-12_at_13.45.08_bd8061a6.jpg","type_header_font":"oswald_n5","heading_scale":100,"type_body_font":"figtree_n5","body_scale":100,"page_width":1600,"spacing_sections":0,"spacing_grid_horizontal":4,"spacing_grid_vertical":12,"animations_reveal_on_scroll":true,"animations_hover_elements":"default","buttons_border_thickness":1,"buttons_border_opacity":100,"buttons_radius":6,"buttons_shadow_opacity":0,"buttons_shadow_horizontal_offset":0,"buttons_shadow_vertical_offset":4,"buttons_shadow_blur":5,"variant_pills_border_thickness":1,"variant_pills_border_opacity":55,"variant_pills_radius":40,"variant_pills_shadow_opacity":0,"variant_pills_shadow_horizontal_offset":0,"variant_pills_shadow_vertical_offset":4,"variant_pills_shadow_blur":5,"inputs_border_thickness":1,"inputs_border_opacity":55,"inputs_radius":6,"inputs_shadow_opacity":0,"inputs_shadow_horizontal_offset":0,"inputs_shadow_vertical_offset":4,"inputs_shadow_blur":5,"card_style":"card","card_image_padding":12,"card_text_alignment":"left","card_color_scheme":"scheme-2","card_border_thickness":0,"card_border_opacity":10,"card_corner_radius":8,"card_shadow_opacity":0,"card_shadow_horizontal_offset":0,"card_shadow_vertical_offset":4,"card_shadow_blur":5,"collection_card_style":"card","collection_card_image_padding":0,"collection_card_text_alignment":"left","collection_card_color_scheme":"scheme-2","collection_card_border_thickness":0,"collection_card_border_opacity":10,"collection_card_corner_radius":8,"collection_card_shadow_opacity":0,"collection_card_shadow_horizontal_offset":0,"collection_card_shadow_vertical_offset":4,"collection_card_shadow_blur":5,"blog_card_style":"standard","blog_card_image_padding":0,"blog_card_text_alignment":"left","blog_card_color_scheme":"scheme-2","blog_card_border_thickness":0,"blog_card_border_opacity":10,"blog_card_corner_radius":8,"blog_card_shadow_opacity":0,"blog_card_shadow_horizontal_offset":0,"blog_card_shadow_vertical_offset":4,"blog_card_shadow_blur":5,"text_boxes_border_thickness":0,"text_boxes_border_opacity":10,"text_boxes_radius":8,"text_boxes_shadow_opacity":0,"text_boxes_shadow_horizontal_offset":0,"text_boxes_shadow_vertical_offset":4,"text_boxes_shadow_blur":5,"media_border_thickness":1,"media_border_opacity":5,"media_radius":8,"media_shadow_opacity":0,"media_shadow_horizontal_offset":0,"media_shadow_vertical_offset":4,"media_shadow_blur":5,"popup_border_thickness":1,"popup_border_opacity":10,"popup_corner_radius":8,"popup_shadow_opacity":5,"popup_shadow_horizontal_offset":0,"popup_shadow_vertical_offset":4,"popup_shadow_blur":5,"drawer_border_thickness":1,"drawer_border_opacity":10,"drawer_shadow_opacity":0,"drawer_shadow_horizontal_offset":0,"drawer_shadow_vertical_offset":4,"drawer_shadow_blur":5,"badge_position":"bottom left","badge_corner_radius":40,"sale_badge_color_scheme":"scheme-4","sold_out_badge_color_scheme":"scheme-3","brand_headline":"","brand_description":"<p>At 2X Nutrition, we provide science-backed supplements to help you achieve your fitness goals and live healthier. Transform your body, transform your life.<\/p>","brand_image":"shopify:\/\/shop_images\/logo-black.png","brand_image_width":100,"social_facebook_link":"https:\/\/www.facebook.com\/share\/187U4yth5W\/","social_instagram_link":"https:\/\/www.instagram.com\/2xnutrition?igsh=MTNmZzRyanZmdW5oYw==","social_youtube_link":"https:\/\/youtube.com\/@2xnutrition?si=aoQ2VsB1PCB11Sj2","social_tiktok_link":"","social_twitter_link":"https:\/\/x.com\/2XNutrition?t=cvFQ731WdVqoFu8StFbCcQ&s=09","social_snapchat_link":"","social_pinterest_link":"","social_tumblr_link":"","social_vimeo_link":"","predictive_search_enabled":true,"predictive_search_show_vendor":false,"predictive_search_show_price":false,"currency_code_enabled":true,"cart_type":"drawer","show_vendor":false,"show_cart_note":false,"cart_drawer_collection":"all-shop","cart_color_scheme":"scheme-1","mid":"19g6jm2bm2bn2","envType":"production","hideFlow":true,"ga4Gokwik":"G-V5ZGBMEK6N","fbpixel":"1739736973222015","priClr":"#54483c","secClr":"#FFFFFF","goEnable":true,"main-titile":"Checkout","goBuynowEnable":true,"buynow-titile":"Buy Now","btnBClr":"#b7aca2","btnTextClr":"#2b2c2d","gkOfferWidgetEnabled":true,"gkOfferWidgetCustomStyleEnabled":true,"gkOfferWidgetContainerSelector":".product__info-wrapper","gkOfferWidgetQuantitySelector":".quantity__input","sections":{"main-password-header":{"type":"main-password-header","settings":{"color_scheme":"scheme-1"}},"main-password-footer":{"type":"main-password-footer","settings":{"color_scheme":"scheme-1"}},"jackpot-popup":{"type":"jackpot-popup","settings":{"enable_popup":false,"popup_delay":5,"cookie_expiry":24,"brand_color":"#f3c623","bg_color":"#fffdf5","text_color":"#2b2c2d","accent_color":"#25d366","headline":"Spin the Jackpot!","subheadline":"Match all the 3 boxes to unlock EXTRA Discount!","phone_placeholder":"Enter 10-digit mobile number","button_text":"TRY YOUR LUCK","sender_id":"678f94999ae41a0d7d5e773e","api_endpoint":"https:\/\/app.retner.ai\/api\/shopify\/spinDiscount","reward_1_weight":50,"reward_2_weight":5,"reward_3_weight":5,"reward_4_weight":5,"losing_weight":35}}},"content_for_index":[],"blocks":{"14060646107696862457":{"type":"shopify:\/\/apps\/judge-me-reviews\/blocks\/judgeme_core\/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8","disabled":false,"settings":{}},"1232542678405107163":{"type":"shopify:\/\/apps\/instafeed\/blocks\/head-block\/c447db20-095d-4a10-9725-b5977662c9d5","disabled":false,"settings":{}},"4651250007506174373":{"type":"shopify:\/\/apps\/mageplaza-insta-feed\/blocks\/app_embed\/2e85b90f-5da9-4654-967e-051f1942340c","disabled":false,"settings":{}},"14167655181940180261":{"type":"shopify:\/\/apps\/quinn-shoppable-reel\/blocks\/app-embed\/483fa771-9c4d-49e4-8c0d-0155f4b872d6","disabled":true,"settings":{}},"2766656906679212237":{"type":"shopify:\/\/apps\/quinn-shoppable-reel\/blocks\/app-embed-legacy\/483fa771-9c4d-49e4-8c0d-0155f4b872d6","disabled":true,"settings":{}},"11212335281082087862":{"type":"shopify:\/\/apps\/sk-advanced-form-builder\/blocks\/app\/f3e35b58-5874-4ef2-8e03-c92cda6e49eb","disabled":true,"settings":{}},"15639742860725253803":{"type":"shopify:\/\/apps\/musbu-wa-chat\/blocks\/app-embed\/267d7a73-494b-4925-ba55-49fe70b0f09e","disabled":true,"settings":{}},"4015264832934714879":{"type":"shopify:\/\/apps\/ecomsend-popups\/blocks\/app\/a5670cf8-5705-4b01-ad9e-447033feae26","disabled":true,"settings":{}},"2131494470682214141":{"type":"shopify:\/\/apps\/corner-cart-drawer-free-gift\/blocks\/corner-widget\/73667a27-0d48-44b7-91f9-aef741c803ed","disabled":false,"settings":{"elementToReplaceInCartPage":"main","hide_theme_cart":false,"enable_defer_loading":false}},"2567389343055140935":{"type":"shopify:\/\/apps\/microsoft-clarity\/blocks\/clarity_js\/31c3d126-8116-4b4a-8ba1-baeda7c4aeea","disabled":false,"settings":{}},"11602427681468245405":{"type":"shopify:\/\/apps\/popcoins-loyalty\/blocks\/pop_coin_embed\/2acb92d2-27d3-4944-9c0b-1997383d692f","disabled":false,"settings":{}},"9588890552016958335":{"type":"shopify:\/\/apps\/retner-smartpush-live\/blocks\/popup\/019b3eb4-ff99-70c6-be0e-47a365c0b7c2","disabled":false,"settings":{"bypass_custom_popup":true,"title":"Stay Updated!","message":"Get instant notifications about new offers!","btn_text":"Allow Notifications","offer_text":"Subscribers get Early Access to Sales!","logo_url":"","bg_color":"#ece8da","text_color":"#000000","btn_color":"#fcca44","delay":1}},"12350215853660646554":{"type":"shopify:\/\/apps\/retner-smartpush-live\/blocks\/retner-widget\/019b3eb4-ff99-70c6-be0e-47a365c0b7c2","disabled":false,"settings":{"enable_spin_wheel":true,"api_base_url":"https:\/\/shaft-tidings-earthen.ngrok-free.dev"}},"15057469007021297262":{"type":"shopify:\/\/apps\/retner-smartpush-live\/blocks\/retner-tracking\/019b3eb4-ff99-70c6-be0e-47a365c0b7c2","disabled":false,"settings":{"enabled":true}}},"color_schemes":{"scheme-1":{"settings":{"background":"#fffdf5","background_gradient":"","text":"#2b2c2d","button":"#b7aca2","button_label":"#262626","secondary_button_label":"#001128","shadow":"#001128"}},"scheme-2":{"settings":{"background":"#fffdf5","background_gradient":"","text":"#001128","button":"#ffffff","button_label":"#001128","secondary_button_label":"#001128","shadow":"#001128"}},"scheme-3":{"settings":{"background":"#fdfcfb","background_gradient":"","text":"#262626","button":"#fdfdfd","button_label":"#262626","secondary_button_label":"#54483c","shadow":"#001128"}},"scheme-4":{"settings":{"background":"#ece8da","background_gradient":"","text":"#253230","button":"#253230","button_label":"#001128","secondary_button_label":"#253230","shadow":"#001128"}},"scheme-5":{"settings":{"background":"#262626","background_gradient":"","text":"#ffffff","button":"#b7aca2","button_label":"#262626","secondary_button_label":"#ffffff","shadow":"#001128"}},"scheme-51b4f43b-ed11-478d-aa63-5a3b1603fca0":{"settings":{"background":"#253230","background_gradient":"","text":"#fcca44","button":"#b7aca2","button_label":"#262626","secondary_button_label":"#001128","shadow":"#001128"}}}},"presets":{"Default":{"logo_width":70,"color_schemes":{"scheme-1":{"settings":{"background":"#f4f4f4","background_gradient":"","text":"#2b2c2d","button":"#b7aca2","button_label":"#262626","secondary_button_label":"#001128","shadow":"#001128"}},"scheme-2":{"settings":{"background":"#ffffff","background_gradient":"","text":"#262626","button":"#797068","button_label":"#ffffff","secondary_button_label":"#797572","shadow":"#001128"}},"scheme-3":{"settings":{"background":"#c2b7ac","background_gradient":"","text":"#262626","button":"#fdfdfd","button_label":"#262626","secondary_button_label":"#54483c","shadow":"#001128"}},"scheme-4":{"settings":{"background":"#1c2228","background_gradient":"","text":"#ffffff","button":"#ffffff","button_label":"#001128","secondary_button_label":"#ffffff","shadow":"#001128"}},"scheme-5":{"settings":{"background":"#323841","background_gradient":"","text":"#ffffff","button":"#b7aca2","button_label":"#262626","secondary_button_label":"#ffffff","shadow":"#001128"}}},"type_header_font":"dm_sans_n5","heading_scale":105,"type_body_font":"jost_n4","body_scale":100,"page_width":1200,"spacing_sections":0,"spacing_grid_horizontal":12,"spacing_grid_vertical":12,"animations_reveal_on_scroll":true,"animations_hover_elements":"default","buttons_border_thickness":1,"buttons_border_opacity":100,"buttons_radius":6,"buttons_shadow_opacity":0,"buttons_shadow_horizontal_offset":0,"buttons_shadow_vertical_offset":4,"buttons_shadow_blur":5,"variant_pills_border_thickness":1,"variant_pills_border_opacity":55,"variant_pills_radius":40,"variant_pills_shadow_opacity":0,"variant_pills_shadow_horizontal_offset":0,"variant_pills_shadow_vertical_offset":4,"variant_pills_shadow_blur":5,"inputs_border_thickness":1,"inputs_border_opacity":55,"inputs_radius":6,"inputs_shadow_opacity":0,"inputs_shadow_horizontal_offset":0,"inputs_shadow_vertical_offset":4,"inputs_shadow_blur":5,"card_style":"card","card_image_padding":12,"card_text_alignment":"left","card_color_scheme":"scheme-2","card_border_thickness":0,"card_border_opacity":10,"card_corner_radius":8,"card_shadow_opacity":0,"card_shadow_horizontal_offset":0,"card_shadow_vertical_offset":4,"card_shadow_blur":5,"collection_card_style":"card","collection_card_image_padding":0,"collection_card_text_alignment":"left","collection_card_color_scheme":"scheme-2","collection_card_border_thickness":0,"collection_card_border_opacity":10,"collection_card_corner_radius":8,"collection_card_shadow_opacity":0,"collection_card_shadow_horizontal_offset":0,"collection_card_shadow_vertical_offset":4,"collection_card_shadow_blur":5,"blog_card_style":"standard","blog_card_image_padding":0,"blog_card_text_alignment":"left","blog_card_color_scheme":"scheme-2","blog_card_border_thickness":0,"blog_card_border_opacity":10,"blog_card_corner_radius":8,"blog_card_shadow_opacity":0,"blog_card_shadow_horizontal_offset":0,"blog_card_shadow_vertical_offset":4,"blog_card_shadow_blur":5,"text_boxes_border_thickness":0,"text_boxes_border_opacity":10,"text_boxes_radius":8,"text_boxes_shadow_opacity":0,"text_boxes_shadow_horizontal_offset":0,"text_boxes_shadow_vertical_offset":4,"text_boxes_shadow_blur":5,"media_border_thickness":1,"media_border_opacity":5,"media_radius":8,"media_shadow_opacity":0,"media_shadow_horizontal_offset":0,"media_shadow_vertical_offset":4,"media_shadow_blur":5,"popup_border_thickness":1,"popup_border_opacity":10,"popup_corner_radius":8,"popup_shadow_opacity":5,"popup_shadow_horizontal_offset":0,"popup_shadow_vertical_offset":4,"popup_shadow_blur":5,"drawer_border_thickness":1,"drawer_border_opacity":10,"drawer_shadow_opacity":0,"drawer_shadow_horizontal_offset":0,"drawer_shadow_vertical_offset":4,"drawer_shadow_blur":5,"badge_position":"bottom left","badge_corner_radius":40,"sale_badge_color_scheme":"scheme-5","sold_out_badge_color_scheme":"scheme-3","brand_headline":"","brand_description":"<p><\/p>","brand_image_width":"100","social_facebook_link":"","social_instagram_link":"","social_youtube_link":"","social_tiktok_link":"","social_twitter_link":"","social_snapchat_link":"","social_pinterest_link":"","social_tumblr_link":"","social_vimeo_link":"","predictive_search_enabled":true,"predictive_search_show_vendor":false,"predictive_search_show_price":false,"currency_code_enabled":true,"cart_type":"notification","show_vendor":false,"show_cart_note":false,"cart_drawer_collection":"","cart_color_scheme":"scheme-1","sections":{"main-password-header":{"type":"main-password-header","settings":{"color_scheme":"scheme-1"}},"main-password-footer":{"type":"main-password-footer","settings":{"color_scheme":"scheme-1"}}},"content_for_index":[]}},"platform_customizations":{"custom_css":["loo-lists-bar loo-pf loo-centerrit {background-color: red; border: #ffda7a solid 2px; border-radius: 70px; padding: 15px; margin: 10px;}","a.wishlist-icon {margin-top: 8px;}",".header-phone-icon {color: black; margin-top: -1px; font-size: 18px; text-decoration: none; display: inline-flex; align-items: center; margin-left: 12px; \/* Space between icons *\/}",".header-phone-icon i {margin-right: 5px; \/* Space between icon and text *\/ transform: rotate(-15deg); \/* Rotate the icon to the left *\/ transition: transform 0.3s ease; \/* Smooth transition for rotation *\/}","#whatsapp-chat-widget {display: none;}","@media only screen and (max-width: 600px) {.czm-chat-support-1 .czm-button-person-avatar {width: 80px; } .header-phone-icon {margin-top: 00px; } .czm-button-person-avatar svg {margin-left: 40px; margin-top: -10px; } #cx_whatsapp_init .czm-button {margin-bottom: 60px; }}","a._1m2hr9ge._1m2hr9gd._1fragemss._1fragemlj._1fragemnk._1fragem2i._1fragems6._1fragemsl._1fragemsn._1fragemsc._1m2hr9g1j._1m2hr9g1f._1fragemne._1m2hr9g18._1m2hr9g15._1fragemsb._1fragems0._1m2hr9g1r._1m2hr9g1q._1m2hr9g12._1m2hr9gz._1m2hr9g14._1m2hr9g13._1fragemrk._1m2hr9g1d._1m2hr9g1b._1fragems7 {display: none;}",".button {background-color: #253230; color: #fcca44;}",".sale-countdown-container {display: none;}"]}}
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "logo": "shopify://shop_images/logo-black.png",
+    "logo_width": 110,
+    "favicon": "shopify://shop_images/WhatsApp_Image_2025-02-12_at_13.45.08_bd8061a6.jpg",
+    "type_header_font": "oswald_n5",
+    "heading_scale": 100,
+    "type_body_font": "figtree_n5",
+    "body_scale": 100,
+    "page_width": 1600,
+    "spacing_sections": 0,
+    "spacing_grid_horizontal": 4,
+    "spacing_grid_vertical": 12,
+    "animations_reveal_on_scroll": true,
+    "animations_hover_elements": "default",
+    "buttons_border_thickness": 1,
+    "buttons_border_opacity": 100,
+    "buttons_radius": 6,
+    "buttons_shadow_opacity": 0,
+    "buttons_shadow_horizontal_offset": 0,
+    "buttons_shadow_vertical_offset": 4,
+    "buttons_shadow_blur": 5,
+    "variant_pills_border_thickness": 1,
+    "variant_pills_border_opacity": 55,
+    "variant_pills_radius": 40,
+    "variant_pills_shadow_opacity": 0,
+    "variant_pills_shadow_horizontal_offset": 0,
+    "variant_pills_shadow_vertical_offset": 4,
+    "variant_pills_shadow_blur": 5,
+    "inputs_border_thickness": 1,
+    "inputs_border_opacity": 55,
+    "inputs_radius": 6,
+    "inputs_shadow_opacity": 0,
+    "inputs_shadow_horizontal_offset": 0,
+    "inputs_shadow_vertical_offset": 4,
+    "inputs_shadow_blur": 5,
+    "card_style": "card",
+    "card_image_padding": 12,
+    "card_text_alignment": "left",
+    "card_color_scheme": "scheme-2",
+    "card_border_thickness": 0,
+    "card_border_opacity": 10,
+    "card_corner_radius": 8,
+    "card_shadow_opacity": 0,
+    "card_shadow_horizontal_offset": 0,
+    "card_shadow_vertical_offset": 4,
+    "card_shadow_blur": 5,
+    "collection_card_style": "card",
+    "collection_card_image_padding": 0,
+    "collection_card_text_alignment": "left",
+    "collection_card_color_scheme": "scheme-2",
+    "collection_card_border_thickness": 0,
+    "collection_card_border_opacity": 10,
+    "collection_card_corner_radius": 8,
+    "collection_card_shadow_opacity": 0,
+    "collection_card_shadow_horizontal_offset": 0,
+    "collection_card_shadow_vertical_offset": 4,
+    "collection_card_shadow_blur": 5,
+    "blog_card_style": "standard",
+    "blog_card_image_padding": 0,
+    "blog_card_text_alignment": "left",
+    "blog_card_color_scheme": "scheme-2",
+    "blog_card_border_thickness": 0,
+    "blog_card_border_opacity": 10,
+    "blog_card_corner_radius": 8,
+    "blog_card_shadow_opacity": 0,
+    "blog_card_shadow_horizontal_offset": 0,
+    "blog_card_shadow_vertical_offset": 4,
+    "blog_card_shadow_blur": 5,
+    "text_boxes_border_thickness": 0,
+    "text_boxes_border_opacity": 10,
+    "text_boxes_radius": 8,
+    "text_boxes_shadow_opacity": 0,
+    "text_boxes_shadow_horizontal_offset": 0,
+    "text_boxes_shadow_vertical_offset": 4,
+    "text_boxes_shadow_blur": 5,
+    "media_border_thickness": 1,
+    "media_border_opacity": 5,
+    "media_radius": 8,
+    "media_shadow_opacity": 0,
+    "media_shadow_horizontal_offset": 0,
+    "media_shadow_vertical_offset": 4,
+    "media_shadow_blur": 5,
+    "popup_border_thickness": 1,
+    "popup_border_opacity": 10,
+    "popup_corner_radius": 8,
+    "popup_shadow_opacity": 5,
+    "popup_shadow_horizontal_offset": 0,
+    "popup_shadow_vertical_offset": 4,
+    "popup_shadow_blur": 5,
+    "drawer_border_thickness": 1,
+    "drawer_border_opacity": 10,
+    "drawer_shadow_opacity": 0,
+    "drawer_shadow_horizontal_offset": 0,
+    "drawer_shadow_vertical_offset": 4,
+    "drawer_shadow_blur": 5,
+    "badge_position": "bottom left",
+    "badge_corner_radius": 40,
+    "sale_badge_color_scheme": "scheme-4",
+    "sold_out_badge_color_scheme": "scheme-3",
+    "brand_headline": "",
+    "brand_description": "<p>At 2X Nutrition, we provide science-backed supplements to help you achieve your fitness goals and live healthier. Transform your body, transform your life.</p>",
+    "brand_image": "shopify://shop_images/logo-black.png",
+    "brand_image_width": 100,
+    "social_facebook_link": "https://www.facebook.com/share/187U4yth5W/",
+    "social_instagram_link": "https://www.instagram.com/2xnutrition?igsh=MTNmZzRyanZmdW5oYw==",
+    "social_youtube_link": "https://youtube.com/@2xnutrition?si=aoQ2VsB1PCB11Sj2",
+    "social_tiktok_link": "",
+    "social_twitter_link": "https://x.com/2XNutrition?t=cvFQ731WdVqoFu8StFbCcQ&s=09",
+    "social_snapchat_link": "",
+    "social_pinterest_link": "",
+    "social_tumblr_link": "",
+    "social_vimeo_link": "",
+    "predictive_search_enabled": true,
+    "predictive_search_show_vendor": false,
+    "predictive_search_show_price": false,
+    "currency_code_enabled": true,
+    "cart_type": "drawer",
+    "show_vendor": false,
+    "show_cart_note": false,
+    "cart_drawer_collection": "all-shop",
+    "cart_color_scheme": "scheme-1",
+    "mid": "19g6jm2bm2bn2",
+    "envType": "production",
+    "hideFlow": true,
+    "ga4Gokwik": "G-V5ZGBMEK6N",
+    "fbpixel": "1739736973222015",
+    "priClr": "#54483c",
+    "secClr": "#FFFFFF",
+    "goEnable": true,
+    "main-titile": "Checkout",
+    "goBuynowEnable": true,
+    "buynow-titile": "Buy Now",
+    "btnBClr": "#b7aca2",
+    "btnTextClr": "#2b2c2d",
+    "gkOfferWidgetEnabled": true,
+    "gkOfferWidgetCustomStyleEnabled": true,
+    "gkOfferWidgetContainerSelector": ".product__info-wrapper",
+    "gkOfferWidgetQuantitySelector": ".quantity__input",
+    "sections": {
+      "main-password-header": {
+        "type": "main-password-header",
+        "settings": {
+          "color_scheme": "scheme-1"
+        }
+      },
+      "main-password-footer": {
+        "type": "main-password-footer",
+        "settings": {
+          "color_scheme": "scheme-1"
+        }
+      },
+      "jackpot-popup": {
+        "type": "jackpot-popup",
+        "settings": {
+          "enable_popup": false,
+          "popup_delay": 5,
+          "cookie_expiry": 24,
+          "brand_color": "#f3c623",
+          "bg_color": "#fffdf5",
+          "text_color": "#2b2c2d",
+          "accent_color": "#25d366",
+          "headline": "Spin the Jackpot!",
+          "subheadline": "Match all the 3 boxes to unlock EXTRA Discount!",
+          "phone_placeholder": "Enter 10-digit mobile number",
+          "button_text": "TRY YOUR LUCK",
+          "sender_id": "678f94999ae41a0d7d5e773e",
+          "api_endpoint": "https://app.retner.ai/api/shopify/spinDiscount",
+          "reward_1_weight": 50,
+          "reward_2_weight": 5,
+          "reward_3_weight": 5,
+          "reward_4_weight": 5,
+          "losing_weight": 35
+        }
+      }
+    },
+    "content_for_index": [],
+    "blocks": {
+      "14060646107696862457": {
+        "type": "shopify://apps/judge-me-reviews/blocks/judgeme_core/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+        "disabled": false,
+        "settings": {}
+      },
+      "1232542678405107163": {
+        "type": "shopify://apps/instafeed/blocks/head-block/c447db20-095d-4a10-9725-b5977662c9d5",
+        "disabled": false,
+        "settings": {}
+      },
+      "4651250007506174373": {
+        "type": "shopify://apps/mageplaza-insta-feed/blocks/app_embed/2e85b90f-5da9-4654-967e-051f1942340c",
+        "disabled": false,
+        "settings": {}
+      },
+      "14167655181940180261": {
+        "type": "shopify://apps/quinn-shoppable-reel/blocks/app-embed/483fa771-9c4d-49e4-8c0d-0155f4b872d6",
+        "disabled": true,
+        "settings": {}
+      },
+      "2766656906679212237": {
+        "type": "shopify://apps/quinn-shoppable-reel/blocks/app-embed-legacy/483fa771-9c4d-49e4-8c0d-0155f4b872d6",
+        "disabled": true,
+        "settings": {}
+      },
+      "11212335281082087862": {
+        "type": "shopify://apps/sk-advanced-form-builder/blocks/app/f3e35b58-5874-4ef2-8e03-c92cda6e49eb",
+        "disabled": true,
+        "settings": {}
+      },
+      "15639742860725253803": {
+        "type": "shopify://apps/musbu-wa-chat/blocks/app-embed/267d7a73-494b-4925-ba55-49fe70b0f09e",
+        "disabled": true,
+        "settings": {}
+      },
+      "4015264832934714879": {
+        "type": "shopify://apps/ecomsend-popups/blocks/app/a5670cf8-5705-4b01-ad9e-447033feae26",
+        "disabled": true,
+        "settings": {}
+      },
+      "2131494470682214141": {
+        "type": "shopify://apps/corner-cart-drawer-free-gift/blocks/corner-widget/73667a27-0d48-44b7-91f9-aef741c803ed",
+        "disabled": false,
+        "settings": {
+          "elementToReplaceInCartPage": "main",
+          "hide_theme_cart": false,
+          "enable_defer_loading": false
+        }
+      },
+      "2567389343055140935": {
+        "type": "shopify://apps/microsoft-clarity/blocks/clarity_js/31c3d126-8116-4b4a-8ba1-baeda7c4aeea",
+        "disabled": false,
+        "settings": {}
+      },
+      "11602427681468245405": {
+        "type": "shopify://apps/popcoins-loyalty/blocks/pop_coin_embed/2acb92d2-27d3-4944-9c0b-1997383d692f",
+        "disabled": false,
+        "settings": {}
+      },
+      "9588890552016958335": {
+        "type": "shopify://apps/retner-smartpush-live/blocks/popup/019b3eb4-ff99-70c6-be0e-47a365c0b7c2",
+        "disabled": false,
+        "settings": {
+          "bypass_custom_popup": true,
+          "title": "Stay Updated!",
+          "message": "Get instant notifications about new offers!",
+          "btn_text": "Allow Notifications",
+          "offer_text": "Subscribers get Early Access to Sales!",
+          "logo_url": "",
+          "bg_color": "#ece8da",
+          "text_color": "#000000",
+          "btn_color": "#fcca44",
+          "delay": 1
+        }
+      },
+      "12350215853660646554": {
+        "type": "shopify://apps/retner-smartpush-live/blocks/retner-widget/019b3eb4-ff99-70c6-be0e-47a365c0b7c2",
+        "disabled": false,
+        "settings": {
+          "enable_spin_wheel": true,
+          "api_base_url": "https://shaft-tidings-earthen.ngrok-free.dev"
+        }
+      },
+      "15057469007021297262": {
+        "type": "shopify://apps/retner-smartpush-live/blocks/retner-tracking/019b3eb4-ff99-70c6-be0e-47a365c0b7c2",
+        "disabled": false,
+        "settings": {
+          "enabled": true
+        }
+      }
+    },
+    "color_schemes": {
+      "scheme-1": {
+        "settings": {
+          "background": "#fffdf5",
+          "background_gradient": "",
+          "text": "#2b2c2d",
+          "button": "#b7aca2",
+          "button_label": "#262626",
+          "secondary_button_label": "#001128",
+          "shadow": "#001128"
+        }
+      },
+      "scheme-2": {
+        "settings": {
+          "background": "#fffdf5",
+          "background_gradient": "",
+          "text": "#001128",
+          "button": "#ffffff",
+          "button_label": "#001128",
+          "secondary_button_label": "#001128",
+          "shadow": "#001128"
+        }
+      },
+      "scheme-3": {
+        "settings": {
+          "background": "#fdfcfb",
+          "background_gradient": "",
+          "text": "#262626",
+          "button": "#fdfdfd",
+          "button_label": "#262626",
+          "secondary_button_label": "#54483c",
+          "shadow": "#001128"
+        }
+      },
+      "scheme-4": {
+        "settings": {
+          "background": "#ece8da",
+          "background_gradient": "",
+          "text": "#253230",
+          "button": "#253230",
+          "button_label": "#001128",
+          "secondary_button_label": "#253230",
+          "shadow": "#001128"
+        }
+      },
+      "scheme-5": {
+        "settings": {
+          "background": "#262626",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#b7aca2",
+          "button_label": "#262626",
+          "secondary_button_label": "#ffffff",
+          "shadow": "#001128"
+        }
+      },
+      "scheme-51b4f43b-ed11-478d-aa63-5a3b1603fca0": {
+        "settings": {
+          "background": "#253230",
+          "background_gradient": "",
+          "text": "#fcca44",
+          "button": "#b7aca2",
+          "button_label": "#262626",
+          "secondary_button_label": "#001128",
+          "shadow": "#001128"
+        }
+      }
+    }
+  },
+  "presets": {
+    "Default": {
+      "logo_width": 70,
+      "color_schemes": {
+        "scheme-1": {
+          "settings": {
+            "background": "#f4f4f4",
+            "background_gradient": "",
+            "text": "#2b2c2d",
+            "button": "#b7aca2",
+            "button_label": "#262626",
+            "secondary_button_label": "#001128",
+            "shadow": "#001128"
+          }
+        },
+        "scheme-2": {
+          "settings": {
+            "background": "#ffffff",
+            "background_gradient": "",
+            "text": "#262626",
+            "button": "#797068",
+            "button_label": "#ffffff",
+            "secondary_button_label": "#797572",
+            "shadow": "#001128"
+          }
+        },
+        "scheme-3": {
+          "settings": {
+            "background": "#c2b7ac",
+            "background_gradient": "",
+            "text": "#262626",
+            "button": "#fdfdfd",
+            "button_label": "#262626",
+            "secondary_button_label": "#54483c",
+            "shadow": "#001128"
+          }
+        },
+        "scheme-4": {
+          "settings": {
+            "background": "#1c2228",
+            "background_gradient": "",
+            "text": "#ffffff",
+            "button": "#ffffff",
+            "button_label": "#001128",
+            "secondary_button_label": "#ffffff",
+            "shadow": "#001128"
+          }
+        },
+        "scheme-5": {
+          "settings": {
+            "background": "#323841",
+            "background_gradient": "",
+            "text": "#ffffff",
+            "button": "#b7aca2",
+            "button_label": "#262626",
+            "secondary_button_label": "#ffffff",
+            "shadow": "#001128"
+          }
+        }
+      },
+      "type_header_font": "dm_sans_n5",
+      "heading_scale": 105,
+      "type_body_font": "jost_n4",
+      "body_scale": 100,
+      "page_width": 1200,
+      "spacing_sections": 0,
+      "spacing_grid_horizontal": 12,
+      "spacing_grid_vertical": 12,
+      "animations_reveal_on_scroll": true,
+      "animations_hover_elements": "default",
+      "buttons_border_thickness": 1,
+      "buttons_border_opacity": 100,
+      "buttons_radius": 6,
+      "buttons_shadow_opacity": 0,
+      "buttons_shadow_horizontal_offset": 0,
+      "buttons_shadow_vertical_offset": 4,
+      "buttons_shadow_blur": 5,
+      "variant_pills_border_thickness": 1,
+      "variant_pills_border_opacity": 55,
+      "variant_pills_radius": 40,
+      "variant_pills_shadow_opacity": 0,
+      "variant_pills_shadow_horizontal_offset": 0,
+      "variant_pills_shadow_vertical_offset": 4,
+      "variant_pills_shadow_blur": 5,
+      "inputs_border_thickness": 1,
+      "inputs_border_opacity": 55,
+      "inputs_radius": 6,
+      "inputs_shadow_opacity": 0,
+      "inputs_shadow_horizontal_offset": 0,
+      "inputs_shadow_vertical_offset": 4,
+      "inputs_shadow_blur": 5,
+      "card_style": "card",
+      "card_image_padding": 12,
+      "card_text_alignment": "left",
+      "card_color_scheme": "scheme-2",
+      "card_border_thickness": 0,
+      "card_border_opacity": 10,
+      "card_corner_radius": 8,
+      "card_shadow_opacity": 0,
+      "card_shadow_horizontal_offset": 0,
+      "card_shadow_vertical_offset": 4,
+      "card_shadow_blur": 5,
+      "collection_card_style": "card",
+      "collection_card_image_padding": 0,
+      "collection_card_text_alignment": "left",
+      "collection_card_color_scheme": "scheme-2",
+      "collection_card_border_thickness": 0,
+      "collection_card_border_opacity": 10,
+      "collection_card_corner_radius": 8,
+      "collection_card_shadow_opacity": 0,
+      "collection_card_shadow_horizontal_offset": 0,
+      "collection_card_shadow_vertical_offset": 4,
+      "collection_card_shadow_blur": 5,
+      "blog_card_style": "standard",
+      "blog_card_image_padding": 0,
+      "blog_card_text_alignment": "left",
+      "blog_card_color_scheme": "scheme-2",
+      "blog_card_border_thickness": 0,
+      "blog_card_border_opacity": 10,
+      "blog_card_corner_radius": 8,
+      "blog_card_shadow_opacity": 0,
+      "blog_card_shadow_horizontal_offset": 0,
+      "blog_card_shadow_vertical_offset": 4,
+      "blog_card_shadow_blur": 5,
+      "text_boxes_border_thickness": 0,
+      "text_boxes_border_opacity": 10,
+      "text_boxes_radius": 8,
+      "text_boxes_shadow_opacity": 0,
+      "text_boxes_shadow_horizontal_offset": 0,
+      "text_boxes_shadow_vertical_offset": 4,
+      "text_boxes_shadow_blur": 5,
+      "media_border_thickness": 1,
+      "media_border_opacity": 5,
+      "media_radius": 8,
+      "media_shadow_opacity": 0,
+      "media_shadow_horizontal_offset": 0,
+      "media_shadow_vertical_offset": 4,
+      "media_shadow_blur": 5,
+      "popup_border_thickness": 1,
+      "popup_border_opacity": 10,
+      "popup_corner_radius": 8,
+      "popup_shadow_opacity": 5,
+      "popup_shadow_horizontal_offset": 0,
+      "popup_shadow_vertical_offset": 4,
+      "popup_shadow_blur": 5,
+      "drawer_border_thickness": 1,
+      "drawer_border_opacity": 10,
+      "drawer_shadow_opacity": 0,
+      "drawer_shadow_horizontal_offset": 0,
+      "drawer_shadow_vertical_offset": 4,
+      "drawer_shadow_blur": 5,
+      "badge_position": "bottom left",
+      "badge_corner_radius": 40,
+      "sale_badge_color_scheme": "scheme-5",
+      "sold_out_badge_color_scheme": "scheme-3",
+      "brand_headline": "",
+      "brand_description": "<p></p>",
+      "brand_image_width": "100",
+      "social_facebook_link": "",
+      "social_instagram_link": "",
+      "social_youtube_link": "",
+      "social_tiktok_link": "",
+      "social_twitter_link": "",
+      "social_snapchat_link": "",
+      "social_pinterest_link": "",
+      "social_tumblr_link": "",
+      "social_vimeo_link": "",
+      "predictive_search_enabled": true,
+      "predictive_search_show_vendor": false,
+      "predictive_search_show_price": false,
+      "currency_code_enabled": true,
+      "cart_type": "notification",
+      "show_vendor": false,
+      "show_cart_note": false,
+      "cart_drawer_collection": "",
+      "cart_color_scheme": "scheme-1",
+      "sections": {
+        "main-password-header": {
+          "type": "main-password-header",
+          "settings": {
+            "color_scheme": "scheme-1"
+          }
+        },
+        "main-password-footer": {
+          "type": "main-password-footer",
+          "settings": {
+            "color_scheme": "scheme-1"
+          }
+        }
+      },
+      "content_for_index": []
+    }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      "loo-lists-bar loo-pf loo-centerrit {background-color: red; border: #ffda7a solid 2px; border-radius: 70px; padding: 15px; margin: 10px;}",
+      "a.wishlist-icon {margin-top: 8px;}",
+      ".header-phone-icon {color: black; margin-top: -1px; font-size: 18px; text-decoration: none; display: inline-flex; align-items: center; margin-left: 12px; /* Space between icons */}",
+      ".header-phone-icon i {margin-right: 5px; /* Space between icon and text */ transform: rotate(-15deg); /* Rotate the icon to the left */ transition: transform 0.3s ease; /* Smooth transition for rotation */}",
+      "#whatsapp-chat-widget {display: none;}",
+      "@media only screen and (max-width: 600px) {.czm-chat-support-1 .czm-button-person-avatar {width: 80px; } .header-phone-icon {margin-top: 00px; } .czm-button-person-avatar svg {margin-left: 40px; margin-top: -10px; } #cx_whatsapp_init .czm-button {margin-bottom: 60px; }}",
+      "a._1m2hr9ge._1m2hr9gd._1fragemss._1fragemlj._1fragemnk._1fragem2i._1fragems6._1fragemsl._1fragemsn._1fragemsc._1m2hr9g1j._1m2hr9g1f._1fragemne._1m2hr9g18._1m2hr9g15._1fragemsb._1fragems0._1m2hr9g1r._1m2hr9g1q._1m2hr9g12._1m2hr9gz._1m2hr9g14._1m2hr9g13._1fragemrk._1m2hr9g1d._1m2hr9g1b._1fragems7 {display: none;}",
+      ".button {background-color: #253230; color: #fcca44;}",
+      ".sale-countdown-container, below-add-to-cart-image {display: none;}"
+    ]
+  }
+}
